@@ -1,3 +1,6 @@
+data/
+
+
 # History files
 .Rhistory
 .Rapp.history
@@ -49,7 +52,10 @@ po/*~
 # RStudio Connect folder
 rsconnect/
 
-# compiled code 
+# compiled code
 src/*.o
 src/*.so
 src/*.dll
+
+/.quarto/
+**/*.quarto_ipynb
