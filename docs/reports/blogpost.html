@@ -6,8 +6,10 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="author" content="Oliver Witt">
+<meta name="dcterms.date" content="2026-11-29">
 
-<title>blogpost</title>
+<title>A boon for wildlife? Using citizen science data to assess the ecological impacts of the creation of one of San Francisco’s newest parks, Sunset Dunes</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -25,6 +27,41 @@ ul.task-list li input[type="checkbox"] {
   width: 0.8em;
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
 }
 </style>
 
@@ -47,17 +84,71 @@ ul.task-list li input[type="checkbox"] {
 
 </head>
 
-<body class="fullcontent quarto-light">
+<body class="quarto-light">
 
 <div id="quarto-content" class="page-columns page-rows-contents page-layout-article">
-
+<div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+  <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#background" id="toc-background" class="nav-link active" data-scroll-target="#background">Background</a></li>
+  <li><a href="#hypothesis-and-data-selection" id="toc-hypothesis-and-data-selection" class="nav-link" data-scroll-target="#hypothesis-and-data-selection">Hypothesis and data selection</a></li>
+  <li><a href="#causal-relationships" id="toc-causal-relationships" class="nav-link" data-scroll-target="#causal-relationships">Causal relationships</a></li>
+  <li><a href="#statistical-model" id="toc-statistical-model" class="nav-link" data-scroll-target="#statistical-model">Statistical model</a></li>
+  <li><a href="#issues" id="toc-issues" class="nav-link" data-scroll-target="#issues">Issues</a></li>
+  <li><a href="#conclusions" id="toc-conclusions" class="nav-link" data-scroll-target="#conclusions">Conclusions</a></li>
+  <li><a href="#key-takeaways" id="toc-key-takeaways" class="nav-link" data-scroll-target="#key-takeaways">Key takeaways</a></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References:</a>
+  <ul class="collapse">
+  <li><a href="#data-sources" id="toc-data-sources" class="nav-link" data-scroll-target="#data-sources">Data Sources</a></li>
+  <li><a href="#statistical-models-bias-best-approaches-for-citizen-science-data" id="toc-statistical-models-bias-best-approaches-for-citizen-science-data" class="nav-link" data-scroll-target="#statistical-models-bias-best-approaches-for-citizen-science-data">Statistical models, bias, best approaches for citizen science data</a></li>
+  <li><a href="#context-and-history" id="toc-context-and-history" class="nav-link" data-scroll-target="#context-and-history">Context and history</a></li>
+  </ul></li>
+  <li><a href="#questions-for-feedback" id="toc-questions-for-feedback" class="nav-link" data-scroll-target="#questions-for-feedback">Questions for feedback</a></li>
+  </ul>
+</nav>
+</div>
 <main class="content" id="quarto-document-content">
 
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">A boon for wildlife? Using citizen science data to assess the ecological impacts of the creation of one of San Francisco’s newest parks, Sunset Dunes</h1>
+</div>
 
 
+<div class="quarto-title-meta-author">
+  <div class="quarto-title-meta-heading">Author</div>
+  <div class="quarto-title-meta-heading">Affiliation</div>
+  
+    <div class="quarto-title-meta-contents">
+    <p class="author"><a href="olivrwitt.github.io">Oliver Witt</a> </p>
+  </div>
+  <div class="quarto-title-meta-contents">
+        <p class="affiliation">
+            Master of Environmental Data Science @ UCSB Bren School
+          </p>
+      </div>
+  </div>
 
-<section id="a-boon-for-wildlife-using-citizen-science-data-to-assess-the-ecological-impacts-of-the-creation-of-one-of-san-franciscos-newest-parks-sunset-dunes" class="level1">
-<h1>A boon for wildlife? Using citizen science data to assess the ecological impacts of the creation of one of San Francisco’s newest parks, Sunset Dunes</h1>
+<div class="quarto-title-meta">
+
+      
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">November 29, 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
 <section id="background" class="level2">
 <h2 class="anchored" data-anchor-id="background">Background</h2>
 <p>The Great Highway was a 3.8-mile section of beachside roadway in San Francisco, built in the 1920s. It led nowhere and was extraordinarily costly to maintain due to constant sand buildup, but was popular due to its scenic nature. It was closed to cars during the 2020 Covid-19 pandemic due to low traffic and costly maintenance. It became enormously popular during that time as a site for walking, running, and cycling. Based on this newfound popularity as a recreation site, the roadway was closed again in December 2022 and eventually converted into a permanent park called Sunset Dunes, complete with benches, art displays, a skatepark, and a children’s playground. This decision has been extremely divisive, with multiple government officials facing recall elections due to anger over their percieved role in the closure and stance in the debate. The question of keeping the road closed has been placed on the ballot to be decided by city voters three times since 2022, with the most recent time being the fall 2026 election.</p>
@@ -89,15 +180,90 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div>
 </div>
-<p>The above DAG (directed acyclic graph) shows the relationships between variables in this scenario. Below are the expected relationships: Road closure -&gt; more urban wildlife The closure of the road to vehicle traffic makes it easier for wildlife to cross the road as well as use it as a corridor at night. More urban wildlife -&gt; more wildlife observations If there is more density/volume of wildlife, it is more likely that people will be observing and recording wildlife. Road closure -&gt; more pedestrians in the area The road’s new purpose as a path and park makes it popular with walkers/runners/cyclists. More pedestrians in the area -&gt; more wildlife observations Walking, running, and cycling are activities that are far more conducive to recording wildlife with iNaturalist than driving is. iNaturalist increasing in popularity over time -&gt; more wildlife observations iNaturalist may have increased in popularity over time (there is probably a way to access public iNaturalist user data), which would mean that more observations will have been recorded in more recent years.</p>
+<p>The above DAG (directed acyclic graph) shows the relationships between variables in this scenario. Below are the expected relationships:</p>
+<p>Road closure -&gt; more urban wildlife &gt; The closure of the road to vehicle traffic makes it easier for wildlife to cross the road as well as use it as a corridor at night.</p>
+<p>More urban wildlife -&gt; more wildlife observations &gt; If there is more density/volume of wildlife, it is more likely that people will be observing and recording wildlife.</p>
+<p>Road closure -&gt; more pedestrians in the area &gt; The road’s new purpose as a path and park makes it popular with walkers/runners/cyclists.</p>
+<p>More pedestrians in the area -&gt; more wildlife observations &gt; Walking, running, and cycling are activities that are far more conducive to recording wildlife with iNaturalist than driving is.</p>
+<p>iNaturalist increasing in popularity over time -&gt; more wildlife observations &gt; iNaturalist may have increased in popularity over time (there is probably a way to access public iNaturalist user data), which would mean that more observations will have been recorded in more recent years.</p>
 </section>
 <section id="statistical-model" class="level2">
 <h2 class="anchored" data-anchor-id="statistical-model">Statistical model</h2>
-<p>We will fit a __ model</p>
-<p>with road closure as the main predictor, since the main idea of the project is to look at the effects of this change. Here, the number of pedestrians in the area is a mediator, and we likely can exclude it. The increasing popularity of iNaturalist might be considered a confounder. We may have to include this confounding variable.</p>
+<p>The statistical approach needs to account for temporal changes in sampling effort. iNaturalist has become more popular over time, so there will be more observations post-closure simply in terms of sheer volume. We need to take this into account.</p>
+<p>The model will have road closure as the main predictor, since the main idea of the project is to look at the effects of this change. Here, the number of pedestrians in the area is a mediator, and we likely can exclude it. The increasing popularity of iNaturalist might be considered a confounder. We may have to include this confounding variable.</p>
+</section>
+<section id="issues" class="level2">
+<h2 class="anchored" data-anchor-id="issues">Issues</h2>
+<p>The main issue is the increasing popularity of iNaturalist over time. The site has gained hundreds of thousands of new users over the last half-decade. How can we know that an increase in observations is due to increased wildlife presence rather than simply increased observer presence?</p>
+<div class="cell">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(tidyverse)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-stderr">
+<pre><code>── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──
+✔ dplyr     1.2.1     ✔ readr     2.2.0
+✔ forcats   1.0.1     ✔ stringr   1.6.0
+✔ ggplot2   4.0.3     ✔ tibble    3.3.1
+✔ lubridate 1.9.5     ✔ tidyr     1.3.2
+✔ purrr     1.2.2     
+── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──
+✖ dplyr::filter() masks stats::filter()
+✖ dplyr::lag()    masks stats::lag()
+ℹ Use the conflicted package (&lt;http://conflicted.r-lib.org/&gt;) to force all conflicts to become errors</code></pre>
+</div>
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(dplyr)</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(lubridate)</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>inat <span class="ot">&lt;-</span> <span class="fu">read_csv</span>(<span class="st">"data/observations-795614.csv"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output cell-output-stderr">
+<pre><code>Rows: 845 Columns: 11
+── Column specification ────────────────────────────────────────────────────────
+Delimiter: ","
+chr  (6): time_observed_at, image_url, tag_list, scientific_name, common_nam...
+dbl  (4): id, latitude, longitude, taxon_id
+date (1): observed_on
+
+ℹ Use `spec()` to retrieve the full column specification for this data.
+ℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.</code></pre>
+</div>
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>year_counts <span class="ot">&lt;-</span> inat <span class="sc">|&gt;</span> </span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>    <span class="fu">count</span>(<span class="at">year =</span> <span class="fu">year</span>(observed_on), <span class="at">name =</span> <span class="st">"n_obs"</span>)</span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(year_counts, <span class="fu">aes</span>(<span class="fu">factor</span>(year), n_obs)) <span class="sc">+</span></span>
+<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_col</span>() <span class="sc">+</span></span>
+<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">x =</span> <span class="st">"Year"</span>, <span class="at">y =</span> <span class="st">"Number of observations"</span>, <span class="at">title =</span> <span class="st">"Number of iNaturalist Observations by Year"</span>, <span class="at">caption =</span> <span class="st">"Year-over-year total number of iNaturalist observations recorded on Sunset Dunes Park in San Francisco"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="blogpost_files/figure-html/unnamed-chunk-2-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>One solution is to simply compare the <em>proportions</em> of those species that I think will be most impacted by the road closure. If the proportion of the total observations that skunks/coyotes/etc make up increases post-closure, we can hypothesize that the road closure had a positive impact on these species.</p>
 </section>
 <section id="conclusions" class="level2">
 <h2 class="anchored" data-anchor-id="conclusions">Conclusions</h2>
+<div class="cell">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(inat, <span class="fu">aes</span>(latitude, longitude)) <span class="sc">+</span></span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>    <span class="fu">geom_point</span>(<span class="fu">aes</span>(<span class="at">color =</span> <span class="fu">factor</span>(iconic_taxon_name))) <span class="sc">+</span></span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>    <span class="fu">labs</span>(<span class="at">x =</span> <span class="st">"Latitude"</span>, <span class="at">y =</span> <span class="st">"Longitude"</span>, <span class="at">title =</span> <span class="st">"Spatial Distribution of iNaturalist Observations by Taxon"</span>, <span class="at">color =</span> <span class="st">"Taxon"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="blogpost_files/figure-html/unnamed-chunk-3-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
 </section>
 <section id="key-takeaways" class="level2">
 <h2 class="anchored" data-anchor-id="key-takeaways">Key takeaways</h2>
@@ -125,7 +291,6 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="questions-for-feedback" class="level2">
 <h2 class="anchored" data-anchor-id="questions-for-feedback">Questions for feedback</h2>
-</section>
 </section>
 
 </main>

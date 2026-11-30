@@ -62,6 +62,10 @@ The model will have road closure as the main predictor, since the main idea of t
 The main issue is the increasing popularity of iNaturalist over time.  The site has gained hundreds of thousands of new users over the last half-decade.  How can we know that an increase in observations is due to increased wildlife presence rather than simply increased observer presence?
 
 ```{r}
+library(tidyverse)
+library(dplyr)
+library(lubridate)
+inat <- read_csv("data/observations-795614.csv")
 year_counts <- inat |> 
     count(year = year(observed_on), name = "n_obs")
 ggplot(year_counts, aes(factor(year), n_obs)) +
