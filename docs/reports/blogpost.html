@@ -44,35 +44,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="blogpost_files/libs/quarto-diagram/mermaid-init.js"></script>
 <link href="blogpost_files/libs/quarto-diagram/mermaid.css" rel="stylesheet">
 
-  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
-
-<script type="text/javascript">
-const typesetMath = (el) => {
-  if (window.MathJax) {
-    // MathJax Typeset
-    window.MathJax.typeset([el]);
-  } else if (window.katex) {
-    // KaTeX Render
-    var mathElements = el.getElementsByClassName("math");
-    var macros = [];
-    for (var i = 0; i < mathElements.length; i++) {
-      var texText = mathElements[i].firstChild;
-      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
-        window.katex.render(texText.data, mathElements[i], {
-          displayMode: mathElements[i].classList.contains('display'),
-          throwOnError: false,
-          macros: macros,
-          fleqn: false
-        });
-      }
-    }
-  }
-}
-window.Quarto = {
-  typesetMath
-};
-</script>
 
 </head>
 
@@ -85,99 +56,76 @@ window.Quarto = {
 
 
 
-<section id="references" class="level1">
-<h1>References:</h1>
-<p>“INaturalist.” iNaturalist, 2008. https://www.inaturalist.org/.</p>
-<p>“Seek by iNaturalist · iNaturalist.” iNaturalist.org, June 2023. https://www.inaturalist.org/pages/seek_app.</p>
-<p>Backstrom, Louis J., Corey T. Callaghan, Hannah Worthington, Richard A. Fuller, and Alison Johnston. “Estimating Sampling Biases in Citizen Science Datasets.” Ibis 167, no. 1 (June 28, 2024): 73–87. https://doi.org/10.1111/ibi.13343.</p>
-<p>Díaz-Calafat, Joan, Sebastià Jaume-Ramis, Karen Soacha, Ana Álvarez, and Jaume Piera. “Revealing Biases in Insect Observations: A Comparative Analysis between Academic and Citizen Science Data.” PLOS ONE 19, no. 7 (July 18, 2024). https://doi.org/10.1371/journal.pone.0305757.</p>
-<p>Robinson, Orin J., Viviana Ruiz‐Gutierrez, and Daniel Fink. “Correcting for Bias in Distribution Modelling for Rare Species Using Citizen Science Data.” Diversity and Distributions 24, no. 4 (December 27, 2017): 460–72. https://doi.org/10.1111/ddi.12698.</p>
-<p>Geldmann, Jonas, Jacob Heilmann‐Clausen, Thomas E. Holm, Irina Levinsky, Bo Markussen, Kent Olsen, Carsten Rahbek, and Anders P. Tøttrup. “What Determines Spatial Bias in Citizen Science? Exploring Four Recording Schemes with Different Proficiency Requirements.” Diversity and Distributions 22, no. 11 (August 21, 2016): 1139–49. https://doi.org/10.1111/ddi.12477.</p>
-<p>Bird, Tomas J., Amanda E. Bates, Jonathan S. Lefcheck, Nicole A. Hill, Russell J. Thomson, Graham J. Edgar, Rick D. Stuart-Smith, et al.&nbsp;“Statistical Solutions for Error and Bias in Global Citizen Science Datasets.” Biological Conservation 173 (May 2014): 144–54. https://doi.org/10.1016/j.biocon.2013.07.037.</p>
+<section id="a-boon-for-wildlife-using-citizen-science-data-to-assess-the-ecological-impacts-of-the-creation-of-one-of-san-franciscos-newest-parks-sunset-dunes" class="level1">
+<h1>A boon for wildlife? Using citizen science data to assess the ecological impacts of the creation of one of San Francisco’s newest parks, Sunset Dunes</h1>
+<section id="background" class="level2">
+<h2 class="anchored" data-anchor-id="background">Background</h2>
+<p>The Great Highway was a 3.8-mile section of beachside roadway in San Francisco, built in the 1920s. It led nowhere and was extraordinarily costly to maintain due to constant sand buildup, but was popular due to its scenic nature. It was closed to cars during the 2020 Covid-19 pandemic due to low traffic and costly maintenance. It became enormously popular during that time as a site for walking, running, and cycling. Based on this newfound popularity as a recreation site, the roadway was closed again in December 2022 and eventually converted into a permanent park called Sunset Dunes, complete with benches, art displays, a skatepark, and a children’s playground. This decision has been extremely divisive, with multiple government officials facing recall elections due to anger over their percieved role in the closure and stance in the debate. The question of keeping the road closed has been placed on the ballot to be decided by city voters three times since 2022, with the most recent time being the fall 2026 election.</p>
+<p>The arguments in favor of the park have so far focused on its value as a recreation site. Little attention has been given to the closure’s impact on the ecology and biodiversity of San Francisco’s Sunset neighborhood, which has the potential to lend an important new angle to the argument for keeping and funding the park. A 2024 report by the San Francisco Estuary Institute argued that long-term closure of the roadway would <em>likely</em> have a large positive impact on San Francisco’s urban ecology, thanks to the Great Highway’s location as a linkage between two larger parks (Golden Gate Park and Lake Merced). Using iNaturalist data from before and after the road closure, I hope to demonstrate the positive results put forward by this report.</p>
+<iframe src="eds222-final-project/files/domus-sunset-dunes-san-francisco-01.jpeg.foto.rmedium.jpg.pdf" width="100%" height="600px"></iframe>
 </section>
-<section id="below-is-my-proposal-from-hw2" class="level1">
-<h1>BELOW is my PROPOSAL from HW2</h1>
-<section id="your-question-and-data" class="level2">
-<h2 class="anchored" data-anchor-id="your-question-and-data">1. Your question and data</h2>
-<ol type="1">
-<li>State your question in one sentence. If it changed since your exploratory analysis, briefly explain how and why.</li>
-</ol>
-<p>Has the 2022 closure of San Francisco’s Great Highway and subsequent conversion into a park (Sunset Dunes) increased the amount of wildlife frequenting the park and surrounding neighborhood? This will be quantified using iNaturalist data, specifically using observations of several key native species (Red-Tailed Hawk, Snowy Plover, Common Racoon, Anna’s Hummingbird, Yellow-faced Bumble Bee, White-Crowned Sparrow)</p>
-<ol start="2" type="1">
-<li>In one paragraph, give the context for your question: why it matters, to whom, and what is already known about it. Cite at least <strong>two sources</strong> (these can be scientific literature, news articles, government reports, or any other reputable source).</li>
-</ol>
-<p>The Great Highway was a 3.8-mile section of coastal roadway in San Francisco. It was closed to traffic during the 2020 Covid-19 pandemic due to low traffic and costly maintenance. It became popular during that time as a site for walking, running, and cycling. Due to this popularity as a recreation site, the roadway was closed again in December 2022 and eventually converted into a park called Sunset Dunes (https://www.sfmta.com/projects/great-highway-pilot-project). This decision has been extremely divisive, with multiple government officials being recalled over their role in the debate. The question of keeping the road closed has been placed on the ballot to be decided by city voters three times since 2022, with the most recent time being the current election (https://sfstandard.com/2026/10/22/great-highway-prop-g-sunset-dunes-forever-war/). The arguments in favor of the park have so far focused on its value as a recreation site. I believe that uncovering the impact on the ecology and biodiversity of San Francisco’s Sunset neighborhood can lend an important new angle to the argument for keeping the park. A 2024 report by the San Francisco Estuary Institute argued that long-term closure of the roadway would likely have a large positive impact on San Francisco’s urban ecology, thanks to the Great Highway’s location as a linkage between two larger parks (https://www.kqed.org/news/12009607/turning-sfs-great-highway-park-major-ecological-benefits-report-says). Using iNaturalist data from before and after the road closure, I hope to demonstrate the positive results put forward by this report.</p>
-<ol start="3" type="1">
-<li>Describe your data in a few sentences: the source, who collected it and how, what one row represents, and the response variable you’re most interested in.</li>
-</ol>
-<p>The data for this project consists of iNaturalist observations, which are citizen science observations of wildlife generated by users of the iNaturalist app. One row in this data consists of one observation, and includes the datetime of observation, coordinates in latitude/longitude form, scientific name, common name, a description generated by the user, and whether or not the observed species was wild or domestic/cultivated (useful so that we can ensure the data is filtered to only wild native species). The response variable that I am most interested in is the number or frequency of observations, and how that varies over three time periods/states: highway (prior to April 2020, and then August 2021 to December 2022), initial closure (April 2020 to August 2021, when there were no cars on the road, but the park improvements such as native plant planters were not yet in place), and semi-permanent (December 2022 to present).</p>
-<ol start="4" type="1">
-<li>Include the one figure from your exploratory analysis (or create a new one) that best shows the relationship between your response and explanatory variables.</li>
-</ol>
-<p>The expected relationship will likely best be shown through bar graphs comparing pre-closure and post-closure sightings, with one bar per species per time period/state.</p>
+<section id="hypothesis-and-data-selection" class="level2">
+<h2 class="anchored" data-anchor-id="hypothesis-and-data-selection">Hypothesis and data selection</h2>
+<p>To answer this question, I chose to use citizen science data from the popular platform iNaturalist. This website allows users to upload observations of plants and animals that they see, complete with a photo, timestamp, geographic information, and the user’s guess as to the identity of the observation. After several users concur on an ID, the observation is labeled as “research-grade”.</p>
+<p>In today’s tech-heavy world, citizen science platforms like iNaturalist are becoming increasingly prevalent and useful in assessing species ranges and distributions, documenting new species, and quantifying biodiversity shifts and effects of environmental change. iNaturalist, the most popular of these platforms, contained over 260 million unique observations from over 3 million global users as of 2026.</p>
+<p>The iNaturalist site has a very useful tool that allows users to draw polygons on the map and download only those observations that fall within the polygon. For this project, I drew a polygon around Sunset Dunes, extending a couple blocks into the neighborhoods to the east and several hundred feet into the ocean to the west. I used only “research grade” observations for this project, and selected only those columns that were relevant. One row in the dataset consists of one observation, and includes the datetime of observation, coordinates in latitude/longitude form, scientific name, common name, a description generated by the user, and whether or not the observed species was wild or domestic/cultivated (useful so that we can ensure the data is filtered to only wild native species). The response variable that I am most interested in is the number or frequency of observations, and how that varies over three time periods/states: highway (prior to April 2020, and then August 2021 to December 2022), initial closure (April 2020 to August 2021, when there were no cars on the road, but the park improvements such as native plant planters were not yet in place), and semi-permanent (December 2022 to present).</p>
+<p>I hypothesize that the frequency and volume of wildlife observations will increase post-closure, as the park now provides a corridor between other sites known to have large concentrations of wildlife. I predict that this trend will be particularly pronounced for larger ground species (coyotes, skunks) but also for birds, insects,and small mammals.</p>
 </section>
 <section id="causal-relationships" class="level2">
-<h2 class="anchored" data-anchor-id="causal-relationships">2. Causal relationships</h2>
-<ol type="1">
-<li>Draw a directed acyclic graph (DAG) of the causal relationships you think connect your explanatory variable to your response. Include at least one other variable that affects your response, and at least one potential <strong>confounder</strong> (a variable that affects both your explanatory and response variables). You may draw it by hand and include a photo, or use a tool like <code>mermaid</code> (see below).</li>
-</ol>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><embed src="dag_image.pdf.pdf" class="img-fluid"></p>
-<figcaption>DAG Image</figcaption>
-</figure>
-</div>
-<ol start="2" type="1">
-<li>Explain each arrow in your DAG in one sentence. Why do you think that causal relationship exists?</li>
-</ol>
-<p>Road closure -&gt; more urban wildlife The closure of the road to vehicle traffic makes it easier for wildlife to cross the road as well as use it as a corridor at night. More urban wildlife -&gt; more wildlife observations If there is more density/volume of wildlife, it is more likely that people will be observing and recording wildlife. Road closure -&gt; more pedestrians in the area The road’s new purpose as a path and park makes it popular with walkers/runners/cyclists. More pedestrians in the area -&gt; more wildlife observations Walking, running, and cycling are activities that are far more conducive to recording wildlife with iNaturalist than driving is. iNaturalist increasing in popularity over time -&gt; more wildlife observations iNaturalist may have increased in popularity over time (there is probably a way to access public iNaturalist user data), which would mean that more observations will have been recorded in more recent years.</p>
-<ol start="3" type="1">
-<li>Which variables in your DAG are in your data? Which are not? How might the missing variables bias your results?</li>
-</ol>
-<p>The road closure is in the data in terms of the time periods that we will be comparing. The number of wildlife observations is in the data as the response variable. The amount of urban wildlife is what we are hoping to infer from the iNaturalist data. The number of pedestrians in the area and the increasing popularity of iNaturalist are not in the data, but data for both of these variables can be found online. Particularly the changing popularity of iNaturalist observations is likely to bias the results, since we will see more observations more recently (corresponding to the years where the road is closed, but this may be simply due to more people using iNaturalist rather than more actual wildlife sightings).</p>
-<blockquote class="blockquote">
-<p>[!TIP] Recall the Simpson’s paradox example from this homework: the relationship between distance to the freeway and soil lead changed substantially once we accounted for area. A DAG is how you anticipate problems like that <em>before</em> fitting your model.</p>
-</blockquote>
-<blockquote class="blockquote">
-<p>[!TIP] <a href="https://quarto.org/docs/authoring/diagrams.html">Mermaid</a> is a tool for making diagrams that you can use in Quarto to make DAGs. Here’s an example of a DAG where <span class="math inline">\(x_1\)</span> and <span class="math inline">\(x_2\)</span> have causal effects on <span class="math inline">\(y\)</span>, and <span class="math inline">\(x_2\)</span> has an effect on <span class="math inline">\(x_1\)</span>. In this example, <span class="math inline">\(x_2\)</span> is a <em>confounder</em> of the relationship between <span class="math inline">\(x_1\)</span> and <span class="math inline">\(y\)</span>.</p>
-</blockquote>
+<h2 class="anchored" data-anchor-id="causal-relationships">Causal relationships</h2>
 <div class="cell" data-layout-align="default">
 <div class="cell-output-display">
 <div>
 <p></p><figure class="figure"><p></p>
 <div>
 <pre class="mermaid mermaid-js">flowchart LR
-  x1 --&gt; y
-  x2 --&gt; x1
-  x2 --&gt; y
+  road_closure --&gt; wildlife
+  wildlife --&gt; observations
+  road_closure --&gt; pedestrians
+  pedestrians --&gt; observations
+  popularity --&gt; observations
 </pre>
 </div>
 <p></p></figure><p></p>
 </div>
 </div>
 </div>
+<p>The above DAG (directed acyclic graph) shows the relationships between variables in this scenario. Below are the expected relationships: Road closure -&gt; more urban wildlife The closure of the road to vehicle traffic makes it easier for wildlife to cross the road as well as use it as a corridor at night. More urban wildlife -&gt; more wildlife observations If there is more density/volume of wildlife, it is more likely that people will be observing and recording wildlife. Road closure -&gt; more pedestrians in the area The road’s new purpose as a path and park makes it popular with walkers/runners/cyclists. More pedestrians in the area -&gt; more wildlife observations Walking, running, and cycling are activities that are far more conducive to recording wildlife with iNaturalist than driving is. iNaturalist increasing in popularity over time -&gt; more wildlife observations iNaturalist may have increased in popularity over time (there is probably a way to access public iNaturalist user data), which would mean that more observations will have been recorded in more recent years.</p>
 </section>
-<section id="modeling-considerations" class="level2">
-<h2 class="anchored" data-anchor-id="modeling-considerations">3. Modeling considerations</h2>
-<ol type="1">
-<li>Describe which variables you intend to include as predictors, and explain why you will use them in your model. Use your DAG to justify which variables you include and which you leave out.</li>
-</ol>
-<p>I intend to include road closure as the main predictor, since the main idea of the project was to look at the effects of this change. Here, the number of pedestrians in the area is a mediator, and we likely can exclude it. The increasing popularity of iNaturalist might be considered a confounder. We may have to include this confounding variable.</p>
-<ol start="2" type="1">
-<li>What is the <em>type</em> of your response variable? Is it continuous or discrete? If it’s continuous, is it bounded on the lower or upper end, like a strictly positive variable (0, Inf) or a proportion (0, 1)? If it’s discrete, is it counts or categories? The <em>type</em> of your response variable will guide your modeling choices later, after we cover generalized linear models.</li>
-</ol>
-<p>The response variable is discrete (counts), bounded on the lower end by zero and by nature a strictly positive variable (you can’t have negative wildlife counts).</p>
-<ol start="3" type="1">
-<li>State your <em>scientific</em> hypothesis in plain language. Then state the <em>statistical</em> null and alternative hypotheses in terms of a specific predictor variable’s coefficient in your model.</li>
-</ol>
-<p>Scientific hypothesis: The 2022 closure of the Great Highway and it’s subsequent conversion to a park has increased the amount of wildlife in the area.</p>
-<p>H0: post-closure wildlife counts/observation frequencies do not significantly differ from pre-closure counts/observation frequencies.</p>
-<p>HA: post-closure wildlife counts/observation frequencies are higher than pre-closure counts/observation frequencies.</p>
+<section id="statistical-model" class="level2">
+<h2 class="anchored" data-anchor-id="statistical-model">Statistical model</h2>
+<p>We will fit a __ model</p>
+<p>with road closure as the main predictor, since the main idea of the project is to look at the effects of this change. Here, the number of pedestrians in the area is a mediator, and we likely can exclude it. The increasing popularity of iNaturalist might be considered a confounder. We may have to include this confounding variable.</p>
+</section>
+<section id="conclusions" class="level2">
+<h2 class="anchored" data-anchor-id="conclusions">Conclusions</h2>
+</section>
+<section id="key-takeaways" class="level2">
+<h2 class="anchored" data-anchor-id="key-takeaways">Key takeaways</h2>
+</section>
+<section id="references" class="level2">
+<h2 class="anchored" data-anchor-id="references">References:</h2>
+<section id="data-sources" class="level3">
+<h3 class="anchored" data-anchor-id="data-sources">Data Sources</h3>
+<p>“INaturalist.” iNaturalist, 2008. https://www.inaturalist.org/.</p>
+</section>
+<section id="statistical-models-bias-best-approaches-for-citizen-science-data" class="level3">
+<h3 class="anchored" data-anchor-id="statistical-models-bias-best-approaches-for-citizen-science-data">Statistical models, bias, best approaches for citizen science data</h3>
+<p>Backstrom, Louis J., Corey T. Callaghan, Hannah Worthington, Richard A. Fuller, and Alison Johnston. “Estimating Sampling Biases in Citizen Science Datasets.” Ibis 167, no. 1 (June 28, 2024): 73–87. https://doi.org/10.1111/ibi.13343.</p>
+<p>Díaz-Calafat, Joan, Sebastià Jaume-Ramis, Karen Soacha, Ana Álvarez, and Jaume Piera. “Revealing Biases in Insect Observations: A Comparative Analysis between Academic and Citizen Science Data.” PLOS ONE 19, no. 7 (July 18, 2024). https://doi.org/10.1371/journal.pone.0305757.</p>
+<p>Robinson, Orin J., Viviana Ruiz‐Gutierrez, and Daniel Fink. “Correcting for Bias in Distribution Modelling for Rare Species Using Citizen Science Data.” Diversity and Distributions 24, no. 4 (December 27, 2017): 460–72. https://doi.org/10.1111/ddi.12698.</p>
+<p>Geldmann, Jonas, Jacob Heilmann‐Clausen, Thomas E. Holm, Irina Levinsky, Bo Markussen, Kent Olsen, Carsten Rahbek, and Anders P. Tøttrup. “What Determines Spatial Bias in Citizen Science? Exploring Four Recording Schemes with Different Proficiency Requirements.” Diversity and Distributions 22, no. 11 (August 21, 2016): 1139–49. https://doi.org/10.1111/ddi.12477.</p>
+<p>Bird, Tomas J., Amanda E. Bates, Jonathan S. Lefcheck, Nicole A. Hill, Russell J. Thomson, Graham J. Edgar, Rick D. Stuart-Smith, et al.&nbsp;“Statistical Solutions for Error and Bias in Global Citizen Science Datasets.” Biological Conservation 173 (May 2014): 144–54. https://doi.org/10.1016/j.biocon.2013.07.037.</p>
+</section>
+<section id="context-and-history" class="level3">
+<h3 class="anchored" data-anchor-id="context-and-history">Context and history</h3>
+<p>Lara, Juan Carlos. “Turning SF’s Great Highway into a Park Will Have Major Ecological Benefits, Report Says.” KQED, October 17, 2024. https://www.kqed.org/news/12009607/turning-sfs-great-highway-park-major-ecological-benefits-report-says.</p>
+<p>Leahy, Garrett. “San Francisco’s Forever War: Sunset Dunes Goes to the Ballot for a 3rd Time.” San Francisco Standard, October 22, 2026. https://sfstandard.com/2026/10/22/great-highway-prop-g-sunset-dunes-forever-war/.</p>
+<p>San Francisco Municipal Transportation Agency. “Great Highway Pilot Project.” SFMTA. Accessed November 29, 2026. https://www.sfmta.com/projects/great-highway-pilot-project.</p>
+</section>
 </section>
 <section id="questions-for-feedback" class="level2">
-<h2 class="anchored" data-anchor-id="questions-for-feedback">4. Questions for feedback</h2>
-<p>What part of your analysis are you least sure about? What specific feedback would help you most?</p>
-<p>I am unsure about the DAGs, specifically which variables to exclude vs include.</p>
+<h2 class="anchored" data-anchor-id="questions-for-feedback">Questions for feedback</h2>
 </section>
 </section>
 
