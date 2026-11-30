@@ -1,0 +1,846 @@
+id,observed_on,time_observed_at,image_url,tag_list,latitude,longitude,scientific_name,common_name,iconic_taxon_name,taxon_id
+342753,2013-07-23,2013-07-23 17:11:07 UTC,https://static.inaturalist.org/photos/426701/medium.jpg,"",37.7364578247,-122.5081863403,Chrysaora fuscescens,Golden Sea Nettle,Animalia,48479
+342774,2013-07-23,2013-07-23 18:31:01 UTC,https://static.inaturalist.org/photos/428973/medium.jpg,"",37.7411651611,-122.508392334,Cancer productus,Red Rock Crab,Animalia,47826
+409607,2013-09-26,2013-09-26 17:40:46 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/512396/medium.jpg,"",37.7445333333,-122.5084083333,Larus heermanni,Heermann's Gull,Aves,4353
+409623,2013-09-26,2013-09-26 17:41:12 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/512432/medium.jpg,"",37.7442666667,-122.5084216667,Corvus corax,Common Raven,Aves,8010
+493560,2014-01-04,2014-01-04 19:54:13 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/624729/medium.jpg,"",37.73968,-122.5082083333,Siliqua patula,Pacific Razor Clam,Mollusca,117615
+493570,2014-01-04,2014-01-04 19:55:36 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/624740/medium.jpg,"",37.7405166667,-122.5083083333,Clinocardium nuttallii,Nuttall's Cockle,Mollusca,69925
+593151,2014-03-28,2014-03-28 17:00:14 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/750977/medium.JPG,"",37.7395305556,-122.5079888889,Siliqua patula,Pacific Razor Clam,Mollusca,117615
+768980,2014-07-04,2014-07-04 19:45:20 UTC,https://static.inaturalist.org/photos/966100/medium.jpg,"",37.7373213787,-122.5080276747,Paraconcavus pacificus,Red-striped Acorn Barnacle,Animalia,296099
+846535,2014-08-24,2014-08-24 23:32:27 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/1071954/medium.jpg,"",37.7379216667,-122.5082166667,Velella velella,By-the-wind Sailor,Animalia,59698
+1265408,2015-03-01,2015-03-01 23:23:17 UTC,https://static.inaturalist.org/photos/1588299/medium.jpg,"",37.7461090088,-122.5079116821,Larus brachyrhynchus,Short-billed Gull,Aves,1286964
+1280402,2014-03-08,2014-03-09 01:34:36 UTC,https://static.inaturalist.org/photos/1605937/medium.jpg,"",37.744734,-122.507987,Limosa fedoa,Marbled Godwit,Aves,3954
+1545703,2015-05-25,2015-05-26 01:46:40 UTC,https://static.inaturalist.org/photos/1914626/medium.jpg,,37.7415583333,-122.507995,Ambrosia chamissonis,silver beachweed,Plantae,71135
+2948998,2016-04-16,2016-04-16 17:46:34 UTC,https://static.inaturalist.org/photos/3382108/medium.JPG,"",37.745277,-122.507987,Corvus corax,Common Raven,Aves,8010
+2949034,2016-04-16,2016-04-16 18:12:49 UTC,https://static.inaturalist.org/photos/3382120/medium.JPG,"",37.747313,-122.508417,Limosa fedoa,Marbled Godwit,Aves,3954
+2949141,2016-04-16,2016-04-16 18:13:23 UTC,https://static.inaturalist.org/photos/3382271/medium.JPG,"",37.748413,-122.508173,Numenius hudsonicus,Hudsonian Whimbrel,Aves,1188213
+2976646,2016-04-19,2016-04-19 21:07:40 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/3420891/medium.jpg,,37.7362783333,-122.5080116667,Emerita analoga,Pacific Sand Crab,Animalia,47414
+2988805,2016-04-20,2016-04-21 01:52:18 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/3436839/medium.jpeg,"",37.7427994122,-122.5078827515,Ambrosia chamissonis,silver beachweed,Plantae,71135
+3018239,2016-04-22,2016-04-23 00:30:53 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/3472590/medium.jpg,"",37.7483487395,-122.5083703258,Macrocystis pyrifera,Giant Kelp,Chromista,124748
+3018242,2016-04-22,2016-04-23 00:38:24 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/3472599/medium.jpg,"",37.7489180611,-122.5084145743,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+3167697,2016-05-13,,https://inaturalist-open-data.s3.amazonaws.com/photos/3662915/medium.JPG,"",37.74201,-122.50818,Entosphenus tridentatus,Pacific Lamprey,Animalia,219216
+3312513,2016-05-22,2016-05-22 18:22:40 UTC,https://static.inaturalist.org/photos/3828772/medium.JPG,"",37.737508,-122.507887,Larus occidentalis,Western Gull,Aves,4345
+3899670,2014-12-29,2014-12-29 16:29:46 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/4582006/medium.jpg,"",37.740109,-122.50833,Chroicocephalus philadelphia,Bonaparte's Gull,Aves,144502
+3899671,2014-12-29,2014-12-29 16:10:18 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/4582007/medium.jpg,"",37.740109,-122.50833,Numenius hudsonicus,Hudsonian Whimbrel,Aves,1188213
+5100627,2017-02-12,2017-02-12 21:15:40 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/6269647/medium.jpg,,37.7417931824,-122.5081631794,Metacarcinus magister,Dungeness Crab,Animalia,63697
+5165014,2017-02-23,2017-02-23 20:05:24 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/6366616/medium.jpg,"",37.7411794143,-122.5080827933,Balanus glandula,Pacific Acorn Barnacle,Animalia,81610
+5286943,2017-03-11,2017-03-12 04:16:00 UTC,https://static.inaturalist.org/photos/6538558/medium.jpeg,"",37.749125,-122.508004,Pluvialis squatarola,Black-bellied Plover,Aves,4892
+5548253,2017-04-02,2017-04-03 00:38:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/6850029/medium.jpeg,"",37.7425305556,-122.5078361111,Camissoniopsis cheiranthifolia,beach suncup,Plantae,75976
+5548480,2017-04-02,2017-04-03 00:39:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/6850330/medium.jpeg,"",37.743225,-122.5079194444,Artemisia pycnocephala,coastal sagewort,Plantae,60952
+5625814,2017-04-09,2017-04-09 17:52:21 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/6956587/medium.jpg,"",37.7443366667,-122.50785,Camissoniopsis cheiranthifolia,beach suncup,Plantae,75976
+5625830,2017-04-09,2017-04-09 17:52:01 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/6956606/medium.jpg,"",37.7443883333,-122.50792,Plantago maritima,Sea Plantain,Plantae,68543
+5698355,2017-04-14,2017-04-14 16:55:00 UTC,https://static.inaturalist.org/photos/7058672/medium.jpeg,"",37.7454715562,-122.5083732624,Larus occidentalis,Western Gull,Aves,4345
+5698357,2017-04-14,2017-04-14 16:50:00 UTC,https://static.inaturalist.org/photos/7058683/medium.jpeg,"",37.7454715602,-122.5082874298,Larus occidentalis,Western Gull,Aves,4345
+5735084,2017-04-15,2017-04-15 17:08:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/7113844/medium.jpeg,"",37.76025,-122.5082777778,Corvus corax,Common Raven,Aves,8010
+5736735,2017-04-15,2017-04-15 18:50:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/7116339/medium.jpeg,"",37.7435527778,-122.50805,Ambrosia chamissonis,silver beachweed,Plantae,71135
+6912334,2017-07-03,2017-07-04 03:18:31 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/8824808/medium.jpg,"",37.7379667014,-122.5078784769,Pelecanus occidentalis,Brown Pelican,Aves,4328
+6912336,2017-07-03,2017-07-04 03:23:25 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/8824811/medium.jpg,"",37.7385171829,-122.5081074705,Phoca vitulina,Harbor Seal,Mammalia,41708
+7077950,2017-07-16,2017-07-16 17:24:52 UTC,https://static.inaturalist.org/photos/9091469/medium.jpg,"",37.736725,-122.5080416667,Beringraja binoculata,Big Skate,Animalia,607477
+7693623,2017-08-28,2017-08-28 23:19:11 UTC,https://static.inaturalist.org/photos/10082777/medium.jpg,"",37.743156692,-122.5080035349,Ambrosia chamissonis,silver beachweed,Plantae,71135
+7849437,2017-09-09,2017-09-09 20:12:08 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/10339227/medium.jpg,"",37.7376508294,-122.5080999267,Numenius americanus,Long-billed Curlew,Aves,3906
+8075436,2017-09-24,2017-09-24 20:17:36 UTC,https://static.inaturalist.org/photos/10705113/medium.jpeg,"",37.7498164,-122.5081788,Leptoglossus occidentalis,Western Conifer Seed Bug,Insecta,67771
+8253308,2017-10-04,2017-10-04 16:19:20 UTC,https://static.inaturalist.org/photos/10945956/medium.jpg,"",37.7442971338,-122.5081564208,Uria aalge,Common Murre,Aves,4519
+9515030,2017-10-11,2017-10-11 22:16:04 UTC,https://static.inaturalist.org/photos/12969975/medium.jpg,"",37.7479737435,-122.5079131975,Setophaga townsendi,Townsend's Warbler,Aves,145255
+9515037,2017-04-04,2017-04-05 01:21:43 UTC,https://static.inaturalist.org/photos/12970013/medium.jpg,"",37.7494790809,-122.5081658453,Astur cooperii,Cooper's Hawk,Aves,1579017
+9591098,2015-10-10,,https://inaturalist-open-data.s3.amazonaws.com/photos/13082745/medium.jpg,"",37.742587,-122.508363,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+9591110,2015-10-10,,https://inaturalist-open-data.s3.amazonaws.com/photos/13082768/medium.jpg,"",37.742587,-122.508363,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+9591116,2015-10-10,,https://inaturalist-open-data.s3.amazonaws.com/photos/13082886/medium.jpg,"",37.742587,-122.508363,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+9591159,2015-10-10,,https://inaturalist-open-data.s3.amazonaws.com/photos/13082911/medium.jpg,"",37.742587,-122.508363,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+9628085,2018-01-19,2018-01-19 21:03:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/13143761/medium.jpg,"",37.7473366667,-122.50816,Aechmophorus clarkii,Clark's Grebe,Aves,4234
+9783590,2018-02-07,2018-02-08 00:14:11 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/13393347/medium.jpeg,"",37.7372055054,-122.5081787109,Polyorchis penicillatus,Red-eye Medusa,Animalia,51640
+9941856,2018-02-17,2018-02-17 22:36:48 UTC,https://static.inaturalist.org/photos/13645269/medium.jpg,"",37.7562075667,-122.5082943869,Peziza vesiculosa,blistered cup,Fungi,118007
+10981715,2018-04-15,2018-04-15 20:10:28 UTC,https://static.inaturalist.org/photos/15465503/medium.jpg,"",37.73842,-122.5080716667,Numenius hudsonicus,Hudsonian Whimbrel,Aves,1188213
+10992035,2018-04-15,2018-04-15 20:10:28 UTC,https://static.inaturalist.org/photos/15484618/medium.jpg,"",37.73842,-122.5080716667,Numenius hudsonicus,Hudsonian Whimbrel,Aves,1188213
+11344542,2018-04-22,2018-04-22 22:22:53 UTC,https://static.inaturalist.org/photos/16159247/medium.jpg,"",37.7396383333,-122.5081466667,Larus brachyrhynchus,Short-billed Gull,Aves,1286964
+13091772,2018-06-03,2018-06-03 19:07:23 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/19073907/medium.jpeg,"",37.7616653442,-122.5083312988,Eschscholzia californica,California poppy,Plantae,48225
+13720346,2018-06-11,2018-06-12 03:36:37 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/20214740/medium.jpeg,"",37.7369346619,-122.5079269409,Scrippsia pacifica,Giant Bell Jelly,Animalia,337277
+14059115,2018-07-04,2018-07-04 22:12:04 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/20806617/medium.jpg,"",37.7381627122,-122.5084027649,Fulmarus glacialis,Northern Fulmar,Aves,4180
+14094724,2018-07-05,2018-07-06 00:48:52 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/20871174/medium.jpg,"",37.737821443,-122.5083575026,Uria aalge,Common Murre,Aves,4519
+14094737,2018-07-05,2018-07-06 00:49:35 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/20871222/medium.jpg,"",37.7378143603,-122.5083583408,Mola mola,Common Mola,Actinopterygii,49601
+14095828,2018-07-05,2018-07-06 03:28:54 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/20873249/medium.jpg,"",37.7377583333,-122.5083783333,Mola mola,Common Mola,Actinopterygii,49601
+14582556,2018-07-21,2018-07-21 20:34:39 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/21731697/medium.jpg,"",37.7533759812,-122.5081647755,Agapostemon subtilior,Fine striped sweat bee,Insecta,1581467
+14609417,2018-07-21,2018-07-21 21:05:13 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/21780477/medium.jpg,"",37.7410908939,-122.5083867978,Uria aalge,Common Murre,Aves,4519
+14733795,2018-07-25,2018-07-25 16:09:18 UTC,https://static.inaturalist.org/photos/21979543/medium.jpg,"",37.7367783333,-122.5082783333,Calidris alba,Sanderling,Aves,3849
+14790077,2018-07-25,2018-07-26 02:28:54 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/22073860/medium.jpeg,"",37.741607666,-122.5079574585,Ambrosia chamissonis,silver beachweed,Plantae,71135
+14806817,2018-07-20,2018-07-21 01:33:15 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/22103640/medium.jpg,"",37.7362182364,-122.5079845079,Cepphus columba,Pigeon Guillemot,Aves,4415
+15393686,2018-08-13,2018-08-13 16:46:52 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/23072275/medium.jpg,"",37.7356866667,-122.508155,Nereocystis luetkeana,Bull Kelp,Chromista,120499
+15393765,2018-08-13,2018-08-13 16:47:28 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/23072411/medium.jpg,"",37.73597,-122.508025,Chrysaora fuscescens,Golden Sea Nettle,Animalia,48479
+17322452,2018-10-08,2018-10-08 17:54:36 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/26294940/medium.jpg,"",37.7534215059,-122.508317018,Nymphalis californica,California Tortoiseshell,Insecta,49920
+18898962,2018-12-08,2018-12-08 17:50:55 UTC,https://static.inaturalist.org/photos/28963124/medium.jpg,"",37.7375376318,-122.5079058857,Metacarcinus magister,Dungeness Crab,Animalia,63697
+18899029,2018-12-08,2018-12-08 17:56:10 UTC,https://static.inaturalist.org/photos/28963335/medium.jpg,"",37.7386727091,-122.5079799817,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+18899056,2018-12-08,2018-12-08 17:58:01 UTC,https://static.inaturalist.org/photos/28963393/medium.jpg,"",37.7388543031,-122.5080770442,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+18899088,2018-12-08,2018-12-08 17:59:20 UTC,https://static.inaturalist.org/photos/28963458/medium.jpg,"",37.739191507,-122.5081711729,Fucus distichus,Rockweed,Chromista,69155
+18899106,2018-12-08,2018-12-08 18:01:00 UTC,https://static.inaturalist.org/photos/28963449/medium.jpg,"",37.7387647424,-122.5080711768,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+18899112,2018-12-08,2018-12-08 17:59:39 UTC,https://static.inaturalist.org/photos/28963474/medium.jpg,"",37.7388970089,-122.5078661555,Zalophus californianus,California Sea Lion,Mammalia,41740
+18899138,2018-12-08,2018-12-08 17:50:54 UTC,https://static.inaturalist.org/photos/28963521/medium.jpg,"",37.7374956735,-122.5078498835,Metacarcinus magister,Dungeness Crab,Animalia,63697
+18899144,2018-12-08,2018-12-08 18:02:05 UTC,https://static.inaturalist.org/photos/28963528/medium.jpg,"",37.7387610963,-122.5080917963,Emerita analoga,Pacific Sand Crab,Animalia,47414
+18899154,2018-12-08,2018-12-08 18:02:10 UTC,https://static.inaturalist.org/photos/28963494/medium.jpg,"",37.7372773318,-122.5078683348,Metacarcinus magister,Dungeness Crab,Animalia,63697
+18899163,2018-12-08,2018-12-08 18:02:08 UTC,https://static.inaturalist.org/photos/28963513/medium.jpg,"",37.738745045,-122.508112332,Emerita analoga,Pacific Sand Crab,Animalia,47414
+18899187,2018-12-08,2018-12-08 18:02:43 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/28963524/medium.jpeg,"",37.7387996787,-122.5080775736,Emerita analoga,Pacific Sand Crab,Animalia,47414
+18899193,2018-12-08,2018-12-08 17:59:36 UTC,https://static.inaturalist.org/photos/28963551/medium.jpg,"",37.7392066672,-122.5080584547,Fucus distichus,Rockweed,Chromista,69155
+18899204,2018-12-08,2018-12-08 18:03:19 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/28963536/medium.jpeg,"",37.73891669,-122.50791607,Zalophus californianus,California Sea Lion,Mammalia,41740
+18899228,2018-12-08,2018-12-08 18:03:57 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/28963550/medium.jpeg,"",37.73896761,-122.50796009,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+18899272,2018-12-08,2018-12-08 18:01:54 UTC,https://static.inaturalist.org/photos/28963643/medium.jpg,"",37.739650362,-122.5082530879,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+18899289,2018-12-08,2018-12-08 18:05:44 UTC,https://static.inaturalist.org/photos/28963718/medium.jpg,"",37.7388629783,-122.5078763814,Zalophus californianus,California Sea Lion,Mammalia,41740
+18899290,2018-12-08,2018-12-08 18:05:41 UTC,https://static.inaturalist.org/photos/28963651/medium.jpg,"",37.7389372839,-122.5081204624,Metacarcinus magister,Dungeness Crab,Animalia,63697
+18899299,2018-12-08,2018-12-08 18:05:53 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/28963661/medium.jpeg,"",37.73907519,-122.50809005,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+18899334,2018-12-08,2018-12-08 18:08:14 UTC,https://static.inaturalist.org/photos/28963741/medium.jpg,"",37.7389480546,-122.50791871,Zalophus californianus,California Sea Lion,Mammalia,41740
+18899368,2018-12-08,2018-12-08 18:03:00 UTC,https://static.inaturalist.org/photos/28969245/medium.jpg,"",37.7397331456,-122.5081011002,Emerita analoga,Pacific Sand Crab,Animalia,47414
+18899370,2018-12-08,2018-12-08 18:10:11 UTC,https://static.inaturalist.org/photos/28963788/medium.jpg,"",37.7388444323,-122.5081034938,Emerita analoga,Pacific Sand Crab,Animalia,47414
+18899387,2018-12-08,2018-12-08 18:10:44 UTC,https://static.inaturalist.org/photos/28963811/medium.jpg,"",37.7387436619,-122.5080452767,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+18899388,2018-12-08,2018-12-08 18:10:39 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/28963812/medium.jpeg,"",37.74040371,-122.50813958,Nereocystis luetkeana,Bull Kelp,Chromista,120499
+18899470,2018-12-08,2018-12-08 18:15:28 UTC,https://static.inaturalist.org/photos/28964252/medium.jpg,"",37.7409535088,-122.5082258229,Metacarcinus magister,Dungeness Crab,Animalia,63697
+18899472,2018-12-08,2018-12-08 18:15:27 UTC,https://static.inaturalist.org/photos/28964143/medium.jpg,"",37.7401476726,-122.5080852584,Metacarcinus magister,Dungeness Crab,Animalia,63697
+18899482,2018-12-08,2018-12-08 18:15:53 UTC,https://static.inaturalist.org/photos/28964021/medium.jpg,"",37.7404354653,-122.5081232284,Nereocystis luetkeana,Bull Kelp,Chromista,120499
+18899513,2018-12-08,2018-12-08 18:17:30 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/28964098/medium.jpeg,"",37.7406438596,-122.5082512332,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+18899515,2018-12-08,2018-12-08 18:13:11 UTC,https://static.inaturalist.org/photos/28964094/medium.jpg,"",37.7397165494,-122.5081223903,Emerita analoga,Pacific Sand Crab,Animalia,47414
+18899516,2018-12-08,2018-12-08 18:18:10 UTC,https://static.inaturalist.org/photos/28964088/medium.jpg,"",37.7400102932,-122.5082813111,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+18899573,2018-12-08,2018-12-08 18:13:51 UTC,https://static.inaturalist.org/photos/28965143/medium.jpg,"",37.739735744,-122.5081460272,Siliqua patula,Pacific Razor Clam,Mollusca,117615
+18899575,2018-12-08,2018-12-08 18:20:34 UTC,https://static.inaturalist.org/photos/28964170/medium.jpg,"",37.7407959966,-122.5082973776,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+18899646,2018-12-08,2018-12-08 18:24:15 UTC,https://static.inaturalist.org/photos/28964308/medium.jpg,"",37.7420463832,-122.5082658046,Pelecanus occidentalis,Brown Pelican,Aves,4328
+18899649,2018-12-08,2018-12-08 18:24:11 UTC,https://static.inaturalist.org/photos/28964440/medium.jpg,"",37.7420962556,-122.5082204585,Pelecanus occidentalis,Brown Pelican,Aves,4328
+18899657,2018-12-08,2018-12-08 18:24:28 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/28964327/medium.jpeg,"",37.74202915,-122.50829744,Pelecanus occidentalis,Brown Pelican,Aves,4328
+18899681,2018-12-08,2018-12-08 18:26:08 UTC,https://static.inaturalist.org/photos/28964384/medium.jpg,"",37.7404778777,-122.5082386472,Clinocardium nuttallii,Nuttall's Cockle,Mollusca,69925
+18899716,2018-12-08,2018-12-08 18:27:34 UTC,https://static.inaturalist.org/photos/28964434/medium.jpg,"",37.7425396582,-122.5084270724,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+18899730,2018-12-08,2018-12-08 18:27:59 UTC,https://static.inaturalist.org/photos/28964489/medium.jpg,"",37.7420589561,-122.5083266572,Pelecanus occidentalis,Brown Pelican,Aves,4328
+18899736,2018-12-08,2018-12-08 18:17:42 UTC,https://static.inaturalist.org/photos/28964476/medium.jpg,"",37.7408683906,-122.5083556586,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+18899749,2018-12-08,2018-12-08 18:08:31 UTC,https://static.inaturalist.org/photos/28964514/medium.jpg,"",37.739769104,-122.5081007649,Metacarcinus magister,Dungeness Crab,Animalia,63697
+18899753,2018-12-08,2018-12-08 18:27:53 UTC,https://static.inaturalist.org/photos/28964525/medium.jpg,"",37.7417512514,-122.5081396504,Pelecanus occidentalis,Brown Pelican,Aves,4328
+18899759,2018-12-08,2018-12-08 18:05:23 UTC,https://static.inaturalist.org/photos/28965607/medium.jpg,"",37.7389620309,-122.5079185267,Zalophus californianus,California Sea Lion,Mammalia,41740
+18899760,2018-12-08,2018-12-08 18:28:23 UTC,https://static.inaturalist.org/photos/28964540/medium.jpg,"",37.7420693916,-122.5082561654,Pelecanus occidentalis,Brown Pelican,Aves,4328
+18899775,2018-12-08,2018-12-08 18:29:27 UTC,https://static.inaturalist.org/photos/28964591/medium.jpg,"",37.7429825999,-122.508386504,Emerita analoga,Pacific Sand Crab,Animalia,47414
+18899964,2018-12-08,2018-12-08 18:28:49 UTC,https://static.inaturalist.org/photos/28965160/medium.jpg,"",37.741000657,-122.5079616253,Clinocardium nuttallii,Nuttall's Cockle,Mollusca,69925
+18900098,2018-12-08,2018-12-08 18:40:34 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/28965247/medium.jpeg,"",37.74010612,-122.50804184,Macrocystis pyrifera,Giant Kelp,Chromista,124748
+18900325,2018-12-08,2018-12-08 18:08:27 UTC,https://static.inaturalist.org/photos/28968447/medium.jpg,"",37.7398346534,-122.507976168,Metacarcinus magister,Dungeness Crab,Animalia,63697
+18900411,2018-12-08,2018-12-08 18:36:18 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/28965750/medium.jpg,"",37.7390441532,-122.5078571868,Clinocardium nuttallii,Nuttall's Cockle,Mollusca,69925
+18900418,2018-12-08,2018-12-08 18:48:14 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/28965767/medium.jpg,"",37.7404605691,-122.5081738551,Macrocystis pyrifera,Giant Kelp,Chromista,124748
+18900468,2018-12-08,2018-12-08 18:59:39 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/28965842/medium.jpg,"",37.7412542515,-122.5083470253,Macrocystis pyrifera,Giant Kelp,Chromista,124748
+18900967,2018-12-08,2018-12-08 19:03:11 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/28966726/medium.jpg,"",37.7379083333,-122.5079633333,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+18901015,2018-12-08,2018-12-08 18:08:42 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/28966935/medium.jpeg,"",37.74202062,-122.50830286,Pelecanus occidentalis,Brown Pelican,Aves,4328
+18901018,2018-12-08,2018-12-08 19:23:29 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/28967012/medium.jpg,"",37.7373851231,-122.5079119207,Metacarcinus magister,Dungeness Crab,Animalia,63697
+18901098,2018-12-08,2018-12-08 19:28:20 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/28967110/medium.jpg,"",37.7368083333,-122.5078583333,Clinocardium nuttallii,Nuttall's Cockle,Mollusca,69925
+18901134,2018-12-08,2018-12-08 18:09:40 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/28967151/medium.jpg,"",37.7420922742,-122.5082812273,Pelecanus occidentalis,Brown Pelican,Aves,4328
+18901664,2018-12-08,2018-12-08 19:10:10 UTC,https://static.inaturalist.org/photos/28968023/medium.jpg,"",37.7393446863,-122.5080585201,Calidris alba,Sanderling,Aves,3849
+18901672,2018-12-08,2018-12-08 18:53:44 UTC,https://static.inaturalist.org/photos/28968031/medium.jpg,"",37.7411320014,-122.508221632,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+18901674,2018-12-08,2018-12-08 18:44:36 UTC,https://static.inaturalist.org/photos/28968055/medium.jpg,"",37.7399204392,-122.507954836,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+18901697,2018-12-08,2018-12-08 17:46:18 UTC,https://static.inaturalist.org/photos/28968189/medium.jpg,"",37.7358273879,-122.5078683619,Nereocystis luetkeana,Bull Kelp,Chromista,120499
+18901809,2018-12-08,2018-12-08 18:12:50 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/28968829/medium.jpeg,"",37.7384986877,-122.5079879761,Emerita analoga,Pacific Sand Crab,Animalia,47414
+18901906,2018-12-08,2018-12-08 18:27:39 UTC,https://static.inaturalist.org/photos/28968483/medium.jpg,"",37.7420291213,-122.5083367994,Pelecanus occidentalis,Brown Pelican,Aves,4328
+18901908,2018-12-08,2018-12-08 17:57:33 UTC,https://static.inaturalist.org/photos/28968466/medium.jpg,"",37.73893,-122.5079033333,Zalophus californianus,California Sea Lion,Mammalia,41740
+18901990,2018-12-08,2018-12-08 18:28:15 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/28968596/medium.jpeg,"",37.73860564,-122.5079081,Neverita lewisii,Lewis's Moon Snail,Mollusca,447427
+18902003,2018-12-08,2018-12-08 18:30:51 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/28968614/medium.jpeg,"",37.7388962,-122.50787716,Zalophus californianus,California Sea Lion,Mammalia,41740
+18902011,2018-12-08,2018-12-08 18:33:08 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/28968630/medium.jpeg,"",37.73921943,-122.50805623,Fucus distichus,Rockweed,Chromista,69155
+18902027,2018-12-08,2018-12-08 18:43:47 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/28968651/medium.jpeg,"",37.73995704,-122.50805353,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+18902040,2018-12-08,2018-12-08 18:46:20 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/28968672/medium.jpeg,"",37.74015169,-122.508039,Macrocystis pyrifera,Giant Kelp,Chromista,124748
+18902044,2018-12-08,2018-12-08 18:51:05 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/28968681/medium.jpeg,"",37.74092313,-122.50823456,Metacarcinus magister,Dungeness Crab,Animalia,63697
+18902051,2018-12-08,2018-12-08 18:55:25 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/28968701/medium.jpeg,"",37.74203527,-122.50829798,Pelecanus occidentalis,Brown Pelican,Aves,4328
+18902062,2018-12-08,2018-12-08 18:58:57 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/28968719/medium.jpeg,"",37.74112181,-122.50831208,Zostera marina,Eelgrass,Plantae,52614
+18902068,2018-12-08,2018-12-08 19:00:34 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/28968734/medium.jpeg,"",37.740468,-122.50821499,Clinocardium nuttallii,Nuttall's Cockle,Mollusca,69925
+18902099,2018-12-08,2018-12-08 19:03:42 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/28968770/medium.jpeg,"",37.73874107,-122.50801836,Paraconcavus pacificus,Red-striped Acorn Barnacle,Animalia,296099
+18902262,2018-12-08,2018-12-08 17:55:27 UTC,https://static.inaturalist.org/photos/28969303/medium.jpg,"",37.7386043547,-122.5078406745,Nereocystis luetkeana,Bull Kelp,Chromista,120499
+18902297,2018-12-08,2018-12-08 17:57:31 UTC,https://static.inaturalist.org/photos/28969179/medium.jpg,"",37.7389583225,-122.507921476,Metacarcinus magister,Dungeness Crab,Animalia,63697
+18902326,2018-12-08,2018-12-08 17:58:01 UTC,https://static.inaturalist.org/photos/28969200/medium.jpg,"",37.7388791135,-122.5079560933,Zalophus californianus,California Sea Lion,Mammalia,41740
+18902382,2018-12-08,2018-12-08 19:00:16 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/28969414/medium.jpg,"",37.740495,-122.5082033333,Saxidomus nuttalli,California Butterclam,Mollusca,117608
+18902452,2018-12-08,2018-12-08 18:50:57 UTC,https://static.inaturalist.org/photos/28969411/medium.jpg,"",37.75085,-122.5081033333,Metacarcinus magister,Dungeness Crab,Animalia,63697
+18902485,2018-12-08,2018-12-08 18:46:18 UTC,https://static.inaturalist.org/photos/28969420/medium.jpg,"",37.748525,-122.5083166667,Corvus corax,Common Raven,Aves,8010
+18902498,2018-12-08,2018-12-08 18:35:09 UTC,https://static.inaturalist.org/photos/28969441/medium.jpg,"",37.7463133333,-122.5079583333,Calidris alba,Sanderling,Aves,3849
+18902608,2018-12-08,2018-12-08 19:04:17 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/28969598/medium.jpg,"",37.7389133333,-122.5078966667,Zalophus californianus,California Sea Lion,Mammalia,41740
+18902617,2018-12-08,2018-12-08 18:17:45 UTC,https://static.inaturalist.org/photos/28969601/medium.jpg,"",37.739525,-122.5082033333,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+18902947,2018-12-08,2018-12-08 18:08:01 UTC,https://static.inaturalist.org/photos/28970224/medium.jpg,"",37.739525,-122.508155,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+18902953,2018-12-08,2018-12-08 18:12:53 UTC,https://static.inaturalist.org/photos/28970235/medium.jpg,"",37.7398333333,-122.5079633333,Metacarcinus magister,Dungeness Crab,Animalia,63697
+18902986,2018-12-08,2018-12-08 18:31:04 UTC,https://static.inaturalist.org/photos/28970298/medium.jpg,"",37.739145,-122.508055,Fucus distichus,Rockweed,Chromista,69155
+18902992,2018-12-08,2018-12-08 18:31:19 UTC,https://static.inaturalist.org/photos/28970302/medium.jpg,"",37.7392783333,-122.5079883333,Megangulus bodegensis,Bodega Tellin,Mollusca,1428976
+18903000,2018-12-08,2018-12-08 18:37:59 UTC,https://static.inaturalist.org/photos/28970323/medium.jpg,"",37.738445,-122.50788,Aglaophenia,Ostrich-Plume Hydroids,Animalia,51218
+18903020,2018-12-08,2018-12-08 18:23:43 UTC,https://static.inaturalist.org/photos/28970360/medium.jpg,"",37.7400283333,-122.50795,Macrocystis pyrifera,Giant Kelp,Chromista,124748
+18903036,2018-12-08,2018-12-08 18:20:57 UTC,https://static.inaturalist.org/photos/28970384/medium.jpg,"",37.74025,-122.5080333333,Emerita analoga,Pacific Sand Crab,Animalia,47414
+18905536,2018-12-08,2018-12-08 17:58:40 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/28974606/medium.jpg,"",37.74477,-122.5083616667,Calidris alba,Sanderling,Aves,3849
+18905861,2018-12-08,2018-12-08 19:22:40 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/28975260/medium.jpg,"",37.7388883333,-122.5080116667,Megangulus bodegensis,Bodega Tellin,Mollusca,1428976
+18905908,2018-12-08,2018-12-08 19:23:15 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/28975326/medium.jpg,"",37.7387383333,-122.5080633333,Calidris alba,Sanderling,Aves,3849
+18906169,2018-12-08,2018-12-08 19:39:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/28975799/medium.jpeg,"",37.7391444444,-122.5079305556,Pelecanus occidentalis,Brown Pelican,Aves,4328
+18906170,2018-12-08,2018-12-08 19:57:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/28975802/medium.jpeg,"",37.7389556697,-122.5079785729,Calidris alba,Sanderling,Aves,3849
+18908930,2018-12-08,2018-12-08 18:27:58 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/28980323/medium.jpg,"",37.7389,-122.5078883333,Zalophus californianus,California Sea Lion,Mammalia,41740
+18908957,2018-12-08,2018-12-08 18:36:48 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/28980350/medium.jpg,"",37.7393,-122.5079583333,Neverita lewisii,Lewis's Moon Snail,Mollusca,447427
+18908964,2018-12-08,2018-12-08 18:39:31 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/28980368/medium.jpg,"",37.7399366667,-122.50808,Clinocardium nuttallii,Nuttall's Cockle,Mollusca,69925
+18908983,2018-12-08,2018-12-08 18:40:58 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/28980388/medium.jpg,"",37.7401,-122.508055,Membranipora membranacea,kelp lace bryozoan,Animalia,51027
+18908987,2018-12-08,2018-12-08 18:40:46 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/28980395/medium.jpg,"",37.740105,-122.50805,Macrocystis pyrifera,Giant Kelp,Chromista,124748
+18908990,2018-12-08,2018-12-08 18:42:56 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/28980404/medium.jpg,"",37.7401616667,-122.5080633333,Metacarcinus magister,Dungeness Crab,Animalia,63697
+18908996,2018-12-08,2018-12-08 18:45:22 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/28980445/medium.jpg,"",37.74057,-122.5082466667,Clinocardium nuttallii,Nuttall's Cockle,Mollusca,69925
+18909016,2018-12-08,2018-12-08 18:52:41 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/28980477/medium.jpg,"",37.74248,-122.5084083333,Megangulus bodegensis,Bodega Tellin,Mollusca,1428976
+18920771,2018-12-08,2018-12-08 16:43:09 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/29001541/medium.jpg,"",37.739751,-122.507926,Paraconcavus pacificus,Red-striped Acorn Barnacle,Animalia,296099
+19563617,2018-12-08,2018-12-08 18:05:50 UTC,https://static.inaturalist.org/photos/30113439/medium.jpg,"",37.7394283796,-122.5079686661,Mytilus californianus,California Mussel,Mollusca,62806
+20308102,2019-02-12,2019-02-12 21:50:01 UTC,https://static.inaturalist.org/photos/31355316/medium.jpg,"",37.7622244321,-122.5079664869,Astur cooperii,Cooper's Hawk,Aves,1579017
+21066848,2019-03-08,2019-03-08 22:32:52 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/32549309/medium.jpg,"",37.74657,-122.5083616667,Calidris alba,Sanderling,Aves,3849
+21490047,2019-03-22,2019-03-22 18:57:29 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/33253303/medium.jpg,"",37.7399522905,-122.5080125873,Calidris alba,Sanderling,Aves,3849
+22291920,2019-04-10,2019-04-10 18:28:03 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/34522417/medium.jpg,"",37.753415471,-122.5081144274,Vanessa annabella,West Coast Lady,Insecta,50786
+24126652,2019-04-29,2019-04-30 00:00:23 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/37311553/medium.jpg,"",37.74152,-122.5080333333,Ambrosia chamissonis,silver beachweed,Plantae,71135
+26843736,2019-06-09,2019-06-10 03:08:09 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/41707119/medium.jpg,"",37.7515951702,-122.5080173008,Gilia capitata,bluehead gilia,Plantae,57793
+26848528,2019-06-09,2019-06-09 22:07:50 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/41714686/medium.jpg,"",37.7383583333,-122.5082083333,Metacarcinus magister,Dungeness Crab,Animalia,63697
+26848575,2019-06-09,2019-06-09 22:10:19 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/41714723/medium.jpg,"",37.737155,-122.5081333333,Emerita analoga,Pacific Sand Crab,Animalia,47414
+26981950,2019-06-14,2019-06-14 19:59:46 UTC,https://static.inaturalist.org/photos/41934236/medium.jpg,"",37.745103431,-122.5081228093,Corvus corax,Common Raven,Aves,8010
+26982073,2019-06-14,2019-06-14 20:00:57 UTC,https://static.inaturalist.org/photos/41934386/medium.jpg,"",37.7451449214,-122.5081401599,Larus occidentalis,Western Gull,Aves,4345
+27382975,2019-06-20,2019-06-21 01:45:11 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/42599945/medium.jpg,"",37.7372615319,-122.5080660639,Pelecanus occidentalis,Brown Pelican,Aves,4328
+27444997,2019-06-22,2019-06-22 17:18:45 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/42703390/medium.jpg,"",37.7363170591,-122.5083757752,Zalophus californianus,California Sea Lion,Mammalia,41740
+27515506,2019-06-22,2019-06-22 21:02:50 UTC,https://static.inaturalist.org/photos/42819346/medium.jpeg,"",37.7491213161,-122.508094646,Buteo jamaicensis,Red-tailed Hawk,Aves,5212
+28037275,2019-07-01,2019-07-01 20:35:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/43678822/medium.jpeg,"",37.7365416667,-122.5079833333,Chrysaora fuscescens,Golden Sea Nettle,Animalia,48479
+28037276,2019-07-01,2019-07-01 20:37:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/43678845/medium.jpeg,"",37.7366166667,-122.5080805556,Chrysaora fuscescens,Golden Sea Nettle,Animalia,48479
+28037277,2019-07-01,2019-07-01 20:42:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/43678866/medium.jpeg,"",37.7367888889,-122.5081888889,Chrysaora fuscescens,Golden Sea Nettle,Animalia,48479
+28037278,2019-07-01,2019-07-01 20:44:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/43678889/medium.jpeg,"",37.7375111111,-122.5081472222,Chrysaora fuscescens,Golden Sea Nettle,Animalia,48479
+28037279,2019-07-01,2019-07-01 20:44:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/43678911/medium.jpeg,"",37.7375694444,-122.5081277778,Chrysaora fuscescens,Golden Sea Nettle,Animalia,48479
+29362833,2019-07-22,2019-07-22 20:35:00 UTC,https://static.inaturalist.org/photos/45823313/medium.jpg,"2019, ocean beach",37.7414076126,-122.5084157369,Calidris mauri,Western Sandpiper,Aves,3855
+29362835,2019-07-22,2019-07-22 19:52:00 UTC,https://static.inaturalist.org/photos/45823830/medium.jpg,"2019, ocean beach",37.7433347454,-122.5084197048,Numenius hudsonicus,Hudsonian Whimbrel,Aves,1188213
+31067103,2019-07-01,2019-07-01 20:42:35 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/48585248/medium.jpg,"",37.7367808738,-122.5081721606,Chrysaora fuscescens,Golden Sea Nettle,Animalia,48479
+31067118,2019-07-01,2019-07-01 20:44:26 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/48585262/medium.jpg,"",37.737512508,-122.5081509661,Chrysaora fuscescens,Golden Sea Nettle,Animalia,48479
+31078005,2019-08-18,2019-08-18 16:41:04 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/48603386/medium.jpg,"",37.7367134094,-122.5081481934,Limosa fedoa,Marbled Godwit,Aves,3954
+31426904,2019-08-24,2019-08-24 19:21:58 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/49182749/medium.jpg,"",37.749495,-122.5083483333,Buteo jamaicensis calurus,Western Red-tailed Hawk,Aves,336654
+31567818,2019-08-26,2019-08-26 19:37:31 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/49417568/medium.jpg,"",37.7534166667,-122.5081783333,Vanessa annabella,West Coast Lady,Insecta,50786
+31639284,2019-08-27,2019-08-27 22:12:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/49537651/medium.jpg,"",37.7591680532,-122.5080338734,Megaptera novaeangliae,Humpback Whale,Mammalia,41566
+33341940,2019-09-24,2019-09-24 22:59:50 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/52368305/medium.jpg,"",37.7371443948,-122.5081606117,Clinocardium nuttallii,Nuttall's Cockle,Mollusca,69925
+33345710,2019-09-24,2019-09-24 23:02:04 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/52368270/medium.jpg,"",37.7373185708,-122.5081580972,Emerita analoga,Pacific Sand Crab,Animalia,47414
+34016114,2019-10-07,2019-10-07 15:53:59 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/53487612/medium.jpg,"",37.7444145489,-122.5084176425,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+34020912,2019-10-07,2019-10-07 17:32:33 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/53495416/medium.jpg,"",37.7470719659,-122.5079815014,Nereocystis luetkeana,Bull Kelp,Chromista,120499
+34022286,2019-10-07,2019-10-07 17:43:50 UTC,https://static.inaturalist.org/photos/53496412/medium.jpg,"",37.7440839217,-122.5082712222,Metacarcinus magister,Dungeness Crab,Animalia,63697
+34022476,2019-10-07,2019-10-07 17:46:49 UTC,https://static.inaturalist.org/photos/53496709/medium.jpg,"",37.7458345647,-122.5078828292,Nereocystis luetkeana,Bull Kelp,Chromista,120499
+34022539,2019-10-07,2019-10-07 17:47:43 UTC,https://static.inaturalist.org/photos/53496823/medium.jpg,"",37.7461332362,-122.5080405852,Nereocystis luetkeana,Bull Kelp,Chromista,120499
+34028730,2019-10-07,2019-10-07 19:22:22 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/53506493/medium.jpg,"",37.7474536928,-122.5081188683,Larus occidentalis,Western Gull,Aves,4345
+34030044,2019-10-07,2019-10-07 19:50:23 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/53508845/medium.jpg,"",37.7462541538,-122.5083659874,Ambrosia chamissonis,silver beachweed,Plantae,71135
+34082480,2019-10-08,2019-10-08 19:27:20 UTC,https://static.inaturalist.org/photos/53595123/medium.jpg,"",37.7444192767,-122.5081048509,Emerita analoga,Pacific Sand Crab,Animalia,47414
+34085972,2019-10-08,2019-10-08 20:44:54 UTC,https://static.inaturalist.org/photos/53600654/medium.jpg,"",37.7445633171,-122.5083625801,Nereocystis luetkeana,Bull Kelp,Chromista,120499
+34086016,2019-10-08,2019-10-08 20:46:34 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/53600745/medium.jpg,"",37.744619685,-122.5084146313,Clinocardium nuttallii,Nuttall's Cockle,Mollusca,69925
+34096009,2019-10-07,2019-10-07 17:39:42 UTC,https://static.inaturalist.org/photos/53617876/medium.jpg,"",37.7468402858,-122.5078434764,Metacarcinus magister,Dungeness Crab,Animalia,63697
+34167628,2019-10-08,2019-10-08 20:43:25 UTC,https://static.inaturalist.org/photos/53739207/medium.jpg,"",37.7465357702,-122.5080690897,Emerita analoga,Pacific Sand Crab,Animalia,47414
+34167642,2019-10-08,2019-10-08 20:52:25 UTC,https://static.inaturalist.org/photos/53739225/medium.jpg,"",37.7462408771,-122.5080545887,Corvus brachyrhynchos,American Crow,Aves,8021
+34167659,2019-10-08,2019-10-08 20:58:36 UTC,https://static.inaturalist.org/photos/53739249/medium.jpg,"",37.7459663712,-122.507989084,Larus heermanni,Heermann's Gull,Aves,4353
+34167664,2019-10-08,2019-10-08 20:59:10 UTC,https://static.inaturalist.org/photos/53739262/medium.jpg,"",37.7459663712,-122.507989084,Egregia menziesii,Feather Boa Kelp,Chromista,67419
+34167673,2019-10-08,2019-10-08 21:00:18 UTC,https://static.inaturalist.org/photos/53739273/medium.jpg,"",37.7459663712,-122.507989084,Metacarcinus magister,Dungeness Crab,Animalia,63697
+34271446,2019-09-07,2019-09-07 23:18:09 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/53914834/medium.jpg,"",37.7616472124,-122.5081885235,Vanessa atalanta,Red Admiral,Insecta,49133
+36713951,2019-12-14,2019-12-14 23:22:14 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/58077222/medium.jpg,"",37.763,-122.50800333,Euphagus cyanocephalus,Brewer's Blackbird,Aves,10325
+38206940,2020-02-01,2020-02-01 17:09:30 UTC,https://static.inaturalist.org/photos/60688954/medium.jpg,"",37.73623333,-122.50788833,Polyorchis penicillatus,Red-eye Medusa,Animalia,51640
+38402995,2019-11-29,2019-11-29 01:31:54 UTC,https://static.inaturalist.org/photos/61027769/medium.jpg,"",37.7368501134,-122.5083934322,Anarhynchus nivosus,Snowy Plover,Aves,1505663
+38553221,2020-02-11,2020-02-11 03:08:21 UTC,https://static.inaturalist.org/photos/61290484/medium.jpg,"",37.7454347525,-122.5081492794,Corvus corax,Common Raven,Aves,8010
+38775127,2020-02-17,2020-02-17 02:28:57 UTC,https://static.inaturalist.org/photos/61679164/medium.jpg,"",37.7370585086,-122.5080655826,Calidris alba,Sanderling,Aves,3849
+38775155,2020-02-17,2020-02-17 02:24:53 UTC,https://static.inaturalist.org/photos/61679204/medium.jpg,"",37.7402023145,-122.5083535205,Tringa semipalmata,Willet,Aves,144491
+39724286,2020-03-08,2020-03-08 01:59:47 UTC,https://static.inaturalist.org/photos/63051198/medium.jpg,"",37.74021821,-122.5079642399,Corvus corax,Common Raven,Aves,8010
+39724405,2020-03-08,2020-03-08 10:03:56 UTC,https://static.inaturalist.org/photos/63051323/medium.jpg,"",37.7390206249,-122.5078452901,Calidris alba,Sanderling,Aves,3849
+40252827,2020-03-18,2020-03-18 11:03:35 UTC,https://static.inaturalist.org/photos/63945617/medium.jpg,"",37.740115675,-122.5079251047,Isocheles pilosus,North American Hermit Crab,Animalia,345363
+40252877,2020-03-18,2020-03-18 11:05:38 UTC,https://static.inaturalist.org/photos/63945716/medium.jpg,"",37.740020837,-122.5078709612,Emerita analoga,Pacific Sand Crab,Animalia,47414
+40252995,2020-03-18,2020-03-18 11:32:17 UTC,https://static.inaturalist.org/photos/63945835/medium.jpg,"",37.7399373032,-122.5079539414,Calidris alba,Sanderling,Aves,3849
+40253069,2020-03-18,2020-03-18 11:45:56 UTC,https://static.inaturalist.org/photos/63945923/medium.jpg,"",37.7402536509,-122.5080821418,Isocheles pilosus,North American Hermit Crab,Animalia,345363
+40657022,2020-03-24,2020-03-24 18:48:22 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/64446496/medium.jpg,"",37.73761167,-122.50811167,Aurelia labiata,Greater Moon Jelly,Animalia,130235
+40657122,2020-03-24,2020-03-24 18:47:27 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/64446604/medium.jpg,"",37.737695,-122.50814167,Paraconcavus pacificus,Red-striped Acorn Barnacle,Animalia,296099
+40657170,2020-03-24,2020-03-24 18:40:50 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/64446687/medium.jpg,"",37.73615,-122.50785833,Metacarcinus magister,Dungeness Crab,Animalia,63697
+40657209,2020-03-24,2020-03-24 18:41:29 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/64446726/medium.jpg,"",37.73628667,-122.50789667,Nereocystis luetkeana,Bull Kelp,Chromista,120499
+40736985,2020-03-23,2020-03-23 18:08:58 UTC,https://static.inaturalist.org/photos/64580709/medium.jpg,"",37.743155,-122.50795833,Artemisia pycnocephala,coastal sagewort,Plantae,60952
+40859550,2020-03-27,2020-03-27 18:04:52 UTC,https://static.inaturalist.org/photos/64776944/medium.jpg,"",37.73856667,-122.50814667,Aurelia labiata,Greater Moon Jelly,Animalia,130235
+41659840,2020-04-02,2020-04-02 10:19:10 UTC,https://static.inaturalist.org/photos/66090589/medium.jpg,"",37.7404674183,-122.507958174,Haemorhous mexicanus,House Finch,Aves,199840
+41659989,2020-04-07,2020-04-07 12:21:58 UTC,https://static.inaturalist.org/photos/66090785/medium.jpg,"",37.7397656457,-122.5079264743,Pyrobombus,,Insecta,538900
+41660075,2020-04-07,2020-04-07 12:46:00 UTC,https://static.inaturalist.org/photos/66090954/medium.jpg,"",37.739740111,-122.5079470497,Corvus corax,Common Raven,Aves,8010
+41660128,2020-04-07,2020-04-07 12:52:17 UTC,https://static.inaturalist.org/photos/66091063/medium.jpg,"",37.7394788662,-122.507924086,Falco peregrinus,Peregrine Falcon,Aves,4647
+41740138,2020-04-08,2020-04-09 00:31:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/66222768/medium.jpg,"",37.7414572065,-122.5082792759,Anarhynchus nivosus,Snowy Plover,Aves,1505663
+41863814,2020-04-10,2020-04-10 09:07:52 UTC,https://static.inaturalist.org/photos/66429251/medium.jpg,"",37.7394626474,-122.5079029696,Larus brachyrhynchus,Short-billed Gull,Aves,1286964
+41863928,2020-04-10,2020-04-10 09:47:04 UTC,https://static.inaturalist.org/photos/66429434/medium.jpg,"",37.7395904197,-122.5079631248,Buteo jamaicensis,Red-tailed Hawk,Aves,5212
+42058131,2020-03-14,2020-03-14 21:50:07 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/66753464/medium.jpg,"",37.75923,-122.50836167,Sanicula arctopoides,Footsteps of spring,Plantae,55466
+42134030,2020-04-13,2020-04-13 10:45:15 UTC,https://static.inaturalist.org/photos/66881094/medium.jpg,"",37.7389414855,-122.5078948628,Calidris alba,Sanderling,Aves,3849
+42345307,2020-04-16,2020-04-16 07:14:40 UTC,https://static.inaturalist.org/photos/67231353/medium.jpg,"",37.7393142664,-122.5078835709,Corvus corax,Common Raven,Aves,8010
+42345424,2020-04-16,2020-04-16 07:22:30 UTC,https://static.inaturalist.org/photos/67231546/medium.jpg,"",37.7404741366,-122.5080320135,Numenius hudsonicus,Hudsonian Whimbrel,Aves,1188213
+42345504,2020-04-16,2020-04-16 07:43:34 UTC,https://static.inaturalist.org/photos/67231716/medium.jpg,"",37.7397472965,-122.5080296227,Calidris alba,Sanderling,Aves,3849
+42728081,2020-04-20,2020-04-20 12:29:59 UTC,https://static.inaturalist.org/photos/67856382/medium.jpg,"",37.7401686981,-122.508062239,Corvus corax,Common Raven,Aves,8010
+42728131,2020-04-20,2020-04-20 12:48:01 UTC,https://static.inaturalist.org/photos/67856446/medium.jpg,"",37.739418019,-122.5079217828,Numenius hudsonicus,Hudsonian Whimbrel,Aves,1188213
+42728249,2020-04-20,2020-04-20 12:51:17 UTC,https://static.inaturalist.org/photos/67856638/medium.jpg,"",37.7396501036,-122.5079348015,Numenius hudsonicus,Hudsonian Whimbrel,Aves,1188213
+42728370,2020-04-20,2020-04-20 13:43:52 UTC,https://static.inaturalist.org/photos/67856795/medium.jpg,"",37.7397288932,-122.5079726732,Pelecanus occidentalis,Brown Pelican,Aves,4328
+42796058,2020-04-21,2020-04-21 19:30:39 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/67962740/medium.jpg,"",37.74032167,-122.50824667,Chrysaora fuscescens,Golden Sea Nettle,Animalia,48479
+42796949,2020-04-21,2020-04-21 19:04:33 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/67964232/medium.jpg,"",37.73875,-122.50806333,Nereocystis luetkeana,Bull Kelp,Chromista,120499
+42797041,2020-04-21,2020-04-21 18:57:29 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/67964348/medium.jpg,"",37.73634667,-122.508095,Stephanocystis osmundacea,chain bladder kelp,Chromista,126126
+42797082,2020-04-21,2020-04-21 18:58:06 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/67964448/medium.jpg,"",37.73648333,-122.50803333,Egregia menziesii,Feather Boa Kelp,Chromista,67419
+42797128,2020-04-21,2020-04-21 19:01:37 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/67964490/medium.jpg,"",37.73773833,-122.508295,Limosa fedoa,Marbled Godwit,Aves,3954
+42797331,2020-04-21,2020-04-21 18:52:55 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/67964730/medium.jpg,"",37.73685,-122.508155,Scrippsia pacifica,Giant Bell Jelly,Animalia,337277
+42797439,2020-04-21,2020-04-21 18:51:58 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/67964790/medium.jpg,"",37.73693833,-122.50818667,Scrippsia pacifica,Giant Bell Jelly,Animalia,337277
+42797506,2020-04-21,2020-04-21 18:52:15 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/67964949/medium.jpg,"",37.73690333,-122.50814667,Scrippsia pacifica,Giant Bell Jelly,Animalia,337277
+42797581,2020-04-21,2020-04-21 18:48:07 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/67965009/medium.jpg,"",37.73748333,-122.50801167,Metacarcinus magister,Dungeness Crab,Animalia,63697
+42797609,2020-04-21,2020-04-21 18:47:29 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/67965057/medium.jpg,"",37.7375,-122.50794167,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+42807884,2020-04-21,2020-04-21 11:04:48 UTC,https://static.inaturalist.org/photos/67982085/medium.jpg,"",37.7396136359,-122.5080698892,Larus occidentalis,Western Gull,Aves,4345
+42807924,2020-04-21,2020-04-21 11:03:29 UTC,https://static.inaturalist.org/photos/67982192/medium.jpg,"",37.739490297,-122.5079577149,Numenius hudsonicus,Hudsonian Whimbrel,Aves,1188213
+42808006,2020-04-21,2020-04-21 11:01:28 UTC,https://static.inaturalist.org/photos/67982314/medium.jpg,"",37.7398645378,-122.5080619987,Calidris alba,Sanderling,Aves,3849
+42808097,2020-04-21,2020-04-21 11:29:38 UTC,https://static.inaturalist.org/photos/67982463/medium.jpg,"",37.7398016865,-122.5079375755,Euphagus cyanocephalus,Brewer's Blackbird,Aves,10325
+43181685,2020-04-24,2020-04-24 18:26:06 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/68553541/medium.jpg,"",37.74901167,-122.50813333,Camissoniopsis cheiranthifolia,beach suncup,Plantae,75976
+43645113,2020-04-25,2020-04-26 00:59:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/69223855/medium.jpeg,"",37.7369277778,-122.5082472222,Emerita analoga,Pacific Sand Crab,Animalia,47414
+43645118,2020-04-25,2020-04-26 01:00:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/69223867/medium.jpeg,"",37.7369944444,-122.5082472222,Emerita analoga,Pacific Sand Crab,Animalia,47414
+43645137,2020-04-25,2020-04-26 01:01:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/69223906/medium.jpeg,"",37.7371972222,-122.5082166667,Emerita analoga,Pacific Sand Crab,Animalia,47414
+43645153,2020-04-25,2020-04-26 01:07:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/69223954/medium.jpeg,"",37.7371,-122.5081555556,Velella velella,By-the-wind Sailor,Animalia,59698
+43645220,2020-04-25,2020-04-26 01:19:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/69224072/medium.jpeg,"",37.7389333333,-122.5083388889,Numenius hudsonicus,Hudsonian Whimbrel,Aves,1188213
+43645221,2020-04-25,2020-04-26 01:18:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/69224030/medium.jpeg,"",37.7387888889,-122.5081638889,Emerita analoga,Pacific Sand Crab,Animalia,47414
+43645281,2020-04-25,2020-04-26 01:23:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/69224153/medium.jpeg,"",37.7402027778,-122.5081944444,Nereocystis luetkeana,Bull Kelp,Chromista,120499
+43645530,2020-04-25,2020-04-26 00:56:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/69224650/medium.jpeg,"",37.7362722222,-122.5083555556,Bibio necotus,,Insecta,1439246
+43645561,2020-04-25,2020-04-26 00:56:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/69224664/medium.jpeg,"",37.7362861111,-122.5082638889,Polyorchis penicillatus,Red-eye Medusa,Animalia,51640
+43677985,2020-04-26,2020-04-26 17:56:36 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/69283500/medium.jpeg,"",37.74529324,-122.50789716,Fragaria chiloensis,beach strawberry,Plantae,55367
+43689162,2020-04-26,2020-04-26 18:00:31 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/69299872/medium.jpg,"",37.7534574224,-122.5081390702,Ambrosia chamissonis,silver beachweed,Plantae,71135
+43689280,2020-04-26,2020-04-26 18:03:10 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/69300015/medium.jpg,"",37.7534619067,-122.5082819817,Fragaria chiloensis,beach strawberry,Plantae,55367
+43689335,2020-04-26,2020-04-26 18:04:14 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/69300089/medium.jpg,"",37.7534308937,-122.5082261582,Plantago maritima,Sea Plantain,Plantae,68543
+43689385,2020-04-26,2020-04-26 18:05:04 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/69300169/medium.jpg,"",37.7533125412,-122.5082129986,Eschscholzia californica,California poppy,Plantae,48225
+43689500,2020-04-26,2020-04-26 18:15:40 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/69300357/medium.jpg,"",37.7534852922,-122.5081357175,Erigeron glaucus,seaside daisy,Plantae,50878
+43689555,2020-04-26,2020-04-26 18:16:41 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/69300419/medium.jpg,"",37.7533611982,-122.5080847555,Achillea millefolium,common yarrow,Plantae,52821
+43689602,2020-04-26,2020-04-26 18:17:03 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/69300501/medium.jpg,"",37.7534136689,-122.5082101488,Dudleya farinosa,Bluff Lettuce,Plantae,51889
+43689675,2020-04-26,2020-04-26 18:17:27 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/69300564/medium.jpg,"",37.7534122439,-122.5082248171,Artemisia pycnocephala,coastal sagewort,Plantae,60952
+43689828,2020-04-26,2020-04-26 18:18:45 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/69300761/medium.jpg,"",37.7534471546,-122.5081999229,Baccharis pilularis,coyote brush,Plantae,53359
+43689882,2020-04-26,2020-04-26 18:19:20 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/69300851/medium.jpg,"",37.7534778742,-122.508308217,Scrophularia californica,California beeplant,Plantae,50812
+43689958,2020-04-26,2020-04-26 18:19:48 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/69300962/medium.jpg,"",37.7534108609,-122.5081974083,Lupinus arboreus,coastal bush lupine,Plantae,61010
+43690031,2020-04-26,2020-04-26 18:20:15 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/69301062/medium.jpg,"",37.7534607333,-122.5081921277,Iris douglasiana,Douglas iris,Plantae,50854
+43690115,2020-04-26,2020-04-26 18:20:45 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/69301175/medium.jpg,"",37.7534455201,-122.5081867633,Tanacetum bipinnatum,dune tansy,Plantae,79314
+43690185,2020-04-26,2020-04-26 18:21:12 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/69301266/medium.jpg,"",37.7534458135,-122.5081788005,Lupinus chamissonis,Chamisso Bush Lupine,Plantae,61011
+43690308,2020-04-26,2020-04-26 18:27:29 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/69301450/medium.jpg,"",37.7533965698,-122.5081771241,Phacelia californica,California phacelia,Plantae,53170
+43690481,2020-04-26,2020-04-26 18:30:02 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/69301712/medium.jpg,"",37.7534585121,-122.5081472845,Claytonia perfoliata,miner's lettuce,Plantae,52994
+43704594,2020-04-26,2020-04-26 18:51:17 UTC,https://static.inaturalist.org/photos/69325822/medium.jpg,"",37.74863333,-122.50820833,Ambrosia chamissonis,silver beachweed,Plantae,71135
+43706406,2020-04-26,2020-04-26 18:51:24 UTC,https://static.inaturalist.org/photos/69325999/medium.jpg,"",37.74887833,-122.50841333,Camissoniopsis cheiranthifolia,beach suncup,Plantae,75976
+43721865,2020-04-25,2020-04-26 06:50:53 UTC,https://static.inaturalist.org/photos/69349432/medium.jpg,"",37.7387738779,-122.5083719519,Velella velella,By-the-wind Sailor,Animalia,59698
+43722147,2020-04-25,2020-04-26 06:47:24 UTC,https://static.inaturalist.org/photos/69349882/medium.jpg,"",37.7411916451,-122.5082836125,Scrippsia pacifica,Giant Bell Jelly,Animalia,337277
+43746069,2020-04-26,2020-04-26 20:56:30 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/69801135/medium.jpg,"",37.76325333,-122.50824667,Erodium,stork's-bills,Plantae,47688
+43914721,2020-04-27,2020-04-27 15:08:14 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/69640661/medium.jpg,"",37.736625,-122.50807167,Chrysaora fuscescens,Golden Sea Nettle,Animalia,48479
+44031865,2020-04-27,2020-04-27 08:40:58 UTC,https://static.inaturalist.org/photos/69817750/medium.jpg,"",37.7396494152,-122.5079658258,Numenius hudsonicus,Hudsonian Whimbrel,Aves,1188213
+44032053,2020-04-27,2020-04-27 08:46:15 UTC,https://static.inaturalist.org/photos/69818019/medium.jpg,"",37.7396602223,-122.508039338,Velella velella,By-the-wind Sailor,Animalia,59698
+44032167,2020-04-27,2020-04-27 08:47:43 UTC,https://static.inaturalist.org/photos/69818251/medium.jpg,"",37.7396112632,-122.5080010895,Velella velella,By-the-wind Sailor,Animalia,59698
+44032370,2020-04-27,2020-04-27 08:51:33 UTC,https://static.inaturalist.org/photos/69818554/medium.jpg,"",37.7396049239,-122.5083287867,Scrippsia pacifica,Giant Bell Jelly,Animalia,337277
+44083404,2020-04-26,2020-04-27 04:14:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/69895816/medium.jpg,"",37.7466939215,-122.5081806486,Larus occidentalis,Western Gull,Aves,4345
+44190100,2020-04-28,2020-04-28 22:23:46 UTC,https://static.inaturalist.org/photos/70061257/medium.jpeg,"",37.7550028889,-122.5083115833,Velella velella,By-the-wind Sailor,Animalia,59698
+44913869,2020-05-04,2020-05-04 20:44:54 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/71202026/medium.jpeg,"",37.75,-122.5080555556,Calidris alba,Sanderling,Aves,3849
+44915638,2020-05-04,2020-05-04 21:03:03 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/71204752/medium.jpg,"",37.7376726224,-122.5078933967,Stephanocystis osmundacea,chain bladder kelp,Chromista,126126
+45042083,2020-05-05,2020-05-05 12:38:22 UTC,https://static.inaturalist.org/photos/71411863/medium.jpg,"",37.7396835871,-122.5079742015,Numenius hudsonicus,Hudsonian Whimbrel,Aves,1188213
+45042596,2020-05-05,2020-05-05 12:33:24 UTC,https://static.inaturalist.org/photos/71412691/medium.jpg,"",37.7398690748,-122.5080301345,Pollicipes polymerus,Gooseneck Barnacle,Animalia,48786
+45527147,2020-05-10,2020-05-10 21:00:14 UTC,https://static.inaturalist.org/photos/72192966/medium.jpg,"",37.7366555846,-122.5079042272,Stephanocystis osmundacea,chain bladder kelp,Chromista,126126
+46172060,2020-05-16,2020-05-16 23:36:08 UTC,https://static.inaturalist.org/photos/73229390/medium.jpg,"",37.73855333,-122.50840833,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+46632318,2020-05-20,2020-05-20 18:46:52 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/73961712/medium.jpg,"",37.74807833,-122.50824667,Camissoniopsis cheiranthifolia,beach suncup,Plantae,75976
+46632821,2020-05-20,2020-05-20 18:49:59 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/73961775/medium.jpg,"",37.7485016641,-122.5084157569,Plantago maritima,Sea Plantain,Plantae,68543
+47484702,2020-05-26,2020-05-27 01:49:08 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/75316652/medium.jpg,"",37.74487833,-122.50842167,Pelecanus occidentalis,Brown Pelican,Aves,4328
+48185857,2020-06-01,2020-06-01 22:47:48 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/76441966/medium.jpg,"",37.747555,-122.508355,Egregia menziesii,Feather Boa Kelp,Chromista,67419
+48186416,2020-06-01,2020-06-01 22:46:05 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/76443037/medium.jpg,"",37.746105,-122.50806333,Nereocystis luetkeana,Bull Kelp,Chromista,120499
+48186457,2020-06-01,2020-06-01 22:45:30 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/76443080/medium.jpg,"",37.746945,-122.508155,Stephanocystis osmundacea,chain bladder kelp,Chromista,126126
+48186982,2020-06-01,2020-06-01 22:29:56 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/76443989/medium.jpg,"",37.74670833,-122.50811667,Paraconcavus pacificus,Red-striped Acorn Barnacle,Animalia,296099
+48187120,2020-06-01,2020-06-01 22:28:47 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/76444171/medium.jpg,"",37.74730333,-122.50820833,Chrysaora fuscescens,Golden Sea Nettle,Animalia,48479
+48187182,2020-06-01,2020-06-01 22:27:45 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/76444273/medium.jpg,"",37.746825,-122.50808,Postelsia palmiformis,Sea Palm,Chromista,1267793
+49096991,2020-06-09,2020-06-09 22:02:32 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/77933076/medium.jpg,"",37.7524760956,-122.5082259146,Buteo jamaicensis,Red-tailed Hawk,Aves,5212
+49683925,2020-06-14,2020-06-14 20:48:41 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/78876906/medium.jpg,"",37.7366783333,-122.50837,Emerita analoga,Pacific Sand Crab,Animalia,47414
+50493633,2020-06-21,2020-06-21 23:08:34 UTC,https://static.inaturalist.org/photos/80174884/medium.jpg,"",37.74299667,-122.50788833,Camissoniopsis cheiranthifolia,beach suncup,Plantae,75976
+50493833,2020-06-21,2020-06-21 23:08:20 UTC,https://static.inaturalist.org/photos/80175225/medium.jpg,"",37.74299667,-122.50789667,Fragaria chiloensis,beach strawberry,Plantae,55367
+50493993,2020-06-21,2020-06-21 23:00:11 UTC,https://static.inaturalist.org/photos/80175471/medium.jpg,"",37.74332833,-122.50808,Ambrosia chamissonis,silver beachweed,Plantae,71135
+50720711,2020-06-23,2020-06-23 14:57:29 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/80554825/medium.jpeg,"",37.7409488157,-122.5078716874,Chrysaora fuscescens,Golden Sea Nettle,Animalia,48479
+50720830,2020-06-23,2020-06-23 14:55:44 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/80555054/medium.jpeg,"",37.7404387004,-122.5080638006,Larus occidentalis,Western Gull,Aves,4345
+50720911,2020-06-23,2020-06-23 14:42:36 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/80555197/medium.jpeg,"",37.7426146198,-122.5079531595,Corvus corax,Common Raven,Aves,8010
+50720954,2020-06-23,2020-06-23 14:42:44 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/80555306/medium.jpeg,"",37.7400131598,-122.5082716718,Postelsia palmiformis,Sea Palm,Chromista,1267793
+50721056,2020-06-23,2020-06-23 14:36:15 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/80555466/medium.jpeg,"",37.7399818738,-122.507979311,Nereocystis luetkeana,Bull Kelp,Chromista,120499
+53917657,2020-07-18,2020-07-18 21:40:39 UTC,https://static.inaturalist.org/photos/85770605/medium.jpg,"",37.74978667,-122.5084,Buteo jamaicensis,Red-tailed Hawk,Aves,5212
+54107490,2020-07-23,2020-07-23 16:09:14 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/86076570/medium.jpeg,"",37.7411619813,-122.5084175169,Aurelia labiata,Greater Moon Jelly,Animalia,130235
+54991059,2020-07-31,2020-08-01 01:10:23 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/87533197/medium.jpeg,"",37.73805768,-122.50813777,Egregia menziesii,Feather Boa Kelp,Chromista,67419
+54991111,2020-07-31,2020-08-01 01:11:05 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/87533350/medium.jpeg,"",37.73787297,-122.50810961,Nereocystis luetkeana,Bull Kelp,Chromista,120499
+54991218,2020-07-31,2020-08-01 01:11:42 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/87533524/medium.jpeg,"",37.73798391,-122.50811549,Postelsia palmiformis,Sea Palm,Chromista,1267793
+54991269,2020-07-31,2020-08-01 01:13:25 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/87533643/medium.jpeg,"",37.73802723,-122.50842625,Emerita analoga,Pacific Sand Crab,Animalia,47414
+56358176,2020-08-11,2020-08-11 19:32:37 UTC,https://static.inaturalist.org/photos/89806439/medium.jpg,"",37.7390875577,-122.5079116103,Uria aalge,Common Murre,Aves,4519
+58925845,2020-09-07,2020-09-07 21:54:54 UTC,https://static.inaturalist.org/photos/94110745/medium.jpg,"",37.7360025726,-122.5079931167,Metacarcinus magister,Dungeness Crab,Animalia,63697
+59899195,2020-09-17,2020-09-17 18:51:17 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/95743842/medium.jpg,"",37.7462784667,-122.5079745819,Ambrosia chamissonis,silver beachweed,Plantae,71135
+60338720,2020-09-20,2020-09-20 18:28:10 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/96474041/medium.jpg,"",37.7414673236,-122.507863523,Corvus corax,Common Raven,Aves,8010
+60448322,2020-09-22,2020-09-22 19:28:46 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/96659424/medium.jpg,"",37.7484406144,-122.5079813346,Epilobium ciliatum watsonii,Watson's willowherb,Plantae,61047
+60922747,2020-09-26,2020-09-26 22:48:07 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/97443480/medium.jpg,"",37.74236667,-122.50840833,Metacarcinus magister,Dungeness Crab,Animalia,63697
+60922796,2020-09-26,2020-09-26 22:47:34 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/97443606/medium.jpg,"",37.74221167,-122.5084,Metacarcinus magister,Dungeness Crab,Animalia,63697
+60923956,2020-09-26,2020-09-27 01:50:15 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/97445751/medium.jpg,"",37.74340833,-122.50808,Artemisia pycnocephala,coastal sagewort,Plantae,60952
+61592380,2020-10-03,2020-10-03 18:44:35 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/98573587/medium.jpg,"",37.74007833,-122.508195,Megalorchestia californiana,California Beach Flea,Animalia,63287
+62159296,2020-10-09,2020-10-09 22:13:15 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/99556929/medium.jpg,"",37.75663,-122.5079116667,Pseudacris regilla,Pacific chorus frog,Amphibia,24259
+62422733,2020-10-09,2020-10-10 01:22:31 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/100011094/medium.jpg,"",37.7454116667,-122.5079283333,Buteo jamaicensis,Red-tailed Hawk,Aves,5212
+62577028,2020-08-23,2020-08-23 23:47:36 UTC,https://static.inaturalist.org/photos/100284589/medium.jpg,"",37.7472094261,-122.5083132462,Ambrosia chamissonis,silver beachweed,Plantae,71135
+65587391,2020-11-23,2020-11-23 12:29:31 UTC,https://static.inaturalist.org/photos/105590750/medium.jpg,"",37.736705,-122.50839167,Emerita analoga,Pacific Sand Crab,Animalia,47414
+65786781,2020-11-28,2020-11-29 02:44:36 UTC,https://static.inaturalist.org/photos/105944242/medium.jpg,"",37.7490852892,-122.5083428464,Buteo jamaicensis,Red-tailed Hawk,Aves,5212
+66124779,2020-12-04,2020-12-04 22:41:10 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/106530484/medium.jpg,"",37.7474666667,-122.5083616667,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+66665403,2020-12-15,2020-12-15 20:15:22 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/107518226/medium.jpg,"",37.746955,-122.50796333,Setophaga townsendi,Townsend's Warbler,Aves,145255
+68505665,2021-01-23,2021-01-23 19:46:38 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/110951173/medium.jpg,"",37.7388695581,-122.5081072167,Platyrhinoidis triseriata,Thornback Guitarfish,Animalia,48401
+68569751,2021-01-23,2021-01-23 11:32:57 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/111065359/medium.jpg,"",37.73885,-122.508095,Platyrhinoidis triseriata,Thornback Guitarfish,Animalia,48401
+69786944,2021-02-18,2021-02-18 15:01:14 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/113321178/medium.jpg,"",37.7466190878,-122.5080487639,Metacarcinus magister,Dungeness Crab,Animalia,63697
+69878500,2021-02-20,2021-02-20 12:21:42 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/113492056/medium.jpeg,"",37.7396181,-122.50796766,Corvus corax,Common Raven,Aves,8010
+70832851,2021-03-07,2021-03-07 06:07:40 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/115224778/medium.jpg,"",37.7414270276,-122.5084156249,Calidris alba,Sanderling,Aves,3849
+70974364,2021-03-10,2021-03-10 23:13:19 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/115475663/medium.jpg,"",37.7362666667,-122.5081716667,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+70974387,2021-03-10,2021-03-10 23:12:49 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/115475707/medium.jpg,"",37.7362583333,-122.508155,Emerita analoga,Pacific Sand Crab,Animalia,47414
+71927643,2021-03-23,2021-03-24 02:01:23 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/117185342/medium.jpg,"",37.7388054013,-122.5079885041,Chrysaora fuscescens,Golden Sea Nettle,Animalia,48479
+72727997,2021-04-02,2021-04-02 22:25:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/122003757/medium.jpg,"",37.7505383333,-122.5083466667,Buteo jamaicensis,Red-tailed Hawk,Aves,5212
+72737735,2021-04-02,2021-04-03 00:37:28 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/118644261/medium.jpg,"",37.7476670599,-122.5079982981,Larus occidentalis,Western Gull,Aves,4345
+73310483,2021-04-08,2021-04-08 16:29:45 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/119667681/medium.jpg,"",37.7409310034,-122.5083813072,Limosa fedoa,Marbled Godwit,Aves,3954
+74301151,2021-04-17,2021-04-17 20:26:26 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/121416631/medium.jpg,"",37.7416102272,-122.507921353,Numenius hudsonicus,Hudsonian Whimbrel,Aves,1188213
+78114154,2021-05-02,2021-05-02 23:36:06 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/127795850/medium.jpg,"",37.7383540868,-122.5079278029,Numenius hudsonicus,Hudsonian Whimbrel,Aves,1188213
+78114561,2021-05-02,2021-05-02 23:34:08 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/127796432/medium.jpg,"",37.73662,-122.507845,Calidris alpina,Dunlin,Aves,3857
+79085534,2021-05-16,2021-05-17 00:04:40 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/129496784/medium.jpg,"",37.7533866667,-122.5081333333,Astur cooperii,Cooper's Hawk,Aves,1579017
+81055491,2021-05-29,2021-05-29 22:23:44 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/132906793/medium.jpeg,"",37.7390937805,-122.5082321167,Aurelia labiata,Greater Moon Jelly,Animalia,130235
+82429686,2020-07-11,2020-07-12 01:25:20 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/135286214/medium.jpeg,"",37.7448577881,-122.5079879761,Buteo jamaicensis,Red-tailed Hawk,Aves,5212
+82772301,2021-06-12,2021-06-13 00:51:01 UTC,https://static.inaturalist.org/photos/135880108/medium.jpg,"",37.7466939809,-122.5081346278,Plantago maritima,Sea Plantain,Plantae,68543
+83409655,2021-06-12,2021-06-12 21:03:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/136976817/medium.jpeg,"",37.7389307609,-122.5083491803,Numenius hudsonicus,Hudsonian Whimbrel,Aves,1188213
+84374321,2021-06-24,2021-06-24 23:38:25 UTC,https://static.inaturalist.org/photos/138665892/medium.jpg,"",37.7489083333,-122.5080416667,Zonotrichia leucophrys,White-crowned Sparrow,Aves,9176
+85634486,2021-07-04,2021-07-04 16:11:52 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/140934991/medium.jpg,"",37.7370796446,-122.5080829953,Uria aalge,Common Murre,Aves,4519
+86308121,2019-04-18,2019-04-18 08:17:53 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/142162789/medium.jpeg,"",37.7361550782,-122.507891804,Larus occidentalis occidentalis,Northern Western Gull,Aves,516027
+88177529,2021-07-22,2021-07-22 20:33:40 UTC,https://static.inaturalist.org/photos/145453796/medium.jpg,"",37.7384579612,-122.5080439607,Aurelia labiata,Greater Moon Jelly,Animalia,130235
+88704605,2021-07-01,2021-07-01 22:25:49 UTC,https://static.inaturalist.org/photos/146390117/medium.jpg,"",37.735920897,-122.5079639509,Blepharipoda occidentalis,Spiny Mole Crab,Animalia,117663
+88900770,2021-07-26,,https://static.inaturalist.org/photos/146742972/medium.jpeg,"",37.7383531302,-122.5079102442,Chrysaora colorata,Purple-striped Sea Nettle,Animalia,69839
+89524283,2021-08-01,2021-08-01 18:56:53 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/147846745/medium.jpg,"",37.7465033643,-122.507923908,Ptychoramphus aleuticus,Cassin's Auklet,Aves,4547
+89867692,2021-08-01,2021-08-01 15:46:36 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/148450547/medium.jpg,"",37.7377166667,-122.5083833333,Aurelia labiata,Greater Moon Jelly,Animalia,130235
+89867801,2021-08-01,2021-08-01 15:45:59 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/148450764/medium.jpg,"",37.7375866667,-122.5083083333,Chrysaora fuscescens,Golden Sea Nettle,Animalia,48479
+89867875,2021-08-01,2021-08-01 15:45:13 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/148450892/medium.jpg,"",37.73727,-122.5082466667,Aurelia labiata,Greater Moon Jelly,Animalia,130235
+89867969,2021-08-01,2021-08-01 15:44:50 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/148451094/medium.jpg,"",37.7370916667,-122.5081716667,Aurelia labiata,Greater Moon Jelly,Animalia,130235
+89868097,2021-08-01,2021-08-01 15:44:45 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/148451352/medium.jpg,"",37.7370916667,-122.5081783333,Chrysaora colorata,Purple-striped Sea Nettle,Animalia,69839
+89868210,2021-08-01,2021-08-01 15:44:34 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/148451628/medium.jpg,"",37.7370716667,-122.5082033333,Chrysaora fuscescens,Golden Sea Nettle,Animalia,48479
+91175080,2021-08-14,2021-08-14 21:10:22 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/150783997/medium.jpg,"",37.7373073695,-122.5080589224,Larus occidentalis,Western Gull,Aves,4345
+95230378,2021-09-17,2021-09-17 19:30:12 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/158072038/medium.jpg,"",37.736177282,-122.5082321109,Calidris alba,Sanderling,Aves,3849
+95230546,2021-09-17,2021-09-17 19:25:47 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/158072388/medium.jpg,"",37.7374083333,-122.5083833333,Aurelia labiata,Greater Moon Jelly,Animalia,130235
+96489682,2021-09-28,2021-09-28 16:41:38 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/160307949/medium.jpg,"",37.7423700504,-122.5079175365,Baccharis pilularis,coyote brush,Plantae,53359
+97855205,2021-10-10,2021-10-10 21:46:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/162811906/medium.jpeg,"",37.747427535,-122.5082358662,Buteo jamaicensis calurus,Western Red-tailed Hawk,Aves,336654
+97861569,2021-10-10,2021-10-10 21:38:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/162824329/medium.jpeg,"",37.7428433453,-122.5079532141,Sayornis saya,Say's Phoebe,Aves,17009
+100650703,2021-11-08,2021-11-08 22:08:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/168012738/medium.jpg,"",37.7405166667,-122.5081333333,Zalophus californianus,California Sea Lion,Mammalia,41740
+100651448,2021-11-08,2021-11-08 20:47:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/168015056/medium.jpg,"",37.7417333333,-122.5083388889,Emerita analoga,Pacific Sand Crab,Animalia,47414
+100651454,2021-11-08,2021-11-08 20:46:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/168015099/medium.jpg,"",37.7417194444,-122.5084083333,Siliqua patula,Pacific Razor Clam,Mollusca,117615
+101732755,2021-08-15,2021-08-15 23:20:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/169927195/medium.jpg,"",37.7379428649,-122.5079496048,Clinocardium nuttallii,Nuttall's Cockle,Mollusca,69925
+104131513,2022-01-01,2022-01-01 11:08:03 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/174448640/medium.jpg,"",37.75667,-122.5084083333,Corthylio calendula,Ruby-crowned Kinglet,Aves,1289388
+104224049,2021-12-31,2021-12-31 16:57:53 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/174607235/medium.jpg,"",37.7362627105,-122.507869591,Emerita analoga,Pacific Sand Crab,Animalia,47414
+104224151,2021-12-31,2021-12-31 16:58:55 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/174607532/medium.jpg,"",37.7360093544,-122.507917254,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+106538100,2022-02-10,2022-02-10 22:50:42 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/178987872/medium.jpeg,"",37.7370610866,-122.5080876052,Calidris alba,Sanderling,Aves,3849
+107682972,2022-02-25,2022-02-25 22:03:04 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/181159461/medium.jpg,"",37.7358133333,-122.5083083333,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+108658019,2022-03-15,2022-03-15 15:22:20 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/182989164/medium.jpeg,"",37.7529602051,-122.508354187,Gloeophyllum sepiarium,Conifer Mazegill,Fungi,67338
+110329242,2022-04-03,2022-04-03 21:14:42 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/186097673/medium.jpg,"",37.7476922237,-122.5083528926,Camissoniopsis cheiranthifolia,beach suncup,Plantae,75976
+110816290,2022-04-03,2022-04-03 15:02:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/187000465/medium.jpeg,"",37.7430027778,-122.5080611111,Megaptera novaeangliae,Humpback Whale,Mammalia,41566
+112528498,2022-04-23,2022-04-23 15:52:41 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/190071445/medium.jpg,"",37.7431198117,-122.5079310314,Fragaria chiloensis,beach strawberry,Plantae,55367
+112611714,2022-04-18,2022-04-19 01:59:15 UTC,https://static.inaturalist.org/photos/190217137/medium.jpg,"",37.736105,-122.5083616667,Numenius hudsonicus,Hudsonian Whimbrel,Aves,1188213
+115359688,2022-05-04,2022-05-04 13:56:12 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/194713791/medium.jpg,"",37.753405,-122.5082866667,Sabulodes aegrotata,Omnivorous Looper,Insecta,55467
+115667939,2022-02-13,2022-02-14 00:54:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/195220447/medium.jpg,"",37.7362028315,-122.5080494805,Mirounga angustirostris,Northern Elephant Seal,Mammalia,41728
+120892585,2022-06-06,2022-06-06 23:11:39 UTC,https://static.inaturalist.org/photos/204519114/medium.jpg,"",37.737355,-122.5081866667,Aurelia labiata,Greater Moon Jelly,Animalia,130235
+120892610,2022-06-06,2022-06-06 23:21:47 UTC,https://static.inaturalist.org/photos/206224757/medium.jpg,"",37.7406916667,-122.5084133333,Emerita analoga,Pacific Sand Crab,Animalia,47414
+121756441,2022-06-14,2022-06-14 17:02:40 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/206072538/medium.jpg,"",37.7397166667,-122.5084133333,Paraconcavus pacificus,Red-striped Acorn Barnacle,Animalia,296099
+125846094,2022-07-11,2022-07-11 21:21:10 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/213459610/medium.jpg,"",37.7362533333,-122.50837,Scrippsia pacifica,Giant Bell Jelly,Animalia,337277
+126845760,2022-07-18,2022-07-18 17:38:49 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/215270085/medium.jpg,"",37.7418532642,-122.5079908782,Ambrosia chamissonis,silver beachweed,Plantae,71135
+126849955,2022-07-18,2022-07-18 18:53:31 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/215277648/medium.jpg,"",37.74908,-122.5081783333,Vanessa annabella,West Coast Lady,Insecta,50786
+128078045,2022-07-14,2022-07-15 03:05:16 UTC,https://static.inaturalist.org/photos/217516887/medium.jpg,"",37.7369216667,-122.508155,Chrysaora fuscescens,Golden Sea Nettle,Animalia,48479
+131260102,2022-08-17,2022-08-17 22:16:37 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/223345135/medium.jpeg,"",37.7500610352,-122.5082168579,Calidris alba,Sanderling,Aves,3849
+132205477,2022-08-24,2022-08-24 23:08:40 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/225102199/medium.jpg,"",37.7485784967,-122.508184838,Corvus corax,Common Raven,Aves,8010
+132289818,2022-08-25,2022-08-25 16:11:14 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/225260710/medium.jpg,"",37.7368440712,-122.5079545007,Zalophus californianus,California Sea Lion,Mammalia,41740
+132892121,2022-08-29,2022-08-30 00:21:37 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/226276766/medium.jpg,"",37.7419212222,-122.50831391,Chrysaora fuscescens,Golden Sea Nettle,Animalia,48479
+132974315,2022-08-30,2022-08-30 17:38:33 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/226430806/medium.jpg,"",37.749,-122.5081116667,Vanessa annabella,West Coast Lady,Insecta,50786
+134290838,2022-08-16,2022-08-17 05:00:44 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/228879269/medium.jpg,"",37.736211539,-122.5081127592,Nereocystis luetkeana,Bull Kelp,Chromista,120499
+134351264,2022-09-09,2022-09-09 22:07:14 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/228989144/medium.jpg,"",37.7474100888,-122.5082512201,Camissoniopsis cheiranthifolia suffruticosa,shrubby beach primrose,Plantae,79667
+134351554,2022-09-09,2022-09-09 22:10:13 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/228990031/medium.jpg,"",37.7459795494,-122.5080041216,Plantago maritima,Sea Plantain,Plantae,68543
+135154168,2022-09-15,2022-09-15 18:30:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/230478123/medium.jpg,"",37.7567495513,-122.508324039,Leucocoprinus birnbaumii,flowerpot parasol,Fungi,85398
+135520461,2022-09-17,2022-09-17 23:15:58 UTC,https://static.inaturalist.org/photos/231152975/medium.jpg,"",37.7400116667,-122.5084,Chrysaora fuscescens,Golden Sea Nettle,Animalia,48479
+137534831,2022-10-04,2022-10-04 15:51:49 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/234914417/medium.jpg,"",37.7368366167,-122.508236529,Uria aalge,Common Murre,Aves,4519
+138552859,2022-10-12,2022-10-12 22:06:58 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/236837309/medium.jpg,"",37.7359385323,-122.5078365674,Metacarcinus magister,Dungeness Crab,Animalia,63697
+139033777,2022-10-16,2022-10-16 20:18:52 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/237722515/medium.jpg,"",37.7413866667,-122.5083383333,Postelsia palmiformis,Sea Palm,Chromista,1267793
+139033883,2022-10-16,2022-10-16 20:18:16 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/237722691/medium.jpg,"",37.74148,-122.5082333333,Nereocystis luetkeana,Bull Kelp,Chromista,120499
+139033962,2022-10-16,2022-10-16 20:11:19 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/238016670/medium.jpg,"",37.741405,-122.5084,Metacarcinus magister,Dungeness Crab,Animalia,63697
+140092061,2022-10-26,2022-10-26 20:27:06 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/239746252/medium.jpeg,"",37.7529907227,-122.5081329346,Hyles lineata,White-lined Sphinx,Insecta,49348
+140247749,2022-10-26,2022-10-26 20:28:28 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/240043238/medium.jpeg,"",37.7529716492,-122.5081176758,Hyles lineata,White-lined Sphinx,Insecta,49348
+145356992,2022-12-27,2022-12-28 00:02:43 UTC,https://static.inaturalist.org/photos/249655613/medium.jpg,"",37.7395866667,-122.5080416667,Chrysaora fuscescens,Golden Sea Nettle,Animalia,48479
+145357204,2022-12-29,2022-12-29 16:16:01 UTC,https://static.inaturalist.org/photos/249656075/medium.jpg,"",37.7382450026,-122.5079333333,Calidris alba,Sanderling,Aves,3849
+145998548,2023-01-06,2023-01-06 23:49:03 UTC,https://static.inaturalist.org/photos/252561168/medium.jpg,"",37.7564462833,-122.5083542337,Leratiomyces ceres,Chip Cherries,Fungi,121217
+146624254,2023-01-14,2023-01-14 19:03:35 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/252123500/medium.jpeg,"",37.738075,-122.5080194444,Tringa semipalmata,Willet,Aves,144491
+147586814,2023-01-28,2023-01-28 23:20:59 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/253985676/medium.jpeg,"",37.739144572,-122.5082639605,Metacarcinus magister,Dungeness Crab,Animalia,63697
+147660789,2023-01-29,2023-01-30 00:37:05 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/254125962/medium.jpeg,"",37.7501777778,-122.5080833333,Buteo jamaicensis,Red-tailed Hawk,Aves,5212
+148982203,2023-02-16,2023-02-16 20:31:00 UTC,https://static.inaturalist.org/photos/256652318/medium.jpeg,banded,37.7395555556,-122.5081638889,Falco peregrinus,Peregrine Falcon,Aves,4647
+149433645,2023-02-19,2023-02-19 20:58:05 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/257497555/medium.jpg,"",37.7376133333,-122.5083466667,Calidris alba,Sanderling,Aves,3849
+149433665,2023-02-19,2023-02-19 21:04:13 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/257497641/medium.jpg,"",37.73883,-122.508155,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+149433677,2023-02-19,2023-02-19 21:40:32 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/257497653/medium.jpg,"",37.73862,-122.5081116667,Emerita analoga,Pacific Sand Crab,Animalia,47414
+150820693,2023-01-09,2023-01-09 21:00:00 UTC,https://static.inaturalist.org/photos/260137250/medium.jpg,"",37.74075,-122.5083166667,Calidris alba,Sanderling,Aves,3849
+152778475,2023-03-20,2023-03-20 16:47:22 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/263779787/medium.jpg,"",37.7418435292,-122.5083047956,Nereocystis luetkeana,Bull Kelp,Chromista,120499
+155975023,2023-04-21,2023-04-22 00:23:29 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/270003081/medium.jpeg,"",37.7590637207,-122.5079193115,Fucus distichus,Rockweed,Chromista,69155
+156115210,2023-04-22,2023-04-22 19:56:41 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/271372816/medium.jpg,"",37.7407116667,-122.5083866667,Numenius hudsonicus,Hudsonian Whimbrel,Aves,1188213
+156697886,2023-04-25,2023-04-25 22:42:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/270987664/medium.jpg,"",37.7432274586,-122.5079678308,Hippodamia convergens,Convergent Lady Beetle,Insecta,48987
+160383651,2023-05-07,2023-05-07 15:26:03 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/277140083/medium.jpg,"",37.7415116667,-122.5082166667,Velella velella,By-the-wind Sailor,Animalia,59698
+160830587,2023-05-07,2023-05-08 02:37:47 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/277947312/medium.jpg,"",37.7374425198,-122.507973623,Numenius hudsonicus,Hudsonian Whimbrel,Aves,1188213
+164478840,2023-05-29,2023-05-29 18:52:58 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/284588892/medium.jpg,"",37.7366963402,-122.5081192889,Velella velella,By-the-wind Sailor,Animalia,59698
+164479251,2023-05-29,2023-05-29 18:55:02 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/284589673/medium.jpg,"",37.736848807,-122.5082091429,Velella velella,By-the-wind Sailor,Animalia,59698
+164480486,2023-05-29,2023-05-29 19:00:57 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/284592026/medium.jpg,"",37.7381129656,-122.5082979073,Emerita analoga,Pacific Sand Crab,Animalia,47414
+164481040,2023-05-29,2023-05-29 19:03:07 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/284593468/medium.jpg,"",37.738379133,-122.5082260744,Velella velella,By-the-wind Sailor,Animalia,59698
+164481459,2023-05-29,2023-05-29 19:03:50 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/284608744/medium.jpg,"",37.7384436165,-122.5081706323,Velella velella,By-the-wind Sailor,Animalia,59698
+164485214,2023-05-29,2023-05-29 19:04:47 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/284608795/medium.jpg,"",37.7385930264,-122.5081347424,Velella velella,By-the-wind Sailor,Animalia,59698
+164485832,2023-05-29,2023-05-29 19:05:34 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/284608865/medium.jpg,"",37.7385302168,-122.5081871824,Velella velella,By-the-wind Sailor,Animalia,59698
+167297620,2023-06-13,2023-06-14 01:52:02 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/298404042/medium.jpg,"",37.7388332774,-122.5079369527,Emerita analoga,Pacific Sand Crab,Animalia,47414
+167368848,2023-06-11,2023-06-11 21:36:52 UTC,https://static.inaturalist.org/photos/289930780/medium.jpg,"",37.7386583333,-122.5081466667,Chrysaora fuscescens,Golden Sea Nettle,Animalia,48479
+167597153,2023-06-15,2023-06-15 21:15:40 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/290349139/medium.jpg,"",37.7384383333,-122.5080333333,Velella velella,By-the-wind Sailor,Animalia,59698
+168173609,2023-06-18,2023-06-18 20:56:23 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/291416321/medium.jpg,"",37.7534166667,-122.5081866667,Lon melane,Umber Skipper,Insecta,1081332
+172455145,2023-07-11,2023-07-11 21:09:55 UTC,https://static.inaturalist.org/photos/299384122/medium.jpeg,"",37.7508168922,-122.508190535,Buteo jamaicensis,Red-tailed Hawk,Aves,5212
+173346019,2023-07-16,2023-07-16 21:25:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/301027866/medium.jpeg,"",37.7430925976,-122.5082513113,Uria aalge,Common Murre,Aves,4519
+173346030,2023-07-16,2023-07-16 22:01:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/301028275/medium.jpeg,"",37.7430925976,-122.5082513113,Camissoniopsis cheiranthifolia suffruticosa,shrubby beach primrose,Plantae,79667
+173347872,2023-07-16,2023-07-16 19:54:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/301031396/medium.jpeg,"",37.7597294206,-122.5080033116,Sayornis nigricans,Black Phoebe,Aves,17013
+174393465,2023-07-22,2023-07-23 01:27:15 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/302964188/medium.jpg,"",37.7547633333,-122.50827,Vanessa atalanta,Red Admiral,Insecta,49133
+180185513,2023-08-25,2023-08-25 22:14:17 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/313823351/medium.jpg,"",37.7379512368,-122.5082191174,Mola mola,Common Mola,Actinopterygii,49601
+181817576,2023-08-23,2023-08-24 01:23:43 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/316890698/medium.jpg,"",37.7465583695,-122.5080997414,Sceloporus occidentalis,Western Fence Lizard,Reptilia,36204
+182055876,2023-08-10,2023-08-10 18:35:34 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/317354524/medium.jpg,"",37.7365966667,-122.5080716667,Numenius hudsonicus,Hudsonian Whimbrel,Aves,1188213
+182761315,2023-09-09,2023-09-09 21:18:02 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/318719489/medium.jpg,"",37.736125,-122.50792,Chrysaora fuscescens,Golden Sea Nettle,Animalia,48479
+183702980,2023-09-17,2023-09-17 17:45:31 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/320536877/medium.jpeg,"",37.7472229004,-122.5083236694,Postelsia palmiformis,Sea Palm,Chromista,1267793
+193758062,2023-12-09,2023-12-10 01:14:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/340402170/medium.jpeg,"",37.7358805556,-122.5080861111,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+195286190,2023-12-30,2023-12-30 16:23:29 UTC,https://static.inaturalist.org/photos/343516047/medium.jpg,"",37.7507583333,-122.5079716667,Uria aalge,Common Murre,Aves,4519
+195634633,2024-01-02,2024-01-02 22:50:48 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/344223574/medium.jpg,"",37.741025,-122.5082633333,Metacarcinus magister,Dungeness Crab,Animalia,63697
+196893961,2024-01-16,2024-01-16 20:52:32 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/346639837/medium.jpg,"",37.7406616667,-122.50837,Limosa fedoa,Marbled Godwit,Aves,3954
+198320440,2024-02-03,2024-02-03 17:15:09 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/349519274/medium.jpeg,"",37.7464230538,-122.5082518905,Corvus corax,Common Raven,Aves,8010
+199070576,2023-10-01,2023-10-02 00:05:10 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/350996851/medium.jpg,"",37.7356833333,-122.50807,Calidris alba,Sanderling,Aves,3849
+199946394,2024-02-17,2024-02-17 22:24:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/352667513/medium.jpeg,"",37.7380398272,-122.5080464209,Numenius hudsonicus,Hudsonian Whimbrel,Aves,1188213
+203035564,2024-03-18,2024-03-18 23:00:35 UTC,https://static.inaturalist.org/photos/358668318/medium.jpg,"",37.737079892,-122.5082171808,Numenius hudsonicus,Hudsonian Whimbrel,Aves,1188213
+203291558,2024-03-20,2024-03-20 23:21:17 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/359154730/medium.jpeg,"",37.7363891602,-122.5081710815,Metacarcinus magister,Dungeness Crab,Animalia,63697
+203291976,2024-03-20,2024-03-20 23:26:18 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/359155594/medium.jpeg,"",37.7380371094,-122.5082092285,Numenius hudsonicus,Hudsonian Whimbrel,Aves,1188213
+203292180,2024-03-20,2024-03-20 23:27:43 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/359155949/medium.jpeg,"",37.7384643555,-122.5083999634,Metacarcinus magister,Dungeness Crab,Animalia,63697
+203540271,2024-03-20,2024-03-20 17:06:27 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/359637105/medium.jpeg,"",37.7376539499,-122.5078633055,Velella velella,By-the-wind Sailor,Animalia,59698
+203643599,2024-03-23,2024-03-23 18:56:41 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/359828485/medium.jpg,"",37.738858955,-122.5079119207,Numenius hudsonicus,Hudsonian Whimbrel,Aves,1188213
+203811455,2024-03-24,2024-03-24 22:34:54 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/360150388/medium.jpg,"",37.7401298629,-122.5082718405,Velella velella,By-the-wind Sailor,Animalia,59698
+204987116,2024-01-27,2024-01-27 23:58:15 UTC,https://static.inaturalist.org/photos/362388974/medium.jpeg,"",37.7508168922,-122.508190535,Corvus corax,Common Raven,Aves,8010
+205894199,2023-01-13,2023-01-13 23:24:37 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/364109037/medium.jpg,"",37.7484474588,-122.5082695591,Pelecanus occidentalis,Brown Pelican,Aves,4328
+206315555,2024-04-09,2024-04-09 20:26:27 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/364896896/medium.jpg,"",37.7389716667,-122.50808,Calidris alba,Sanderling,Aves,3849
+207253669,2024-03-30,2024-03-30 16:55:07 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/367240867/medium.jpg,"",37.74152,-122.508155,Velella velella,By-the-wind Sailor,Animalia,59698
+207942440,2024-04-16,2024-04-16 18:04:39 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/367869506/medium.jpeg,"",37.7416906506,-122.5079715997,Uria aalge,Common Murre,Aves,4519
+207943997,2024-04-16,2024-04-16 19:07:22 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/367872218/medium.jpeg,"",37.7438135089,-122.508379966,Emerita analoga,Pacific Sand Crab,Animalia,47414
+208800662,2024-04-21,2024-04-21 18:36:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/369459318/medium.jpeg,"",37.736125,-122.507885,Velella velella,By-the-wind Sailor,Animalia,59698
+208800663,2024-04-21,2024-04-21 18:39:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/369459481/medium.jpeg,"",37.7361733333,-122.50791,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+208800664,2024-04-21,2024-04-21 18:37:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/369459414/medium.jpeg,"",37.7361183333,-122.5078533333,Metacarcinus magister,Dungeness Crab,Animalia,63697
+208800665,2024-04-21,2024-04-21 18:39:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/369459581/medium.jpeg,"",37.7361633333,-122.5078916667,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+208800671,2024-04-21,2024-04-21 18:44:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/369459625/medium.jpeg,"",37.7363683333,-122.507925,Velella velella,By-the-wind Sailor,Animalia,59698
+210235197,2024-04-26,2024-04-27 01:49:38 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/371883200/medium.jpg,"",37.7383216667,-122.5081333333,Numenius hudsonicus,Hudsonian Whimbrel,Aves,1188213
+211307715,2024-04-28,2024-04-29 02:40:51 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/373612974/medium.jpg,"",37.7462632768,-122.5079964102,Camissoniopsis cheiranthifolia,beach suncup,Plantae,75976
+211308134,2024-04-28,2024-04-29 02:41:37 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/373613839/medium.jpg,"",37.7459736402,-122.5082102326,Camissoniopsis cheiranthifolia,beach suncup,Plantae,75976
+211309972,2024-04-28,2024-04-29 02:44:47 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/373616199/medium.jpg,"",37.7442297852,-122.5078962465,Ambrosia chamissonis,silver beachweed,Plantae,71135
+214307088,2024-05-07,2024-05-08 01:04:29 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/378787300/medium.jpg,"",37.7437957338,-122.508301614,Metacarcinus magister,Dungeness Crab,Animalia,63697
+216870957,2024-05-19,2024-05-19 19:08:12 UTC,https://static.inaturalist.org/photos/383588597/medium.jpeg,"",37.7379150391,-122.5083389282,Velella velella,By-the-wind Sailor,Animalia,59698
+217628044,2024-05-22,2024-05-22 21:28:46 UTC,https://static.inaturalist.org/photos/385022192/medium.jpg,"",37.7378616667,-122.5079416667,Urile penicillatus,Brandt's Cormorant,Aves,1289607
+217726327,2024-05-23,2024-05-23 17:03:05 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/385204504/medium.jpg,"",37.7370939698,-122.5079616542,Nereocystis luetkeana,Bull Kelp,Chromista,120499
+220817153,2024-06-02,2024-06-03 00:55:33 UTC,https://static.inaturalist.org/photos/390994940/medium.jpg,"",37.75313,-122.5080333333,Sidalcea malviflora,checkerbloom,Plantae,48795
+221884109,2024-06-10,2024-06-10 18:23:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/392974762/medium.jpeg,"",37.7508168,-122.5081909,Buteo jamaicensis calurus,Western Red-tailed Hawk,Aves,336654
+222162101,2024-06-11,2024-06-12 02:27:44 UTC,https://static.inaturalist.org/photos/402649695/medium.jpg,"",37.7399783333,-122.5082466667,Melanitta perspicillata,Surf Scoter,Aves,7036
+226051211,2024-06-29,2024-06-29 22:46:37 UTC,https://static.inaturalist.org/photos/400852530/medium.jpg,"",37.7411520761,-122.508160947,Emerita analoga,Pacific Sand Crab,Animalia,47414
+226250754,2024-06-30,2024-06-30 18:24:33 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/401228664/medium.jpg,"",37.7424849209,-122.5079473817,Ambrosia chamissonis,silver beachweed,Plantae,71135
+226950936,2024-07-03,2024-07-03 19:05:02 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/402555383/medium.jpg,"",37.7416971334,-122.508388758,Phoca vitulina richardii,Pacific Harbor Seal,Mammalia,117766
+226957080,2024-07-03,2024-07-03 19:31:34 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/402566399/medium.jpg,"",37.7366721972,-122.5079325423,Hydrophilus triangularis,Giant Water Scavenger Beetle,Insecta,221649
+229369239,2024-07-14,2024-07-14 20:31:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/407135450/medium.jpeg,"",37.740425,-122.5081033333,Metacarcinus magister,Dungeness Crab,Animalia,63697
+231355024,2024-07-23,2024-07-23 22:05:37 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/410901398/medium.jpeg,"",37.741755,-122.5079283333,Ambrosia chamissonis,silver beachweed,Plantae,71135
+232297933,2024-07-28,2024-07-28 16:43:59 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/412683027/medium.jpeg,"",37.7395200877,-122.5081260471,Emerita analoga,Pacific Sand Crab,Animalia,47414
+232298087,2024-07-28,2024-07-28 16:44:56 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/412683298/medium.jpeg,"",37.7394787548,-122.5083782059,Zirfaea pilsbryi,Rough Piddock,Mollusca,117472
+232298182,2024-07-28,2024-07-28 16:45:49 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/412683567/medium.jpeg,"",37.7394801379,-122.508353144,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+232303619,2024-07-28,2024-07-28 17:10:42 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/412693502/medium.jpeg,"",37.7393062553,-122.5083458518,Blepharipoda occidentalis,Spiny Mole Crab,Animalia,117663
+232303662,2024-07-28,2024-07-28 17:11:01 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/412693591/medium.jpeg,"",37.7393056954,-122.5083468201,Paraconcavus pacificus,Red-striped Acorn Barnacle,Animalia,296099
+234359697,2024-08-07,2024-08-07 16:39:13 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/416616138/medium.jpeg,"",37.7385071246,-122.5079075621,Uria aalge,Common Murre,Aves,4519
+235446981,2024-08-12,2024-08-13 00:50:03 UTC,https://static.inaturalist.org/photos/418730374/medium.jpeg,"",37.7372305556,-122.50805,Pelecanus occidentalis,Brown Pelican,Aves,4328
+237978985,2024-08-25,2024-08-25 20:08:23 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/423609022/medium.jpeg,"",37.7490283333,-122.5080416667,Vanessa annabella,West Coast Lady,Insecta,50786
+241220062,2024-09-09,2024-09-10 01:52:37 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/429876827/medium.jpeg,"",37.7482633333,-122.5081633333,Myliobatis californica,Bat Ray,Animalia,51491
+241504593,2024-09-13,2024-09-13 17:46:28 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/430424474/medium.jpeg,"",37.742005,-122.5082083333,Egregia menziesii,Feather Boa Kelp,Chromista,67419
+241719129,2024-09-14,2024-09-14 20:06:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/430830998/medium.jpg,"",37.7379717576,-122.5079390964,Aechmophorus clarkii,Clark's Grebe,Aves,4234
+243385068,2024-09-21,2024-09-21 23:32:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/433981482/medium.jpeg,"",37.7443903102,-122.508286814,Stephanocystis osmundacea,chain bladder kelp,Chromista,126126
+243778173,2024-09-24,2024-09-24 12:22:03 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/434746158/medium.jpeg,"",37.7490916667,-122.508225,Buteo jamaicensis calurus,Western Red-tailed Hawk,Aves,336654
+244993338,2024-09-30,2024-10-01 00:12:36 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/437103964/medium.jpeg,"",37.7529373169,-122.508140564,Leptoglossus occidentalis,Western Conifer Seed Bug,Insecta,67771
+245836273,2024-10-05,2024-10-05 22:13:55 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/438753494/medium.jpeg,"",37.7397033333,-122.5080716667,Urile penicillatus,Brandt's Cormorant,Aves,1289607
+245837348,2024-10-05,2024-10-05 20:44:46 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/438755596/medium.jpeg,"",37.7399,-122.508095,Metacarcinus magister,Dungeness Crab,Animalia,63697
+245841331,2024-09-21,2024-09-22 02:52:44 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/438763627/medium.jpeg,"",37.7362256078,-122.5080762058,Nereocystis luetkeana,Bull Kelp,Chromista,120499
+246428560,2020-11-20,,https://static.inaturalist.org/photos/439929642/medium.jpeg,"",37.7508168,-122.508191,Buteo jamaicensis,Red-tailed Hawk,Aves,5212
+249759442,2024-10-04,2024-10-04 17:25:17 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/446535685/medium.jpeg,"",37.7362466667,-122.5079283333,Metacarcinus magister,Dungeness Crab,Animalia,63697
+250093854,2024-11-01,2024-11-02 00:07:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/447200756/medium.jpeg,"",37.7360524782,-122.5079112648,Larus californicus,California Gull,Aves,4385
+250093855,2024-11-01,2024-11-02 00:09:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/447200776/medium.jpeg,"",37.7361823783,-122.5080336953,Larus californicus,California Gull,Aves,4385
+250093856,2024-11-01,2024-11-02 00:15:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/447200843/medium.jpeg,"",37.7362615567,-122.5080202842,Larus occidentalis,Western Gull,Aves,4345
+250093857,2024-11-01,2024-11-02 00:19:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/447201241/medium.jpeg,"",37.7361187236,-122.5080390597,Larus brachyrhynchus,Short-billed Gull,Aves,1286964
+250093858,2024-11-01,2024-11-02 00:19:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/447201303/medium.jpeg,"",37.736167511,-122.507930512,Larus californicus,California Gull,Aves,4385
+250365898,2024-11-03,2024-11-03 23:25:35 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/447751903/medium.jpeg,"",37.7415164729,-122.5082231069,Nereocystis luetkeana,Bull Kelp,Chromista,120499
+250366093,2024-11-03,2024-11-03 23:27:03 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/447752387/medium.jpeg,"",37.7414875958,-122.5083139178,Emerita analoga,Pacific Sand Crab,Animalia,47414
+250366144,2024-11-03,2024-11-03 23:28:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/447752457/medium.jpeg,"",37.7414486404,-122.5083523531,Metacarcinus magister,Dungeness Crab,Animalia,63697
+253898031,2024-12-02,2024-12-02 16:14:14 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/454679939/medium.jpeg,"",37.7440910339,-122.5079879761,Lepas anatifera,Pelagic Gooseneck Barnacle,Animalia,69949
+254764226,2024-12-06,2024-12-06 17:32:09 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/456406242/medium.jpg,"",37.746955,-122.5083466667,Arhopalus productus,New House Borer,Insecta,305934
+255130738,2024-12-14,2024-12-15 00:56:51 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/457500216/medium.jpg,"",37.7433666667,-122.50802,Artemisia pycnocephala,coastal sagewort,Plantae,60952
+255216292,2024-12-15,2024-12-15 20:43:05 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/457320737/medium.jpeg,"",37.7402589396,-122.508010827,Gavia immer,Common Loon,Aves,4626
+255216345,2024-12-15,2024-12-15 20:47:33 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/457320843/medium.jpeg,"",37.7403921455,-122.5078644938,Fulmarus glacialis,Northern Fulmar,Aves,4180
+256810202,2024-12-30,2024-12-30 21:28:54 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/460533888/medium.jpg,"",37.7368283333,-122.508055,Metacarcinus magister,Dungeness Crab,Animalia,63697
+257077530,2025-01-01,2025-01-02 00:15:54 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/461088803/medium.jpg,"",37.7472883333,-122.508155,Rhopalomyia californica,Coyote Brush Bud Gall Midge,Insecta,55698
+257188532,2025-01-02,2025-01-02 23:07:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/461310624/medium.jpeg,"",37.7386624031,-122.5084271895,Larus brachyrhynchus,Short-billed Gull,Aves,1286964
+258316601,2025-01-12,2025-01-12 23:50:27 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/463429621/medium.jpg,"",37.7453383929,-122.5079217377,Buteo jamaicensis,Red-tailed Hawk,Aves,5212
+258862674,2025-01-18,2025-01-18 16:25:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/464546477/medium.jpeg,"",37.74798,-122.5080916667,Sialia mexicana,Western Bluebird,Aves,12937
+258876627,2025-01-18,2025-01-18 21:33:09 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/464572715/medium.jpg,"",37.7394772225,-122.5083985136,Polyorchis penicillatus,Red-eye Medusa,Animalia,51640
+259354464,2025-01-23,2025-01-23 17:37:58 UTC,https://static.inaturalist.org/photos/465549245/medium.jpg,"",37.73585,-122.5081333333,Calidris alba,Sanderling,Aves,3849
+259777009,2025-01-13,2025-01-13 19:02:26 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/466398608/medium.jpg,"",37.7492416667,-122.5082033333,Sialia mexicana,Western Bluebird,Aves,12937
+260949742,2025-02-07,2025-02-08 00:51:34 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/468717133/medium.jpeg,"",37.750525,-122.5084194444,Calidris alba,Sanderling,Aves,3849
+260971748,2025-01-14,2025-01-14 15:48:51 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/468760852/medium.jpg,"",37.7382466667,-122.5079716667,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+261950325,2025-02-16,2025-02-16 16:59:11 UTC,https://static.inaturalist.org/photos/470697574/medium.jpg,"",37.7454333333,-122.5079283333,Buteo jamaicensis,Red-tailed Hawk,Aves,5212
+264317445,2025-02-18,2025-02-18 21:57:58 UTC,https://static.inaturalist.org/photos/474762344/medium.jpg,"",37.7409633333,-122.5080283333,Corvus corax,Common Raven,Aves,8010
+264977550,2025-03-11,2025-03-11 20:42:01 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/475876135/medium.jpg,"",37.7369033333,-122.508355,Clinocardium nuttallii,Nuttall's Cockle,Mollusca,69925
+264977623,2025-03-11,2025-03-11 20:40:37 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/475876202/medium.jpg,"",37.7365416667,-122.5083166667,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+265337638,2025-03-14,2025-03-14 23:38:25 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/476586609/medium.jpeg,"",37.7478833333,-122.5082472222,Velella velella,By-the-wind Sailor,Animalia,59698
+265645056,2016-04-17,2016-04-17 23:21:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/477187212/medium.jpeg,"",37.7390619112,-122.508292264,Hippodamia convergens,Convergent Lady Beetle,Insecta,48987
+266473891,2025-03-22,2025-03-22 22:13:15 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/478785595/medium.jpg,"",37.7394,-122.5079116667,Alloniscus perconvexus,Commando Isopod,Animalia,261215
+266478904,2025-03-22,2025-03-22 21:24:13 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/478795290/medium.jpg,"",37.7385,-122.5078966667,Metacarcinus magister,Dungeness Crab,Animalia,63697
+266479138,2025-03-22,2025-03-22 21:22:16 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/478795642/medium.jpg,"",37.7386283333,-122.507995,Megalorchestia benedicti,,Animalia,295598
+266479185,2025-03-22,2025-03-22 21:22:48 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/478795685/medium.jpg,"",37.738675,-122.507995,Velella velella,By-the-wind Sailor,Animalia,59698
+266652564,2025-03-23,2025-03-23 22:38:24 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/479116831/medium.jpg,"",37.7475666667,-122.5081716667,Emerita analoga,Pacific Sand Crab,Animalia,47414
+266863031,2025-03-24,2025-03-24 23:58:21 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/479508441/medium.jpg,"",37.7356916667,-122.508195,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+270015128,2025-04-12,2025-04-12 17:52:36 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/485549027/medium.jpg,"",37.7382332264,-122.5079641,Velella velella,By-the-wind Sailor,Animalia,59698
+270757328,2025-04-15,2025-04-16 02:59:56 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/486968996/medium.jpeg,"",37.7393416667,-122.5081194444,Velella velella,By-the-wind Sailor,Animalia,59698
+271303226,2025-04-17,2025-04-18 04:51:38 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/488001092/medium.jpg,"",37.7443062815,-122.5082110272,Calidris alba,Sanderling,Aves,3849
+271563140,2025-04-19,2025-04-19 18:31:10 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/488488834/medium.jpg,"",37.7379716667,-122.5082633333,Velella velella,By-the-wind Sailor,Animalia,59698
+271886967,2025-04-20,2025-04-21 02:13:47 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/489106772/medium.jpeg,"",37.7384583333,-122.5080944444,Numenius hudsonicus,Hudsonian Whimbrel,Aves,1188213
+271887030,2025-04-20,2025-04-21 02:14:01 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/489106852/medium.jpeg,"",37.7384583333,-122.5080944444,Calidris alba,Sanderling,Aves,3849
+272733885,2025-04-24,2025-04-24 17:38:28 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/490677674/medium.jpg,"",37.7365163164,-122.5081912479,Mirounga angustirostris,Northern Elephant Seal,Mammalia,41728
+273523342,2025-04-25,2025-04-25 17:13:21 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/491931797/medium.jpg,"",37.737646387,-122.5079957397,Calidris alba,Sanderling,Aves,3849
+274870383,2025-04-26,2025-04-26 16:40:59 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/494043344/medium.jpg,"",37.7367333333,-122.5080633333,Numenius hudsonicus,Hudsonian Whimbrel,Aves,1188213
+275406862,2021-07-29,2021-07-29 21:20:05 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/494905027/medium.jpg,"",37.7381783333,-122.5079583333,Fulmarus glacialis,Northern Fulmar,Aves,4180
+275802944,2025-04-28,2025-04-28 16:12:50 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/495470817/medium.jpg,"",37.7374487745,-122.5083845776,Scrippsia pacifica,Giant Bell Jelly,Animalia,337277
+275832730,2025-04-27,2025-04-27 20:25:58 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/495512604/medium.jpg,"",37.7374383333,-122.508055,Numenius hudsonicus,Hudsonian Whimbrel,Aves,1188213
+276280121,2025-04-27,2025-04-27 19:42:55 UTC,https://static.inaturalist.org/photos/496186188/medium.jpg,"",37.7473630459,-122.5078827201,Pyrobombus,,Insecta,538900
+278614517,2025-05-04,2025-05-05 00:58:34 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/500279177/medium.jpg,"",37.7393616667,-122.5078883333,Elassoptes marinus,,Insecta,455877
+278614575,2025-05-04,2025-05-05 00:58:30 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/500279285/medium.jpg,"",37.7393616667,-122.5078883333,Elassoptes marinus,,Insecta,455877
+278614596,2025-05-04,2025-05-05 00:58:23 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/500279313/medium.jpg,"",37.7393616667,-122.50788,Elassoptes marinus,,Insecta,455877
+278614713,2025-05-04,2025-05-05 00:58:19 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/500279430/medium.jpg,"",37.73937,-122.5078716667,Elassoptes marinus,,Insecta,455877
+278614731,2025-05-04,2025-05-05 00:58:13 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/500279477/medium.jpg,"",37.7393716667,-122.5078716667,Elassoptes marinus,,Insecta,455877
+278614769,2025-05-04,2025-05-05 00:58:11 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/500279566/medium.jpg,"",37.7393716667,-122.5078716667,Elassoptes marinus,,Insecta,455877
+278615087,2025-05-04,2025-05-05 00:56:08 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/500280088/medium.jpg,"",37.73957,-122.5079283333,Alloniscus perconvexus,Commando Isopod,Animalia,261215
+278615207,2025-05-04,2025-05-05 00:55:59 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/500280338/medium.jpg,"",37.73957,-122.5079283333,Alloniscus perconvexus,Commando Isopod,Animalia,261215
+278615239,2025-05-04,2025-05-05 00:55:54 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/500280404/medium.jpg,"",37.7395833333,-122.50792,Alloniscus perconvexus,Commando Isopod,Animalia,261215
+278615313,2025-05-04,2025-05-05 00:54:37 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/500280580/medium.jpg,"",37.7394116667,-122.5079033333,Elassoptes marinus,,Insecta,455877
+278615427,2025-05-04,2025-05-05 00:54:28 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/500280748/medium.jpg,"",37.7394033333,-122.5079116667,Elassoptes marinus,,Insecta,455877
+278615457,2025-05-04,2025-05-05 00:54:25 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/500280820/medium.jpg,"",37.7394033333,-122.5079116667,Elassoptes marinus,,Insecta,455877
+278615611,2025-05-04,2025-05-05 00:55:36 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/500281110/medium.jpg,"",37.7395783333,-122.5079283333,Alloniscus perconvexus,Commando Isopod,Animalia,261215
+278616156,2025-05-04,2025-05-05 00:44:50 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/500282176/medium.jpg,"",37.739055,-122.5080866667,Emerita analoga,Pacific Sand Crab,Animalia,47414
+278629990,2025-05-04,2025-05-05 00:43:28 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/500307755/medium.jpg,"",37.7390833333,-122.5079883333,Stephanocystis osmundacea,chain bladder kelp,Chromista,126126
+278764707,2025-05-04,2025-05-05 02:09:36 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/500552895/medium.jpeg,"",37.7456359863,-122.5079879761,Buteo jamaicensis,Red-tailed Hawk,Aves,5212
+278912205,2025-05-05,2025-05-06 03:22:23 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/500829053/medium.jpg,"",37.7455166667,-122.5083383333,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+279389367,2025-05-07,2025-05-07 17:06:34 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/501705047/medium.jpg,"",37.7374283333,-122.5081416667,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+279405081,2025-05-07,2025-05-08 02:04:13 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/501736969/medium.jpeg,"",37.7370406704,-122.5082478672,Velella velella,By-the-wind Sailor,Animalia,59698
+281073604,2025-05-07,2025-05-07 23:58:57 UTC,https://static.inaturalist.org/photos/504875377/medium.jpg,"",37.7454844541,-122.5080682949,Larus occidentalis,Western Gull,Aves,4345
+281073633,2025-05-12,2025-05-12 19:40:49 UTC,https://static.inaturalist.org/photos/504875434/medium.jpg,"",37.7453340671,-122.5082962195,Corvus corax,Common Raven,Aves,8010
+281073803,2025-05-13,2025-05-13 20:25:45 UTC,https://static.inaturalist.org/photos/504875791/medium.jpg,"",37.7437326838,-122.5078931388,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+281581966,2025-05-16,2025-05-16 20:30:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/505837076/medium.jpg,"",37.7480590428,-122.5080627948,Molothrus ater,Brown-headed Cowbird,Aves,10373
+284340649,2025-05-26,2025-05-26 19:11:30 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/510993198/medium.jpg,"",37.7482583333,-122.5080861111,Velella velella,By-the-wind Sailor,Animalia,59698
+287297973,2025-06-06,2025-06-06 13:43:36 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/534389688/medium.jpg,"",37.7502874346,-122.5082074394,Zalophus californianus,California Sea Lion,Mammalia,41740
+289720943,2025-06-14,2025-06-15 03:34:12 UTC,https://static.inaturalist.org/photos/521121049/medium.jpg,"",37.748206209,-122.5083729775,Plantago maritima,Sea Plantain,Plantae,68543
+290529964,2025-06-17,2025-06-17 20:34:07 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/522657515/medium.jpg,"",37.747825,-122.5082383333,Camissoniopsis cheiranthifolia,beach suncup,Plantae,75976
+293872140,2025-06-29,2025-06-29 21:27:28 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/528906220/medium.jpg,"",37.7414843705,-122.5083738148,Emerita analoga,Pacific Sand Crab,Animalia,47414
+293872601,2025-06-29,2025-06-29 21:27:48 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/528906374/medium.jpg,"",37.7415034981,-122.5083998722,Emerita analoga,Pacific Sand Crab,Animalia,47414
+293892889,2025-06-29,2025-06-29 21:55:20 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/528944909/medium.jpg,"",37.738186502,-122.5078457878,Hydrophilus triangularis,Giant Water Scavenger Beetle,Insecta,221649
+293902435,2025-06-29,2025-06-29 23:08:35 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/528962837/medium.jpg,"",37.7373584253,-122.5079692919,Emerita analoga,Pacific Sand Crab,Animalia,47414
+293902455,2025-06-29,2025-06-29 23:16:04 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/528962889/medium.jpg,"",37.7380955571,-122.5078942499,Emerita analoga,Pacific Sand Crab,Animalia,47414
+293905348,2025-06-29,2025-06-29 23:23:45 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/528968807/medium.jpg,"",37.73827554,-122.5079359707,Emerita analoga,Pacific Sand Crab,Animalia,47414
+293905363,2025-06-29,2025-06-29 23:25:42 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/528968843/medium.jpg,"",37.7384646647,-122.5079716813,Emerita analoga,Pacific Sand Crab,Animalia,47414
+293905375,2025-06-29,2025-06-29 23:27:39 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/528978895/medium.jpg,"",37.7388075197,-122.5081021418,Emerita analoga,Pacific Sand Crab,Animalia,47414
+293910625,2025-06-29,2025-06-29 23:27:58 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/528978993/medium.jpg,"",37.7388911773,-122.5080770773,Postelsia palmiformis,Sea Palm,Chromista,1267793
+293912379,2025-06-29,2025-06-30 00:07:39 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/529859230/medium.jpg,"",37.7475653797,-122.5082209588,Mytilus californianus,California Mussel,Mollusca,62806
+294130924,2021-10-14,2021-10-14 21:35:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/529391990/medium.jpg,"",37.7358583333,-122.5081777778,Calidris alba,Sanderling,Aves,3849
+294131353,2021-10-14,2021-10-14 21:35:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/529392538/medium.jpg,"",37.7358361111,-122.5081416667,Emerita analoga,Pacific Sand Crab,Animalia,47414
+294447869,2025-07-01,2025-07-01 23:12:50 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/530005494/medium.jpg,"",37.7399269347,-122.5083430948,Velella velella,By-the-wind Sailor,Animalia,59698
+294454551,2025-07-01,2025-07-01 23:38:24 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/530005725/medium.jpg,"",37.7474569395,-122.5082463975,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+294454556,2025-07-01,2025-07-01 23:43:29 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/530004110/medium.jpg,"",37.7475562761,-122.5081438502,Clinocardium nuttallii,Nuttall's Cockle,Mollusca,69925
+294454576,2025-07-01,2025-07-01 23:47:51 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/530005801/medium.jpg,"",37.7487558452,-122.508227955,Nereocystis luetkeana,Bull Kelp,Chromista,120499
+294455386,2025-07-01,2025-07-01 23:54:40 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/530007029/medium.jpg,"",37.7475715834,-122.5079899367,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+294456306,2025-07-01,2025-07-02 00:00:42 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/530007591/medium.jpg,"",37.7483002821,-122.5081774648,Mytilus californianus,California Mussel,Mollusca,62806
+294457033,2025-07-01,2025-07-02 00:04:18 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/530008845/medium.jpg,"",37.7490783387,-122.5081710815,Egregia menziesii,Feather Boa Kelp,Chromista,67419
+294457555,2025-07-01,2025-07-02 00:06:58 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/530009948/medium.jpg,"",37.748999975,-122.5080883976,Mytilus californianus,California Mussel,Mollusca,62806
+295296073,2025-07-04,2025-07-05 03:42:36 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/531591050/medium.jpg,"",37.7394753602,-122.5083641243,Velella velella,By-the-wind Sailor,Animalia,59698
+296549140,2025-07-09,2025-07-09 17:08:44 UTC,https://static.inaturalist.org/photos/533980146/medium.jpg,"",37.7478833333,-122.508125,Zalophus californianus,California Sea Lion,Mammalia,41740
+300125196,2025-07-22,2025-07-22 13:57:37 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/540738431/medium.jpg,"",37.7376366667,-122.5083783333,Velella velella,By-the-wind Sailor,Animalia,59698
+304300759,2025-08-06,2025-08-06 16:22:06 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/548552851/medium.jpg,"",37.7480985407,-122.5080200226,Buteo lineatus,Red-shouldered Hawk,Aves,5206
+304408476,2025-08-06,2025-08-07 00:28:54 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/548771353/medium.jpg,"",37.7363583333,-122.5081866667,Velella velella,By-the-wind Sailor,Animalia,59698
+305441641,2025-06-15,2025-06-15 21:06:47 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/550723239/medium.jpg,"",37.736275,-122.5082383333,Emerita analoga,Pacific Sand Crab,Animalia,47414
+305441739,2025-06-15,2025-06-15 20:48:45 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/550723420/medium.jpg,"",37.7363283333,-122.508195,Velella velella,By-the-wind Sailor,Animalia,59698
+306310095,2025-08-14,2025-08-14 18:15:09 UTC,https://static.inaturalist.org/photos/552376503/medium.jpg,"",37.74158,-122.5078716667,Larus occidentalis,Western Gull,Aves,4345
+307529339,2025-08-19,2025-08-19 15:29:04 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/554710821/medium.jpg,"",37.7368794848,-122.5081194566,Emerita analoga,Pacific Sand Crab,Animalia,47414
+307529459,2025-08-19,2025-08-19 15:30:10 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/554711036/medium.jpg,"",37.7364803804,-122.5082737674,Halosaccion glandiforme,Sea Sacks,Plantae,123649
+308527418,2025-08-23,2025-08-23 17:36:28 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/556630402/medium.jpg,"",37.7470083333,-122.5081466667,Ambrosia chamissonis,silver beachweed,Plantae,71135
+313197174,2025-09-11,2025-09-11 18:36:31 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/565563030/medium.jpg,"",37.7451966667,-122.5079716667,Larus occidentalis,Western Gull,Aves,4345
+313197295,2025-09-11,2025-09-11 18:36:01 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/565563283/medium.jpg,"",37.7450366667,-122.5078716667,Plantago maritima,Sea Plantain,Plantae,68543
+313924544,2025-09-14,2025-09-14 19:17:26 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/566951091/medium.jpg,"",37.7385749817,-122.5083084106,Myliobatis californica,Bat Ray,Animalia,51491
+314245183,2025-09-15,2025-09-16 00:33:42 UTC,https://static.inaturalist.org/photos/567571388/medium.jpg,"",37.738605,-122.5083383333,Myliobatis californica,Bat Ray,Animalia,51491
+314382103,2025-09-16,2025-09-16 17:21:36 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/567830616/medium.jpg,"",37.7387383813,-122.5083152578,Myliobatis californica,Bat Ray,Animalia,51491
+314489373,2025-09-16,2025-09-16 17:21:26 UTC,https://static.inaturalist.org/photos/568016763/medium.jpg,"",37.738667623,-122.5083122078,Myliobatis californica,Bat Ray,Animalia,51491
+316205778,2025-09-23,2025-09-23 21:10:46 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/571286538/medium.jpg,"",37.7377494867,-122.5081491346,Emerita analoga,Pacific Sand Crab,Animalia,47414
+316205812,2025-09-23,2025-09-23 21:17:36 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/571286649/medium.jpg,"",37.7382895834,-122.5082334,Phocoena phocoena,Harbor Porpoise,Mammalia,41440
+316205848,2025-09-23,2025-09-23 21:21:29 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/571286703/medium.jpg,"",37.7382153443,-122.5082208392,Nereocystis luetkeana,Bull Kelp,Chromista,120499
+316323262,2025-09-18,2025-09-18 15:43:30 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/571503666/medium.jpg,"",37.735705,-122.5081116667,Egregia menziesii,Feather Boa Kelp,Chromista,67419
+316323284,2025-09-18,2025-09-18 15:22:37 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/571503722/medium.jpg,"",37.73587,-122.5079033333,Nereocystis luetkeana,Bull Kelp,Chromista,120499
+316323297,2025-09-18,2025-09-18 15:40:42 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/571503764/medium.jpg,"",37.735725,-122.508195,Metacarcinus magister,Dungeness Crab,Animalia,63697
+316377739,2015-10-03,2015-10-03 20:43:12 UTC,https://static.inaturalist.org/photos/571603757/medium.jpg,"",37.73963,-122.508295,Uria aalge,Common Murre,Aves,4519
+317035799,2025-09-15,2025-09-16 06:25:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/572815957/medium.jpg,"",37.7568258843,-122.5084150369,Amblyptilia pica,Geranium Plume Moth,Insecta,182582
+317643645,2025-09-18,2025-09-18 15:23:50 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/574000678/medium.jpg,"",37.7358782,-122.5078907997,Nereocystis luetkeana,Bull Kelp,Chromista,120499
+317692521,2025-09-18,2025-09-18 15:40:44 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/574096424/medium.jpg,"",37.7357089997,-122.5081195,Egregia menziesii,Feather Boa Kelp,Chromista,67419
+317692925,2025-09-18,2025-09-18 15:32:09 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/574097480/medium.jpg,"",37.7358432997,-122.5081378997,Emerita analoga,Pacific Sand Crab,Animalia,47414
+317716087,2025-09-18,2025-09-18 16:00:55 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/574141034/medium.jpg,"",37.735925,-122.5081333333,Larus occidentalis,Western Gull,Aves,4345
+317827038,2025-09-18,2025-09-18 15:57:31 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/574348179/medium.jpg,"",37.7361633333,-122.5080866667,Metacarcinus magister,Dungeness Crab,Animalia,63697
+317852160,2025-09-18,2025-09-18 15:42:54 UTC,https://static.inaturalist.org/photos/574396307/medium.jpg,"",37.7357057997,-122.5081332,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+317920553,2025-09-18,2025-09-18 15:27:27 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/574530677/medium.jpg,"",37.735845,-122.50802,Emerita analoga,Pacific Sand Crab,Animalia,47414
+319016248,2025-10-05,2025-10-05 21:32:30 UTC,https://static.inaturalist.org/photos/576625036/medium.jpg,"",37.7474432137,-122.5081572281,Buteo jamaicensis,Red-tailed Hawk,Aves,5212
+319259800,2025-09-18,2025-09-18 15:33:17 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/577091205/medium.jpg,"",37.7358466667,-122.5081333333,Emerita analoga,Pacific Sand Crab,Animalia,47414
+319431436,2025-10-05,2025-10-05 22:05:10 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/577417601/medium.jpg,"",37.7362533333,-122.5081866667,Nymphalis californica,California Tortoiseshell,Insecta,49920
+319671344,2025-10-08,2025-10-09 00:04:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/577879029/medium.jpg,"",37.7429511423,-122.5083901803,Planes minutus,Gulfweed Crab,Animalia,295349
+320680704,2025-10-13,2025-10-13 17:24:52 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/579839998/medium.jpg,"",37.7357022025,-122.5081036985,Branta hutchinsii,Cackling Goose,Aves,59220
+320681706,2025-10-13,2025-10-13 17:31:07 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/579841875/medium.jpg,"",37.7381993482,-122.507934384,Uria aalge,Common Murre,Aves,4519
+321324608,2025-10-16,2025-10-16 16:40:40 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/581101629/medium.jpg,"",37.7477616667,-122.50837,Vanessa virginiensis,American Lady,Insecta,48549
+321324691,2025-10-16,2025-10-16 16:23:51 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/581101789/medium.jpg,"",37.7437283333,-122.50785,Sayornis saya,Say's Phoebe,Aves,17009
+326105638,2025-11-11,2025-11-11 23:39:41 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/592030382/medium.jpg,"",37.7399715269,-122.5082264935,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+326105964,2025-11-11,2025-11-11 23:42:12 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/590553819/medium.jpg,"",37.7409160417,-122.5084166789,Emerita analoga,Pacific Sand Crab,Animalia,47414
+329363834,2025-12-03,2025-12-03 19:45:47 UTC,https://static.inaturalist.org/photos/597016408/medium.jpg,"",37.739957152,-122.50807805,Emerita analoga,Pacific Sand Crab,Animalia,47414
+329405781,2025-12-03,2025-12-03 18:38:06 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/597100588/medium.jpg,"",37.7400806245,-122.5080647263,Metacarcinus magister,Dungeness Crab,Animalia,63697
+329405786,2025-12-03,2025-12-03 18:37:48 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/597100608/medium.jpg,"",37.7400806245,-122.5080647263,Emerita analoga,Pacific Sand Crab,Animalia,47414
+329405805,2025-12-03,2025-12-03 18:36:18 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/597100624/medium.jpg,"",37.7405892403,-122.5080964011,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+329405813,2025-12-03,2025-12-03 18:35:41 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/597100646/medium.jpg,"",37.7405892403,-122.5080964011,Emerita analoga,Pacific Sand Crab,Animalia,47414
+329422989,2025-12-03,2025-12-03 18:29:31 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/597137882/medium.jpg,"",37.7409555481,-122.5081938096,Emerita analoga,Pacific Sand Crab,Animalia,47414
+329423003,2025-12-03,2025-12-03 18:30:52 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/597137929/medium.jpg,"",37.7409373264,-122.5082090812,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+329423031,2025-12-03,2025-12-03 18:31:31 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/597137976/medium.jpg,"",37.7409373264,-122.5082090812,Emerita analoga,Pacific Sand Crab,Animalia,47414
+329423050,2025-12-03,2025-12-03 18:31:50 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/597137990/medium.jpg,"",37.7409373264,-122.5082090812,Emerita analoga,Pacific Sand Crab,Animalia,47414
+329423206,2025-12-03,2025-12-03 18:33:36 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/597138084/medium.jpg,"",37.7405892403,-122.5080964011,Clinocardium nuttallii,Nuttall's Cockle,Mollusca,69925
+329890339,2025-09-18,2025-09-18 18:22:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/598077922/medium.jpg,"",37.736195,-122.5081033333,Larus occidentalis,Western Gull,Aves,4345
+329890369,2025-12-04,2025-12-04 20:45:33 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/598077974/medium.jpg,"",37.73574113,-122.5079272148,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+329890397,2025-12-04,2025-12-04 20:49:16 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/598078065/medium.jpg,"",37.7360553127,-122.5083422162,Emerita analoga,Pacific Sand Crab,Animalia,47414
+329964760,2025-12-04,2025-12-04 16:07:12 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/598230250/medium.jpg,"",37.7380667997,-122.5078721,Calidris alba,Sanderling,Aves,3849
+331111075,2025-06-26,2025-06-27 03:06:52 UTC,https://static.inaturalist.org/photos/600586228/medium.jpg,"",37.7467132393,-122.5080291753,Eschscholzia californica,California poppy,Plantae,48225
+331111214,2025-06-26,2025-06-26 20:27:53 UTC,https://static.inaturalist.org/photos/600586448/medium.jpg,"",37.7466701103,-122.5080131014,Gilia capitata,bluehead gilia,Plantae,57793
+331243378,2025-12-18,2025-12-18 22:33:31 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/600858068/medium.jpg,"",37.7376076626,-122.5079808199,Metacarcinus magister,Dungeness Crab,Animalia,63697
+331243388,2025-12-18,2025-12-18 22:34:35 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/600858087/medium.jpg,"",37.7376072854,-122.5079695043,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+331243426,2025-12-18,2025-12-18 22:34:48 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/600858136/medium.jpg,"",37.7376219118,-122.5080710092,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+331243458,2025-12-18,2025-12-18 22:36:48 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/600858169/medium.jpg,"",37.7375431826,-122.5083032389,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+331244736,2025-12-18,2025-12-18 16:56:15 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/600860872/medium.jpg,"",37.738055,-122.5080333333,Metacarcinus magister,Dungeness Crab,Animalia,63697
+331345544,2025-12-18,2025-12-18 23:01:53 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/601072371/medium.jpg,"",37.7413484641,-122.5083517191,Metacarcinus magister,Dungeness Crab,Animalia,63697
+332436887,2025-12-24,2025-12-24 19:22:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/603308101/medium.jpg,"",37.7463305556,-122.5082333333,Camissoniopsis cheiranthifolia,beach suncup,Plantae,75976
+332775590,2025-12-30,2025-12-30 17:43:32 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/604001274/medium.jpg,"",37.7510909519,-122.5083633948,Sialia mexicana,Western Bluebird,Aves,12937
+334641746,2025-03-25,2025-03-25 23:17:59 UTC,https://static.inaturalist.org/photos/607754442/medium.jpg,"",37.7454383333,-122.5078966667,Buteo jamaicensis,Red-tailed Hawk,Aves,5212
+334768814,2026-01-14,2026-01-14 17:28:22 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/608008516/medium.jpg,"",37.7497191962,-122.5081732135,Sialia mexicana,Western Bluebird,Aves,12937
+335977616,2026-01-24,2026-01-24 18:36:46 UTC,https://static.inaturalist.org/photos/610455772/medium.jpg,"",37.7451721983,-122.5083910901,Corvus corax,Common Raven,Aves,8010
+336186090,2026-01-21,2026-01-21 23:17:05 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/610869677/medium.jpg,"",37.7392744383,-122.5082010295,Larus brachyrhynchus,Short-billed Gull,Aves,1286964
+337244894,2026-02-03,2026-02-03 20:01:10 UTC,https://static.inaturalist.org/photos/613021285/medium.jpg,"",37.7389666667,-122.508025,Metacarcinus magister,Dungeness Crab,Animalia,63697
+339108627,2026-02-17,2026-02-17 22:43:04 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/616810565/medium.jpg,"",37.738045,-122.5081116667,Calidris alba,Sanderling,Aves,3849
+339108635,2026-02-17,2026-02-17 22:43:17 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/616810583/medium.jpg,"",37.7382716667,-122.508195,Anarhynchus nivosus,Snowy Plover,Aves,1505663
+339108652,2026-02-17,2026-02-17 22:43:44 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/616810627/medium.jpg,"",37.7384966667,-122.50833,Uria aalge,Common Murre,Aves,4519
+339501176,2026-02-20,2026-02-20 23:41:23 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/617614349/medium.jpg,"",37.738455,-122.5083916667,Larus occidentalis,Western Gull,Aves,4345
+339817954,2026-02-13,2026-02-13 16:26:40 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/618256871/medium.jpg,"",37.747203611,-122.5084171791,Larus occidentalis,Western Gull,Aves,4345
+341619180,2026-03-06,2026-03-07 01:16:23 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/621942734/medium.jpg,"",37.74168,-122.5084216667,Nereocystis luetkeana,Bull Kelp,Chromista,120499
+342467629,2026-03-11,2026-03-11 16:45:02 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/623656963/medium.jpg,"",37.7497326155,-122.5081726023,Zenaida macroura,Mourning Dove,Aves,3454
+342942665,2026-03-14,2026-03-14 17:26:06 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/624599451/medium.jpg,"",37.7441730816,-122.5081330352,Uria aalge,Common Murre,Aves,4519
+345189181,2026-03-15,2026-03-16 01:17:54 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/629039298/medium.jpg,"",37.7456280626,-122.5082207165,Abronia latifolia,Yellow Sand Verbena,Plantae,52618
+346000628,2026-01-29,2026-01-30 03:33:08 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/630637383/medium.jpg,"",37.740755,-122.5082633333,Emerita analoga,Pacific Sand Crab,Animalia,47414
+348085352,2026-04-03,2026-04-03 22:44:07 UTC,https://static.inaturalist.org/photos/634774526/medium.jpg,"",37.7404716667,-122.508295,Metacarcinus magister,Dungeness Crab,Animalia,63697
+348644778,2026-04-09,2026-04-10 00:47:45 UTC,https://static.inaturalist.org/photos/635884332/medium.jpg,"",37.7382858082,-122.5083015082,Emerita analoga,Pacific Sand Crab,Animalia,47414
+348816209,2026-04-10,2026-04-10 20:29:39 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/636225721/medium.jpg,"",37.7374795985,-122.5081335114,Mytilus californianus,California Mussel,Mollusca,62806
+348828627,2026-04-10,2026-04-10 20:30:35 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/636249559/medium.jpg,"",37.7373735916,-122.5083173065,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+351339954,2026-04-19,2026-04-19 22:54:29 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/641136377/medium.jpg,"",37.7381166667,-122.5083083333,Velella velella,By-the-wind Sailor,Animalia,59698
+352406376,2026-04-23,2026-04-23 23:36:04 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/643205573/medium.jpg,"",37.7361277298,-122.5081806116,Velella velella,By-the-wind Sailor,Animalia,59698
+352406566,2026-04-23,2026-04-23 23:36:39 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/643205992/medium.jpg,"",37.7364890699,-122.5082548513,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+354896125,2026-04-26,2026-04-26 21:56:10 UTC,https://static.inaturalist.org/photos/647366205/medium.jpg,"",37.7477318939,-122.5083102537,Camissoniopsis cheiranthifolia,beach suncup,Plantae,75976
+354896197,2026-04-26,2026-04-26 21:56:21 UTC,https://static.inaturalist.org/photos/647366358/medium.jpg,"",37.7477188362,-122.5082924591,Plantago maritima,Sea Plantain,Plantae,68543
+355726994,2026-04-26,2026-04-26 18:42:06 UTC,https://static.inaturalist.org/photos/648717198/medium.jpg,"",37.73867,-122.5083083333,Velella velella,By-the-wind Sailor,Animalia,59698
+355815015,2026-04-27,2026-04-28 00:53:31 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/648877323/medium.jpg,"",37.7360360005,-122.5083388283,Velella velella,By-the-wind Sailor,Animalia,59698
+358128983,2026-05-03,2026-05-04 00:35:23 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/653271796/medium.jpg,"",37.7368583333,-122.5080633333,Metacarcinus magister,Dungeness Crab,Animalia,63697
+358129021,2026-05-03,2026-05-04 00:35:27 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/653271863/medium.jpg,"",37.73685,-122.50805,Stephanocystis osmundacea,chain bladder kelp,Chromista,126126
+358129024,2026-05-03,2026-05-04 00:31:23 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/653271868/medium.jpg,"",37.738905,-122.5084,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+358463613,2026-05-04,2026-05-04 23:26:34 UTC,https://static.inaturalist.org/photos/653928608/medium.jpg,"",37.73842,-122.5083916667,Velella velella,By-the-wind Sailor,Animalia,59698
+360619580,2026-04-29,2026-04-29 15:05:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/658042997/medium.jpg,"",37.7459194444,-122.5083361111,Corvus corax,Common Raven,Aves,8010
+365265470,2026-05-25,2026-05-26 01:03:39 UTC,https://static.inaturalist.org/photos/666870769/medium.jpg,"",37.7434568,-122.50790389,Artemisia pycnocephala,coastal sagewort,Plantae,60952
+365893749,2026-05-27,2026-05-27 16:36:32 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/668068345/medium.jpg,"",37.7493018187,-122.5081817056,Zenaida macroura,Mourning Dove,Aves,3454
+365915320,2026-05-27,2026-05-27 22:48:41 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/668111988/medium.jpg,"",37.7378502834,-122.507995897,Velella velella,By-the-wind Sailor,Animalia,59698
+366806288,2026-05-28,2026-05-28 21:50:34 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/669798568/medium.jpg,"",37.763595,-122.508155,Calypte anna,Anna's Hummingbird,Aves,6317
+367296542,2026-05-31,2026-06-01 02:42:06 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/670747322/medium.jpg,"",37.73818015,-122.50832897,Velella velella,By-the-wind Sailor,Animalia,59698
+367296586,2026-05-31,2026-06-01 02:44:07 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/670748117/medium.jpg,"",37.73818128,-122.50833189,Stephanocystis osmundacea,chain bladder kelp,Chromista,126126
+367301709,2026-05-31,2026-06-01 03:09:48 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/670757264/medium.jpg,"",37.7393240997,-122.5084173,Fucus distichus,Rockweed,Chromista,69155
+367945968,2026-06-01,2026-06-01 16:52:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/671953922/medium.jpg,"",37.7389388889,-122.508175,Corvus brachyrhynchos,American Crow,Aves,8021
+370732983,2026-06-11,2026-06-11 20:57:28 UTC,https://static.inaturalist.org/photos/677301971/medium.jpg,"",37.7469110019,-122.5081491616,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+372956445,2026-06-18,2026-06-18 15:28:15 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/681550380/medium.jpg,"",37.7405309352,-122.5083530602,Zalophus californianus,California Sea Lion,Mammalia,41740
+372957581,2026-06-18,2026-06-18 15:32:13 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/683566282/medium.jpg,"",37.7389100886,-122.5080988319,Zalophus californianus,California Sea Lion,Mammalia,41740
+376982786,2026-06-30,2026-06-30 22:34:44 UTC,https://static.inaturalist.org/photos/689326464/medium.jpg,"",37.7469747556,-122.5083741772,Clinocardium nuttallii,Nuttall's Cockle,Mollusca,69925
+376995291,2026-06-30,2026-06-30 23:35:36 UTC,https://static.inaturalist.org/photos/689352037/medium.jpg,"",37.7468459702,-122.5080905558,Metacarcinus magister,Dungeness Crab,Animalia,63697
+377280523,2026-07-01,2026-07-01 22:38:34 UTC,https://static.inaturalist.org/photos/689901081/medium.jpg,"",37.747297199,-122.5079801919,Podalonia,Cutworm Wasps,Insecta,154665
+377302281,2026-07-01,2026-07-02 00:29:41 UTC,https://static.inaturalist.org/photos/689945236/medium.jpg,"",37.7455595325,-122.5080659305,Hesperocyparis macrocarpa,Monterey Cypress,Plantae,77378
+377319064,2026-07-01,2026-07-02 01:48:31 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/689978871/medium.jpg,"",37.7378261736,-122.5083929069,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+377319079,2026-07-01,2026-07-02 01:50:01 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/689979609/medium.jpg,"",37.7360890862,-122.5083383576,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+377320526,2026-07-01,2026-07-02 02:00:49 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/694787851/medium.jpg,"",37.7359115631,-122.508296272,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+377322307,2026-07-01,2026-07-02 02:07:58 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/689985661/medium.jpg,"",37.7356883325,-122.5082678163,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+377358117,2026-06-29,2026-06-29 22:34:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/690051798/medium.jpg,"",37.7387133333,-122.5081133333,Zalophus californianus,California Sea Lion,Mammalia,41740
+378922200,2026-07-06,2026-07-06 23:45:38 UTC,https://static.inaturalist.org/photos/693068621/medium.jpg,"",37.7387049558,-122.5083808935,Fulmarus glacialis,Northern Fulmar,Aves,4180
+378922903,2026-07-06,2026-07-06 23:49:11 UTC,https://static.inaturalist.org/photos/693069980/medium.jpg,"",37.7386017503,-122.5080783892,Uria aalge,Common Murre,Aves,4519
+378924521,2026-07-06,2026-07-06 23:52:06 UTC,https://static.inaturalist.org/photos/693072765/medium.jpg,"",37.7389359125,-122.5079386468,Pollicipes polymerus,Gooseneck Barnacle,Animalia,48786
+378931985,2026-07-06,2026-07-07 00:31:07 UTC,https://static.inaturalist.org/photos/693089049/medium.jpg,"",37.74665,-122.5079216667,Pelecanus occidentalis,Brown Pelican,Aves,4328
+379522254,2026-07-08,2026-07-08 22:47:15 UTC,https://static.inaturalist.org/photos/694230598/medium.jpg,"",37.7369667831,-122.508372974,Metacarcinus magister,Dungeness Crab,Animalia,63697
+379524685,2026-07-08,2026-07-08 22:54:49 UTC,https://static.inaturalist.org/photos/694234891/medium.jpg,"",37.7376669919,-122.5080555854,Pelecanus occidentalis,Brown Pelican,Aves,4328
+379525799,2026-07-08,2026-07-08 22:58:18 UTC,https://static.inaturalist.org/photos/694236721/medium.jpg,"",37.738828307,-122.5081687406,Pelecanus occidentalis,Brown Pelican,Aves,4328
+379528295,2026-07-08,2026-07-08 22:46:01 UTC,https://static.inaturalist.org/photos/694242178/medium.jpg,"",37.7371953602,-122.5083702517,Blepharipoda occidentalis,Spiny Mole Crab,Animalia,117663
+379528325,2026-07-08,2026-07-08 22:46:11 UTC,https://static.inaturalist.org/photos/694242239/medium.jpg,"",37.7372016775,-122.5083879129,Blepharipoda occidentalis,Spiny Mole Crab,Animalia,117663
+379529123,2026-07-08,2026-07-08 22:43:56 UTC,https://static.inaturalist.org/photos/694243731/medium.jpg,"",37.7379710759,-122.5082813277,Uria aalge,Common Murre,Aves,4519
+379529146,2026-07-08,2026-07-08 22:49:27 UTC,https://static.inaturalist.org/photos/694243798/medium.jpg,"",37.7368623694,-122.5083591698,Clinocardium nuttallii,Nuttall's Cockle,Mollusca,69925
+379529190,2026-07-08,2026-07-08 22:59:45 UTC,https://static.inaturalist.org/photos/694243915/medium.jpg,"",37.7388643443,-122.5081916355,Emerita analoga,Pacific Sand Crab,Animalia,47414
+379883264,2026-07-09,2026-07-10 02:40:51 UTC,https://static.inaturalist.org/photos/694932170/medium.jpg,"",37.7471614921,-122.5083474978,Pelecanus occidentalis,Brown Pelican,Aves,4328
+379888103,2026-07-09,2026-07-10 02:43:40 UTC,https://static.inaturalist.org/photos/694941854/medium.jpg,"",37.7471797983,-122.5083223054,Metacarcinus magister,Dungeness Crab,Animalia,63697
+381278507,2026-07-13,2026-07-14 03:15:23 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/697632929/medium.jpg,"",37.7428883333,-122.5078366667,Mola mola,Common Mola,Actinopterygii,49601
+382433556,2026-07-09,2026-07-09 23:12:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/699861549/medium.jpg,sand dollar,37.7357555556,-122.5080805556,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+384452774,2026-07-23,2026-07-24 03:28:34 UTC,https://static.inaturalist.org/photos/703754446/medium.jpg,"",37.7521358281,-122.5082858344,Erigeron glaucus,seaside daisy,Plantae,50878
+384647859,2026-07-24,2026-07-24 19:21:41 UTC,https://static.inaturalist.org/photos/704124695/medium.jpg,"",37.7476511645,-122.5080695071,Trimerotropis pallidipennis,Pallid-winged Grasshopper,Insecta,51493
+386104326,2026-07-28,2026-07-28 22:50:49 UTC,https://static.inaturalist.org/photos/706908828/medium.jpg,"",37.7365573721,-122.5081331208,Clinocardium nuttallii,Nuttall's Cockle,Mollusca,69925
+389168623,2026-08-07,2026-08-07 22:21:53 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/712821238/medium.jpg,"",37.7377660612,-122.5083903079,Mytilus californianus,California Mussel,Mollusca,62806
+389176396,2026-08-07,2026-08-07 22:56:41 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/712836924/medium.jpg,"",37.7376888555,-122.5079723403,Pelecanus occidentalis,Brown Pelican,Aves,4328
+389468325,2026-08-08,2026-08-08 21:07:56 UTC,https://static.inaturalist.org/photos/713402742/medium.jpg,"",37.7436166667,-122.5078883333,Agapostemon subtilior,Fine striped sweat bee,Insecta,1581467
+389564733,2026-08-08,2026-08-08 21:07:30 UTC,https://static.inaturalist.org/photos/713592746/medium.jpg,"",37.7436533333,-122.5079283333,Bombus vosnesenskii,Yellow-faced Bumble Bee,Insecta,57689
+390450475,2026-08-11,2026-08-12 01:43:09 UTC,https://static.inaturalist.org/photos/715332382/medium.jpg,"",37.7472781055,-122.5078611659,Buteo jamaicensis,Red-tailed Hawk,Aves,5212
+391019702,2026-08-13,2026-08-14 02:29:36 UTC,https://static.inaturalist.org/photos/716435032/medium.jpg,"",37.7359733901,-122.5084021383,Larus californicus,California Gull,Aves,4385
+391019807,2026-08-13,2026-08-14 02:32:12 UTC,https://static.inaturalist.org/photos/716435428/medium.jpg,"",37.7357650577,-122.5083858177,Emerita analoga,Pacific Sand Crab,Animalia,47414
+391331057,2026-08-11,2026-08-11 19:52:36 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/717044218/medium.jpg,"",37.7464,-122.5078366667,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+391331103,2026-08-11,2026-08-11 19:56:08 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/717044315/medium.jpg,"",37.74637,-122.5080033333,Uria aalge,Common Murre,Aves,4519
+391331280,2026-08-11,2026-08-11 20:11:38 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/717044742/medium.jpg,"",37.7474216667,-122.5080333333,Uria aalge,Common Murre,Aves,4519
+392727736,2026-08-19,2026-08-19 16:20:25 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/719756264/medium.jpg,"",37.7498333333,-122.5083166667,Camissoniopsis cheiranthifolia,beach suncup,Plantae,75976
+393093624,2026-08-20,2026-08-21 02:16:29 UTC,https://static.inaturalist.org/photos/720475190/medium.jpg,"",37.747021815,-122.5083910129,Pelecanus occidentalis californicus,California Brown Pelican,Aves,123829
+393094552,2026-08-20,2026-08-21 02:23:11 UTC,https://static.inaturalist.org/photos/720477267/medium.jpg,"",37.7460086388,-122.5078376355,Larus heermanni,Heermann's Gull,Aves,4353
+393096830,2026-08-20,2026-08-21 02:34:41 UTC,https://static.inaturalist.org/photos/720481938/medium.jpg,"",37.7461591548,-122.507891205,Larus occidentalis,Western Gull,Aves,4345
+393097444,2026-08-20,2026-08-21 02:38:24 UTC,https://static.inaturalist.org/photos/720483100/medium.jpg,"",37.7460314387,-122.5078489044,Uria aalge,Common Murre,Aves,4519
+393672858,2026-08-22,2026-08-23 02:11:26 UTC,https://static.inaturalist.org/photos/721606059/medium.jpg,"",37.7472945185,-122.5080788051,Caesia fossata,Channeled Basket Snail,Mollusca,1456351
+393673132,2026-08-22,2026-08-23 02:12:16 UTC,https://static.inaturalist.org/photos/721606583/medium.jpg,"",37.7481514696,-122.5082308527,Metacarcinus gracilis,Graceful Rock Crab,Animalia,116721
+393674367,2026-08-22,2026-08-23 02:18:50 UTC,https://static.inaturalist.org/photos/721609406/medium.jpg,"",37.7477815701,-122.5082091774,Balanus nubilus,Giant Acorn Barnacle,Animalia,49127
+393921258,2026-08-23,2026-08-23 20:38:38 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/722093406/medium.jpg,"",37.7488128,-122.5083264,Buteo jamaicensis,Red-tailed Hawk,Aves,5212
+394490814,2026-08-25,2026-08-25 16:17:17 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/723214689/medium.jpg,"",37.7529866667,-122.5083616667,Corvus corax,Common Raven,Aves,8010
+394570230,2026-08-25,2026-08-26 01:52:50 UTC,https://static.inaturalist.org/photos/723369729/medium.jpg,"",37.7459503689,-122.5080975299,Larus heermanni,Heermann's Gull,Aves,4353
+394572563,2026-08-25,2026-08-26 02:07:28 UTC,https://static.inaturalist.org/photos/723375790/medium.jpg,"",37.7459565976,-122.5078720648,Metacarcinus magister,Dungeness Crab,Animalia,63697
+394813974,2026-08-26,2026-08-26 23:24:53 UTC,https://static.inaturalist.org/photos/723847641/medium.jpg,"",37.7471588154,-122.5083967395,Larus occidentalis,Western Gull,Aves,4345
+394819680,2026-08-26,2026-08-26 23:53:17 UTC,https://static.inaturalist.org/photos/723859618/medium.jpg,"",37.7463447138,-122.5080438619,Metacarcinus magister,Dungeness Crab,Animalia,63697
+394821053,2026-08-26,2026-08-27 00:00:11 UTC,https://static.inaturalist.org/photos/723862244/medium.jpg,"",37.7454104025,-122.5079147293,Emerita analoga,Pacific Sand Crab,Animalia,47414
+395115802,2026-08-27,2026-08-28 02:37:14 UTC,https://static.inaturalist.org/photos/724444715/medium.jpg,"",37.7472689602,-122.5080316865,Pelecanus occidentalis californicus,California Brown Pelican,Aves,123829
+395362567,2026-08-28,2026-08-29 01:11:14 UTC,https://static.inaturalist.org/photos/724929843/medium.jpg,"",37.7469384037,-122.5082912407,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+395365161,2026-08-28,2026-08-29 01:26:47 UTC,https://static.inaturalist.org/photos/724935568/medium.jpg,"",37.7460104234,-122.5078615071,Uria aalge,Common Murre,Aves,4519
+395367315,2026-08-28,2026-08-29 01:38:26 UTC,https://static.inaturalist.org/photos/724939785/medium.jpg,"",37.7466210723,-122.5080330655,Corvus corax,Common Raven,Aves,8010
+395368627,2026-08-28,2026-08-29 01:45:54 UTC,https://static.inaturalist.org/photos/724942739/medium.jpg,"",37.745724177,-122.5079224567,Larus occidentalis,Western Gull,Aves,4345
+396819681,2026-09-02,2026-09-03 02:26:34 UTC,https://static.inaturalist.org/photos/727739375/medium.jpg,"",37.7456801364,-122.5078374339,Larus occidentalis,Western Gull,Aves,4345
+396821082,2026-09-02,2026-09-03 02:33:48 UTC,https://static.inaturalist.org/photos/727742159/medium.jpg,"",37.7457303128,-122.5078570525,Megalorchestia californiana,California Beach Flea,Animalia,63287
+396822254,2026-09-02,2026-09-03 02:40:49 UTC,https://static.inaturalist.org/photos/727744562/medium.jpg,"",37.7465485863,-122.5080327961,Mytilus californianus,California Mussel,Mollusca,62806
+396823054,2026-09-02,2026-09-03 02:45:57 UTC,https://static.inaturalist.org/photos/727746478/medium.jpg,"",37.7457732656,-122.5078526785,Stephanocystis osmundacea,chain bladder kelp,Chromista,126126
+397039917,2026-09-03,2026-09-03 14:13:01 UTC,https://static.inaturalist.org/photos/728168786/medium.jpg,"",37.7477099993,-122.5079528167,Canis latrans,Coyote,Mammalia,42051
+397334012,2026-09-04,2026-09-05 02:29:27 UTC,https://static.inaturalist.org/photos/728745769/medium.jpg,"",37.7463585978,-122.5079339346,Nereocystis luetkeana,Bull Kelp,Chromista,120499
+397561634,2026-09-05,2026-09-05 20:54:01 UTC,https://static.inaturalist.org/photos/729186940/medium.jpg,"",37.7464041013,-122.5080343125,Clinocardium nuttallii,Nuttall's Cockle,Mollusca,69925
+397568915,2026-09-05,2026-09-05 21:17:32 UTC,https://static.inaturalist.org/photos/729200393/medium.jpg,"",37.7451385208,-122.5079261085,Larus occidentalis,Western Gull,Aves,4345
+397973143,2026-09-06,2026-09-07 01:32:17 UTC,https://static.inaturalist.org/photos/729995897/medium.jpg,"",37.7488613999,-122.5083000178,Penitella penita,Flat-tip Piddock,Mollusca,117619
+397973433,2026-09-06,2026-09-07 01:33:40 UTC,https://static.inaturalist.org/photos/729996484/medium.jpg,"",37.7463421327,-122.5079062315,Metacarcinus magister,Dungeness Crab,Animalia,63697
+397974743,2026-09-06,2026-09-07 01:39:11 UTC,https://static.inaturalist.org/photos/729999171/medium.jpg,"",37.7481758525,-122.5083175059,Pelecanus occidentalis,Brown Pelican,Aves,4328
+398319173,2026-09-07,2026-09-08 01:03:45 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/730676479/medium.jpg,"",37.7415666667,-122.5081166667,Pelecanus occidentalis,Brown Pelican,Aves,4328
+398477239,2026-09-05,2026-09-05 19:36:12 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/730978596/medium.jpg,"",37.745362308,-122.5080428987,Corvus corax,Common Raven,Aves,8010
+398603029,2026-09-08,2026-09-09 01:51:10 UTC,https://static.inaturalist.org/photos/731227352/medium.jpg,"",37.7476255616,-122.5082791263,Glossaulax reclusiana,Recluz's Moon Snail,Mollusca,1094730
+398608389,2026-09-08,2026-09-09 02:21:00 UTC,https://static.inaturalist.org/photos/731239147/medium.jpg,"",37.7492898434,-122.5082155997,Caesia fossata,Channeled Basket Snail,Mollusca,1456351
+398608948,2026-09-08,2026-09-09 02:23:44 UTC,https://static.inaturalist.org/photos/731240180/medium.jpg,"",37.7487226105,-122.5082164633,Mytilus californianus,California Mussel,Mollusca,62806
+398609207,2026-09-08,2026-09-09 02:25:06 UTC,https://static.inaturalist.org/photos/731240659/medium.jpg,"",37.749616733,-122.5083707169,Mytilus californianus,California Mussel,Mollusca,62806
+398610800,2026-09-08,2026-09-09 02:33:24 UTC,https://static.inaturalist.org/photos/731243844/medium.jpg,"",37.7502547187,-122.5080983558,Caesia fossata,Channeled Basket Snail,Mollusca,1456351
+398611122,2026-09-08,2026-09-09 02:35:05 UTC,https://static.inaturalist.org/photos/731244560/medium.jpg,"",37.7486638076,-122.5082630589,Romaleon antennarium,Pacific Rock Crab,Animalia,202315
+398613147,2026-09-08,2026-09-09 01:49:17 UTC,https://static.inaturalist.org/photos/731248894/medium.jpg,"",37.7474964881,-122.5080701854,Mytilus californianus,California Mussel,Mollusca,62806
+399615741,2026-09-12,2026-09-12 17:51:41 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/733187882/medium.jpg,"",37.7453152832,-122.5082477276,Nereocystis luetkeana,Bull Kelp,Chromista,120499
+399616601,2026-09-12,2026-09-12 17:59:54 UTC,https://static.inaturalist.org/photos/733189303/medium.jpg,"",37.745122416,-122.5080841688,Camissoniopsis cheiranthifolia,beach suncup,Plantae,75976
+399617906,2026-09-12,2026-09-12 18:03:47 UTC,https://static.inaturalist.org/photos/733192034/medium.jpg,"",37.7451586524,-122.507984413,Nereocystis luetkeana,Bull Kelp,Chromista,120499
+399618215,2026-09-12,2026-09-12 18:04:34 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/733192823/medium.jpg,"",37.7494530402,-122.508414711,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+399618644,2026-09-12,2026-09-12 18:05:33 UTC,https://static.inaturalist.org/photos/733193443/medium.jpg,"",37.7477529,-122.5082285,Egregia menziesii,Feather Boa Kelp,Chromista,67419
+399621836,2026-09-12,2026-09-12 18:00:47 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/733199948/medium.jpg,"",37.7460891888,-122.5078457104,Emerita analoga,Pacific Sand Crab,Animalia,47414
+399621938,2026-09-12,2026-09-12 18:10:37 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/733200214/medium.jpg,"",37.7416161126,-122.5080011609,Ambrosia chamissonis,silver beachweed,Plantae,71135
+399622013,2026-09-12,2026-09-12 18:15:45 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/733200244/medium.jpg,"",37.7528377411,-122.5084264477,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+399623348,2026-09-12,2026-09-12 18:19:10 UTC,https://static.inaturalist.org/photos/733202617/medium.jpg,"",37.7448468333,-122.5078491077,Egregia menziesii,Feather Boa Kelp,Chromista,67419
+399626362,2026-09-12,2026-09-12 18:26:24 UTC,https://static.inaturalist.org/photos/733208846/medium.jpg,"",37.741610048,-122.5079747636,Ambrosia chamissonis,silver beachweed,Plantae,71135
+399628772,2026-09-12,2026-09-12 18:34:32 UTC,https://static.inaturalist.org/photos/733213004/medium.jpg,"",37.7443789719,-122.5079418652,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+399630829,2026-09-12,2026-09-12 18:40:37 UTC,https://static.inaturalist.org/photos/733217300/medium.jpg,"",37.7445322531,-122.5084052471,Clinocardium nuttallii,Nuttall's Cockle,Mollusca,69925
+399640251,2026-09-12,2026-09-12 19:09:15 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/733235389/medium.jpg,"",37.7391574954,-122.5078747206,Bembix americana,American Sand Wasp,Insecta,53072
+399643433,2026-09-12,2026-09-12 19:19:28 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/733241726/medium.jpg,"",37.7405748628,-122.5081115368,Zalophus californianus,California Sea Lion,Mammalia,41740
+399668260,2026-09-12,2026-09-12 18:15:46 UTC,https://static.inaturalist.org/photos/733290730/medium.jpg,"",37.7415808968,-122.5079547486,Ambrosia chamissonis,silver beachweed,Plantae,71135
+399668305,2026-09-12,2026-09-12 18:16:03 UTC,https://static.inaturalist.org/photos/733290822/medium.jpg,"",37.7415952828,-122.5079814262,Larus occidentalis,Western Gull,Aves,4345
+399701632,2026-09-12,2026-09-12 18:04:16 UTC,https://static.inaturalist.org/photos/733354273/medium.jpg,"",37.7491264595,-122.5083786885,Ambrosia chamissonis,silver beachweed,Plantae,71135
+399708405,2026-09-12,2026-09-12 18:19:44 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/733368149/medium.jpg,"",37.7493883333,-122.5084216667,Mytilus californianus,California Mussel,Mollusca,62806
+399751755,2026-09-12,2026-09-13 02:07:29 UTC,https://static.inaturalist.org/photos/733456387/medium.jpg,"",37.7482187086,-122.5083193394,Caesia fossata,Channeled Basket Snail,Mollusca,1456351
+399752671,2026-09-12,2026-09-13 02:12:15 UTC,https://static.inaturalist.org/photos/733458369/medium.jpg,"",37.7482980892,-122.508319582,Clinocardium nuttallii,Nuttall's Cockle,Mollusca,69925
+399770656,2026-09-12,2026-09-12 18:22:40 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/733495057/medium.jpg,"",37.746136296,-122.5080231774,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+399802577,2026-09-12,2026-09-12 19:09:15 UTC,https://static.inaturalist.org/photos/733558332/medium.jpg,"",37.739555,-122.5079283333,Copidita quadrimaculata,Four-marked False Blister Beetle,Insecta,333724
+399802607,2026-09-12,2026-09-12 19:15:20 UTC,https://static.inaturalist.org/photos/733558420/medium.jpg,"",37.7403044121,-122.5078841548,Pelecanus occidentalis,Brown Pelican,Aves,4328
+399802627,2026-09-12,2026-09-12 19:16:02 UTC,https://static.inaturalist.org/photos/733558503/medium.jpg,"",37.7403450199,-122.5084090274,Larus occidentalis,Western Gull,Aves,4345
+399934614,2026-09-12,2026-09-12 17:48:28 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/733814097/medium.jpg,"",37.748341908,-122.5083368893,Corvus corax,Common Raven,Aves,8010
+399935907,2026-09-12,2026-09-12 17:52:40 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/733816653/medium.jpg,"",37.7477268748,-122.5083872562,Nereocystis luetkeana,Bull Kelp,Chromista,120499
+399936056,2026-09-12,2026-09-12 17:53:39 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/733816927/medium.jpg,"",37.7469381147,-122.5082707176,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+400047086,2026-09-12,2026-09-12 17:53:46 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/734033866/medium.jpg,"",37.7487006061,-122.508139831,Dendraster excentricus,Eccentric Sand Dollar,Animalia,117696
+400081448,2026-09-12,2026-09-12 18:02:16 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/734104885/medium.jpg,"",37.746876383,-122.5081576028,Emerita analoga,Pacific Sand Crab,Animalia,47414
+400362504,2026-09-14,2026-09-15 02:24:39 UTC,https://static.inaturalist.org/photos/734679399/medium.jpg,"",37.7497375819,-122.5084051658,Mytilus californianus,California Mussel,Mollusca,62806
+400463674,2026-09-12,2026-09-12 17:55:41 UTC,https://static.inaturalist.org/photos/734883747/medium.jpg,"",37.7415769128,-122.5079353062,Ambrosia chamissonis,silver beachweed,Plantae,71135
+400968933,2026-09-16,2026-09-16 20:33:12 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/735897109/medium.jpg,"",37.7440383333,-122.5078966667,Corvus corax,Common Raven,Aves,8010
+400969519,2026-09-16,2026-09-16 20:26:57 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/735898021/medium.jpg,"",37.7478166667,-122.5084216667,Baccharis pilularis,coyote brush,Plantae,53359
+403429705,2026-09-25,2026-09-26 01:52:21 UTC,https://static.inaturalist.org/photos/740724928/medium.jpg,"",37.7460946472,-122.5079995756,Uria aalge,Common Murre,Aves,4519
+403429996,2026-09-25,2026-09-26 01:54:05 UTC,https://static.inaturalist.org/photos/740725771/medium.jpg,"",37.7479958559,-122.5082645416,Metacarcinus magister,Dungeness Crab,Animalia,63697
+404275806,2026-09-28,2026-09-28 19:50:59 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/742397155/medium.jpg,"",37.7381140972,-122.508356832,Ardenna grisea,Sooty Shearwater,Aves,502899
+404284881,2026-09-28,2026-09-28 20:23:41 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/742414346/medium.jpg,"",37.7456949,-122.508201,Pelecanus occidentalis,Brown Pelican,Aves,4328
+404618089,2026-09-28,2026-09-28 14:38:00 UTC,https://inaturalist-open-data.s3.amazonaws.com/photos/743080379/medium.jpg,"",37.752744209,-122.508363803,Buteo lineatus,Red-shouldered Hawk,Aves,5206
+405952350,2026-10-04,2026-10-05 01:12:06 UTC,https://static.inaturalist.org/photos/745749235/medium.jpg,"",37.7495754818,-122.508385867,Uria aalge,Common Murre,Aves,4519

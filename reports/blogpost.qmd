@@ -1,4 +1,13 @@
-# A boon for wildlife?  Using citizen science data to assess the ecological impacts of the creation of one of San Francisco's newest parks, Sunset Dunes
+---
+title: "A boon for wildlife?  Using citizen science data to assess the ecological impacts of the creation of one of San Francisco's newest parks, Sunset Dunes"
+author: 
+    - name: Oliver Witt
+      url: olivrwitt.github.io
+      affiliation: Master of Environmental Data Science @ UCSB Bren School
+date: 11-29-2026
+code-fold: true
+toc: true
+---
 
 ## Background
 The Great Highway was a 3.8-mile section of beachside roadway in San Francisco, built in the 1920s. It led nowhere and was extraordinarily costly to maintain due to constant sand buildup, but was popular due to its scenic nature. It was closed to cars during the 2020 Covid-19 pandemic due to low traffic and costly maintenance. It became enormously popular during that time as a site for walking, running, and cycling. Based on this newfound popularity as a recreation site, the roadway was closed again in December 2022 and eventually converted into a permanent park called Sunset Dunes, complete with benches, art displays, a skatepark, and a children's playground. This decision has been extremely divisive, with multiple government officials facing recall elections due to anger over their percieved role in the closure and stance in the debate. The question of keeping the road closed has been placed on the ballot to be decided by city voters three times since 2022, with the most recent time being the fall 2026 election.  
@@ -26,25 +35,49 @@ flowchart LR
 ```
 
 The above DAG (directed acyclic graph) shows the relationships between variables in this scenario.  Below are the expected relationships:
-    Road closure -> more urban wildlife
-        The closure of the road to vehicle traffic makes it easier for wildlife to cross the road as well as use it as a corridor at night.
-    More urban wildlife -> more wildlife observations
-        If there is more density/volume of wildlife, it is more likely that people will be observing and recording wildlife.
-    Road closure -> more pedestrians in the area
-        The road's new purpose as a path and park makes it popular with walkers/runners/cyclists.
-    More pedestrians in the area -> more wildlife observations
-        Walking, running, and cycling are activities that are far more conducive to recording wildlife with iNaturalist than driving is.
-    iNaturalist increasing in popularity over time -> more wildlife observations
-        iNaturalist may have increased in popularity over time (there is probably a way to access public iNaturalist user data), which would mean that more observations will have been recorded in more recent years.
+
+Road closure -> more urban wildlife
+> The closure of the road to vehicle traffic makes it easier for wildlife to cross the road as well as use it as a corridor at night.
+
+More urban wildlife -> more wildlife observations
+> If there is more density/volume of wildlife, it is more likely that people will be observing and recording wildlife.
+
+Road closure -> more pedestrians in the area
+> The road's new purpose as a path and park makes it popular with walkers/runners/cyclists.
+
+More pedestrians in the area -> more wildlife observations
+> Walking, running, and cycling are activities that are far more conducive to recording wildlife with iNaturalist than driving is.
+
+iNaturalist increasing in popularity over time -> more wildlife observations
+> iNaturalist may have increased in popularity over time (there is probably a way to access public iNaturalist user data), which would mean that more observations will have been recorded in more recent years.
 
 
 ## Statistical model
-We will fit a __ model
+The statistical approach needs to account for temporal changes in sampling effort.  iNaturalist has become more popular over time, so there will be more observations post-closure simply in terms of sheer volume.  We need to take this into account.
 
- with road closure as the main predictor, since the main idea of the project is to look at the effects of this change.  Here, the number of pedestrians in the area is a mediator, and we likely can exclude it.  The increasing popularity of iNaturalist might be considered a confounder.  We may have to include this confounding variable. 
+The model will have road closure as the main predictor, since the main idea of the project is to look at the effects of this change.  Here, the number of pedestrians in the area is a mediator, and we likely can exclude it.  The increasing popularity of iNaturalist might be considered a confounder.  We may have to include this confounding variable.
+
+
+## Issues
+The main issue is the increasing popularity of iNaturalist over time.  The site has gained hundreds of thousands of new users over the last half-decade.  How can we know that an increase in observations is due to increased wildlife presence rather than simply increased observer presence?
+
+```{r}
+year_counts <- inat |> 
+    count(year = year(observed_on), name = "n_obs")
+ggplot(year_counts, aes(factor(year), n_obs)) +
+  geom_col() +
+  labs(x = "Year", y = "Number of observations", title = "Number of iNaturalist Observations by Year", caption = "Year-over-year total number of iNaturalist observations recorded on Sunset Dunes Park in San Francisco")
+```
+
+One solution is to simply compare the _proportions_ of those species that I think will be most impacted by the road closure.  If the proportion of the total observations that skunks/coyotes/etc make up increases post-closure, we can hypothesize that the road closure had a positive impact on these species.
 
 
 ## Conclusions
+```{r}
+ggplot(inat, aes(latitude, longitude)) +
+    geom_point(aes(color = factor(iconic_taxon_name))) +
+    labs(x = "Latitude", y = "Longitude", title = "Spatial Distribution of iNaturalist Observations by Taxon", color = "Taxon")
+```
 
 ## Key takeaways
 
