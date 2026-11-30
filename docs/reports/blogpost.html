@@ -28,41 +28,6 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-/* CSS for syntax highlighting */
-html { -webkit-text-size-adjust: 100%; }
-pre > code.sourceCode { white-space: pre; position: relative; }
-pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
-pre > code.sourceCode > span:empty { height: 1.2em; }
-.sourceCode { overflow: visible; }
-code.sourceCode > span { color: inherit; text-decoration: inherit; }
-div.sourceCode { margin: 1em 0; }
-pre.sourceCode { margin: 0; }
-@media screen {
-div.sourceCode { overflow: auto; }
-}
-@media print {
-pre > code.sourceCode { white-space: pre-wrap; }
-pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
-}
-pre.numberSource code
-  { counter-reset: source-line 0; }
-pre.numberSource code > span
-  { position: relative; left: -4em; counter-increment: source-line; }
-pre.numberSource code > span > a:first-child::before
-  { content: counter(source-line);
-    position: relative; left: -1em; text-align: right; vertical-align: baseline;
-    border: none; display: inline-block;
-    -webkit-touch-callout: none; -webkit-user-select: none;
-    -khtml-user-select: none; -moz-user-select: none;
-    -ms-user-select: none; user-select: none;
-    padding: 0 4px; width: 4em;
-  }
-pre.numberSource { margin-left: 3em;  padding-left: 4px; }
-div.sourceCode
-  {   }
-@media screen {
-pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
-}
 </style>
 
 
@@ -181,11 +146,16 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 <p>The above DAG (directed acyclic graph) shows the relationships between variables in this scenario. Below are the expected relationships:</p>
-<p>Road closure -&gt; more urban wildlife &gt; The closure of the road to vehicle traffic makes it easier for wildlife to cross the road as well as use it as a corridor at night.</p>
-<p>More urban wildlife -&gt; more wildlife observations &gt; If there is more density/volume of wildlife, it is more likely that people will be observing and recording wildlife.</p>
-<p>Road closure -&gt; more pedestrians in the area &gt; The road’s new purpose as a path and park makes it popular with walkers/runners/cyclists.</p>
-<p>More pedestrians in the area -&gt; more wildlife observations &gt; Walking, running, and cycling are activities that are far more conducive to recording wildlife with iNaturalist than driving is.</p>
-<p>iNaturalist increasing in popularity over time -&gt; more wildlife observations &gt; iNaturalist may have increased in popularity over time (there is probably a way to access public iNaturalist user data), which would mean that more observations will have been recorded in more recent years.</p>
+<p>Road closure -&gt; more urban wildlife</p>
+<p>The closure of the road to vehicle traffic makes it easier for wildlife to cross the road as well as use it as a corridor at night.</p>
+<p>More urban wildlife -&gt; more wildlife observations</p>
+<p>If there is more density/volume of wildlife, it is more likely that people will be observing and recording wildlife.</p>
+<p>Road closure -&gt; more pedestrians in the area</p>
+<p>The road’s new purpose as a path and park makes it popular with walkers/runners/cyclists.</p>
+<p>More pedestrians in the area -&gt; more wildlife observations</p>
+<p>Walking, running, and cycling are activities that are far more conducive to recording wildlife with iNaturalist than driving is.</p>
+<p>iNaturalist increasing in popularity over time -&gt; more wildlife observations</p>
+<p>iNaturalist may have increased in popularity over time (there is probably a way to access public iNaturalist user data), which would mean that more observations will have been recorded in more recent years.</p>
 </section>
 <section id="statistical-model" class="level2">
 <h2 class="anchored" data-anchor-id="statistical-model">Statistical model</h2>
@@ -196,47 +166,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <h2 class="anchored" data-anchor-id="issues">Issues</h2>
 <p>The main issue is the increasing popularity of iNaturalist over time. The site has gained hundreds of thousands of new users over the last half-decade. How can we know that an increase in observations is due to increased wildlife presence rather than simply increased observer presence?</p>
 <div class="cell">
-<details class="code-fold">
-<summary>Code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(tidyverse)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</details>
-<div class="cell-output cell-output-stderr">
-<pre><code>── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──
-✔ dplyr     1.2.1     ✔ readr     2.2.0
-✔ forcats   1.0.1     ✔ stringr   1.6.0
-✔ ggplot2   4.0.3     ✔ tibble    3.3.1
-✔ lubridate 1.9.5     ✔ tidyr     1.3.2
-✔ purrr     1.2.2     
-── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──
-✖ dplyr::filter() masks stats::filter()
-✖ dplyr::lag()    masks stats::lag()
-ℹ Use the conflicted package (&lt;http://conflicted.r-lib.org/&gt;) to force all conflicts to become errors</code></pre>
-</div>
-<details class="code-fold">
-<summary>Code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(dplyr)</span>
-<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(lubridate)</span>
-<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>inat <span class="ot">&lt;-</span> <span class="fu">read_csv</span>(<span class="st">"data/observations-795614.csv"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</details>
-<div class="cell-output cell-output-stderr">
-<pre><code>Rows: 845 Columns: 11
-── Column specification ────────────────────────────────────────────────────────
-Delimiter: ","
-chr  (6): time_observed_at, image_url, tag_list, scientific_name, common_nam...
-dbl  (4): id, latitude, longitude, taxon_id
-date (1): observed_on
-
-ℹ Use `spec()` to retrieve the full column specification for this data.
-ℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.</code></pre>
-</div>
-<details class="code-fold">
-<summary>Code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>year_counts <span class="ot">&lt;-</span> inat <span class="sc">|&gt;</span> </span>
-<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>    <span class="fu">count</span>(<span class="at">year =</span> <span class="fu">year</span>(observed_on), <span class="at">name =</span> <span class="st">"n_obs"</span>)</span>
-<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(year_counts, <span class="fu">aes</span>(<span class="fu">factor</span>(year), n_obs)) <span class="sc">+</span></span>
-<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_col</span>() <span class="sc">+</span></span>
-<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">x =</span> <span class="st">"Year"</span>, <span class="at">y =</span> <span class="st">"Number of observations"</span>, <span class="at">title =</span> <span class="st">"Number of iNaturalist Observations by Year"</span>, <span class="at">caption =</span> <span class="st">"Year-over-year total number of iNaturalist observations recorded on Sunset Dunes Park in San Francisco"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</details>
 <div class="cell-output-display">
 <div>
 <figure class="figure">
@@ -250,12 +179,6 @@ date (1): observed_on
 <section id="conclusions" class="level2">
 <h2 class="anchored" data-anchor-id="conclusions">Conclusions</h2>
 <div class="cell">
-<details class="code-fold">
-<summary>Code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(inat, <span class="fu">aes</span>(latitude, longitude)) <span class="sc">+</span></span>
-<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>    <span class="fu">geom_point</span>(<span class="fu">aes</span>(<span class="at">color =</span> <span class="fu">factor</span>(iconic_taxon_name))) <span class="sc">+</span></span>
-<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>    <span class="fu">labs</span>(<span class="at">x =</span> <span class="st">"Latitude"</span>, <span class="at">y =</span> <span class="st">"Longitude"</span>, <span class="at">title =</span> <span class="st">"Spatial Distribution of iNaturalist Observations by Taxon"</span>, <span class="at">color =</span> <span class="st">"Taxon"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</details>
 <div class="cell-output-display">
 <div>
 <figure class="figure">
@@ -291,6 +214,7 @@ date (1): observed_on
 </section>
 <section id="questions-for-feedback" class="level2">
 <h2 class="anchored" data-anchor-id="questions-for-feedback">Questions for feedback</h2>
+<p>I’m stuck mainly on accounting for the increased popularity of iNaturalist over time and how that might skew the results. I’m not sure what statistical model/approach is best suited here!</p>
 </section>
 
 </main>

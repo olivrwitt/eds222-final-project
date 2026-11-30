@@ -5,8 +5,11 @@ author:
       url: olivrwitt.github.io
       affiliation: Master of Environmental Data Science @ UCSB Bren School
 date: 11-29-2026
-code-fold: true
 toc: true
+execute:
+  echo: false       # hide code
+  warning: false    # hide warnings
+  message: false
 ---
 
 ## Background
@@ -37,19 +40,28 @@ flowchart LR
 The above DAG (directed acyclic graph) shows the relationships between variables in this scenario.  Below are the expected relationships:
 
 Road closure -> more urban wildlife
-> The closure of the road to vehicle traffic makes it easier for wildlife to cross the road as well as use it as a corridor at night.
+
+The closure of the road to vehicle traffic makes it easier for wildlife to cross the road as well as use it as a corridor at night.
+
 
 More urban wildlife -> more wildlife observations
-> If there is more density/volume of wildlife, it is more likely that people will be observing and recording wildlife.
+
+If there is more density/volume of wildlife, it is more likely that people will be observing and recording wildlife.
+
 
 Road closure -> more pedestrians in the area
-> The road's new purpose as a path and park makes it popular with walkers/runners/cyclists.
+
+The road's new purpose as a path and park makes it popular with walkers/runners/cyclists.
+
 
 More pedestrians in the area -> more wildlife observations
-> Walking, running, and cycling are activities that are far more conducive to recording wildlife with iNaturalist than driving is.
+
+Walking, running, and cycling are activities that are far more conducive to recording wildlife with iNaturalist than driving is.
+
 
 iNaturalist increasing in popularity over time -> more wildlife observations
-> iNaturalist may have increased in popularity over time (there is probably a way to access public iNaturalist user data), which would mean that more observations will have been recorded in more recent years.
+
+iNaturalist may have increased in popularity over time (there is probably a way to access public iNaturalist user data), which would mean that more observations will have been recorded in more recent years.
 
 
 ## Statistical model
@@ -113,3 +125,4 @@ San Francisco Municipal Transportation Agency. "Great Highway Pilot Project." SF
 
 
 ## Questions for feedback
+I'm stuck mainly on accounting for the increased popularity of iNaturalist over time and how that might skew the results.  I'm not sure what statistical model/approach is best suited here!
