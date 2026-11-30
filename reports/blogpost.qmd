@@ -5,10 +5,6 @@ The Great Highway was a 3.8-mile section of beachside roadway in San Francisco, 
 
 The arguments in favor of the park have so far focused on its value as a recreation site. Little attention has been given to the closure's impact on the ecology and biodiversity of San Francisco's Sunset neighborhood, which has the potential to lend an important new angle to the argument for keeping and funding the park. A 2024 report by the San Francisco Estuary Institute argued that long-term closure of the roadway would _likely_ have a large positive impact on San Francisco's urban ecology, thanks to the Great Highway's location as a linkage between two larger parks (Golden Gate Park and Lake Merced).  Using iNaturalist data from before and after the road closure, I hope to demonstrate the positive results put forward by this report. 
 
-```{=html}
-<iframe src="eds222-final-project/files/domus-sunset-dunes-san-francisco-01.jpeg.foto.rmedium.jpg.pdf" width="100%" height="600px"></iframe>
-```
-
 ## Hypothesis and data selection
 
 To answer this question, I chose to use citizen science data from the popular platform iNaturalist.  This website allows users to upload observations of plants and animals that they see, complete with a photo, timestamp, geographic information, and the user's guess as to the identity of the observation.  After several users concur on an ID, the observation is labeled as "research-grade". 
