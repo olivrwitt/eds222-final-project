@@ -30,11 +30,11 @@ I hypothesize that the frequency and volume of wildlife observations will increa
 ## Causal relationships
 ```{mermaid}
 flowchart LR
-  road closure --> wildlife
-  wildlife --> observations
-  road_closure --> pedestrians
-  pedestrians --> observations
-  popularity --> observations
+  A[road closure] --> B[wildlife]
+  B[wildlife] --> C[observations]
+  A[road_closure] --> D[pedestrians]
+  D[pedestrians] --> C[observations]
+  E[popularity] --> C[observations]
 ```
 
 The above DAG (directed acyclic graph) shows the relationships between variables in this scenario.  Below are the expected relationships:
@@ -156,9 +156,18 @@ One solution is to simply compare the _proportions_ of those species that I thin
 ## Conclusions
 ```{r}
 library(leaflet)
+library(tidyverse)
+library(dplyr)
+library(lubridate)
+library(sf)
+library(ggplot2)
+library(ggspatial)
+gbif <- read_tsv("data/gbifpolygon.csv")
 pal <- colorFactor("Set2", domain = gbif$class)
 gbif$eventDate <- as.Date(gbif$eventDate)
-leaflet(gbif) |>
+gbif_iconictaxa <- gbif |> 
+  filter(class %in% c("Mammalia", "Aves", "Chelicerata", "Reptilia", "Amphibia", "Insecta", "Arachnida", "Gastropoda", "Diplopoda", "Chilopoda", "Magnoliopsida"))
+leaflet(gbif_iconictaxa) |>
   addProviderTiles(providers$Esri.WorldGrayCanvas) |>
   addCircleMarkers(
     lng = ~decimalLongitude, lat = ~decimalLatitude,
