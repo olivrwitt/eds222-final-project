@@ -30,7 +30,7 @@ I hypothesize that the frequency and volume of wildlife observations will increa
 ## Causal relationships
 ```{mermaid}
 flowchart LR
-  road_closure --> wildlife
+  road closure --> wildlife
   wildlife --> observations
   road_closure --> pedestrians
   pedestrians --> observations
@@ -39,27 +39,27 @@ flowchart LR
 
 The above DAG (directed acyclic graph) shows the relationships between variables in this scenario.  Below are the expected relationships:
 
-Road closure -> more urban wildlife
+##### Road closure -> more urban wildlife
 
 The closure of the road to vehicle traffic makes it easier for wildlife to cross the road as well as use it as a corridor at night.
 
 
-More urban wildlife -> more wildlife observations
+##### More urban wildlife -> more wildlife observations
 
 If there is more density/volume of wildlife, it is more likely that people will be observing and recording wildlife.
 
 
-Road closure -> more pedestrians in the area
+##### Road closure -> more pedestrians in the area
 
-The road's new purpose as a path and park makes it popular with walkers/runners/cyclists.
+The road's new status as a path and park makes it popular with walkers/runners/cyclists.
 
 
-More pedestrians in the area -> more wildlife observations
+##### More pedestrians in the area -> more wildlife observations
 
 Walking, running, and cycling are activities that are far more conducive to recording wildlife with iNaturalist than driving is.
 
 
-iNaturalist increasing in popularity over time -> more wildlife observations
+##### iNaturalist increasing in popularity over time -> more wildlife observations
 
 iNaturalist may have increased in popularity over time (there is probably a way to access public iNaturalist user data), which would mean that more observations will have been recorded in more recent years.
 
@@ -118,8 +118,8 @@ prop_tm_closed <- t_mammal_count_closed / total_count_closed
 
 prop_tm_open <- t_mammal_count_open / total_count_open
 
-paste0("Proportion of total observations while the highway was closed that were terrestrial mammals", prop_tm_closed)
-paste0("Proportion of total observations while the highway was open to cars that were terrestrial mammals", prop_tm_open)
+paste0("Proportion of total observations while the highway was closed\nthat were terrestrial mammals: ", prop_tm_closed)
+paste0("Proportion of total observations while the highway was open to cars\nthat were terrestrial mammals: ", prop_tm_open)
 ```
 
 Is this a statistically significant difference?  We will test this using `prop.test`:
@@ -141,10 +141,12 @@ The main issue is the increasing popularity of iNaturalist over time.  The site 
 library(tidyverse)
 library(dplyr)
 library(lubridate)
+gbif$eventDate <- as.Date(gbif$eventDate)
 year_counts <- gbif |> 
     count(year = year(eventDate), name = "n_obs")
-ggplot(year_counts, aes(factor(year), n_obs)) +
+ggplot(year_counts, aes(year, n_obs)) +
   geom_col() +
+  scale_x_continuous(limits = c(2010, 2026)) +
   labs(x = "Year", y = "Number of observations", title = "Number of iNaturalist Observations by Year", caption = "Year-over-year total number of iNaturalist observations recorded on Sunset Dunes Park in San Francisco")
 ```
 
@@ -153,9 +155,18 @@ One solution is to simply compare the _proportions_ of those species that I thin
 
 ## Conclusions
 ```{r}
-ggplot(gbif, aes(decimalLatitude, decimalLongitude)) +
-    geom_point(aes(color = factor(class))) +
-    labs(x = "Latitude", y = "Longitude", title = "Spatial Distribution of iNaturalist Observations by Taxon", color = "Taxon")
+library(leaflet)
+pal <- colorFactor("Set2", domain = gbif$class)
+gbif$eventDate <- as.Date(gbif$eventDate)
+leaflet(gbif) |>
+  addProviderTiles(providers$Esri.WorldGrayCanvas) |>
+  addCircleMarkers(
+    lng = ~decimalLongitude, lat = ~decimalLatitude,
+    color = ~pal(class), radius = 4,
+    stroke = FALSE, fillOpacity = 0.7,
+    popup = ~paste0(class, "<br>", eventDate)   # adjust column names
+  ) |>
+  addLegend("bottomright", pal = pal, values = ~class, title = "Taxon")
 ```
 
 ## Key takeaways
@@ -187,7 +198,3 @@ Lara, Juan Carlos. "Turning SF's Great Highway into a Park Will Have Major Ecolo
 Leahy, Garrett. "San Francisco's Forever War: Sunset Dunes Goes to the Ballot for a 3rd Time." San Francisco Standard, October 22, 2026. https://sfstandard.com/2026/10/22/great-highway-prop-g-sunset-dunes-forever-war/.
 
 San Francisco Municipal Transportation Agency. "Great Highway Pilot Project." SFMTA. Accessed November 29, 2026. https://www.sfmta.com/projects/great-highway-pilot-project.
-
-
-## Questions for feedback
-I'm stuck mainly on accounting for the increased popularity of iNaturalist over time and how that might skew the results.  I'm not sure what statistical model/approach is best suited here!
