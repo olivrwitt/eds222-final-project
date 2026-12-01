@@ -7,9 +7,9 @@ author:
 date: 11-29-2026
 toc: true
 execute:
-  echo: false       # hide code
   warning: false    # hide warnings
   message: false
+code-fold: True
 ---
 
 ## Background
@@ -64,10 +64,74 @@ iNaturalist increasing in popularity over time -> more wildlife observations
 iNaturalist may have increased in popularity over time (there is probably a way to access public iNaturalist user data), which would mean that more observations will have been recorded in more recent years.
 
 
-## Statistical model
+## Statistical tests
 The statistical approach needs to account for temporal changes in sampling effort.  iNaturalist has become more popular over time, so there will be more observations post-closure simply in terms of sheer volume.  We need to take this into account.
 
 The model will have road closure as the main predictor, since the main idea of the project is to look at the effects of this change.  Here, the number of pedestrians in the area is a mediator, and we likely can exclude it.  The increasing popularity of iNaturalist might be considered a confounder.  We may have to include this confounding variable.
+
+### Comparing proportions
+The road closure is expected to impact different varieties of wildlife differently.  It is expected to have little to no impact on marine wildlife, nor is it expected to change the amount of people observing marine wildlife, since beach access did not change.  Therefore, we can ignore marine life.
+Terrestrial mammals are expected to see the most benefit.  Unlike insects and plants, their feeding and reproduction depends on relatively large territories; meaning that they are expected to benefit from the linkage that Sunset Dunes creates between neighboring parks.
+
+Therefore, as an initial test, we want to see if the _proportion_ of observations that were terrestrial mammals changed after the road closure.
+
+```{r}
+library(tidyverse)
+library(dplyr)
+library(lubridate)
+library(sf)
+library(ggplot2)
+library(ggspatial)
+# Load data
+gbif <- read_tsv("data/gbifpolygon.csv")
+
+# Sort into while closed and while open
+gbif$eventDate <- as.Date(gbif$eventDate)
+gbif_while_closed <- gbif |> 
+    filter((eventDate > "2024-11-30") | (eventDate < "2021-08-01" & eventDate > "2020-04-01"))
+gbif_while_open <- gbif |> 
+    filter((eventDate < "2024-11-30" & eventDate > "2021-08-01") | (eventDate < "2020-04-01"))
+
+# Find TOTAL observation counts
+total_count_closed <- nrow(gbif_while_closed)
+total_count_open <- nrow(gbif_while_open)
+
+# How many of those were terrestrial mammals?
+mammals_closed <- gbif_while_closed |> 
+  filter(class == "Mammalia")
+closed_mammal_counts <- mammals_closed |> 
+  count(species, name = "n_obs", sort = TRUE)
+t_mammals_closed <- mammals_closed |> 
+    filter(species %in% c("Megascapheus bottae", "Procyon lotor", "Canis latrans", "Odocoileus hemionus", "Microtus californicus", "Neogale frenata", "Sciurus carolinensis", "Sus scrofa"))
+t_mammal_count_closed <- nrow(t_mammals_closed)
+
+mammals_open <- gbif_while_open |> 
+  filter(class == "Mammalia")
+open_mammal_counts <- mammals_open |> 
+  count(species, name = "n_obs", sort = TRUE)
+t_mammals_open <- mammals_open |> 
+    filter(species %in% c("Megascapheus bottae", "Procyon lotor", "Canis latrans", "Odocoileus hemionus", "Microtus californicus", "Neogale frenata", "Sciurus carolinensis", "Sus scrofa"))
+t_mammal_count_open <- nrow(t_mammals_open)
+
+# Find proportions
+prop_tm_closed <- t_mammal_count_closed / total_count_closed
+
+prop_tm_open <- t_mammal_count_open / total_count_open
+
+paste0("Proportion of total observations while the highway was closed that were terrestrial mammals", prop_tm_closed)
+paste0("Proportion of total observations while the highway was open to cars that were terrestrial mammals", prop_tm_open)
+```
+
+Is this a statistically significant difference?  We will test this using `prop.test`:
+```{r}
+# counts of terrestrial mammal records vs. all records, per period
+x <- c(open = t_mammal_count_open, closed = t_mammal_count_closed)
+n <- c(open = total_count_open,  closed = total_count_closed)
+
+prop.test(x, n)
+```
+
+This method returns a chi-squared test, the difference in proportions, and a 95% confidence interval for that difference.  Based on the `prop.test` results, we can see that the share of records that were terrestrial mammals increased from 0.036% while open to 0.104% while closed (about 2.9-fold; χ²(1) = 4.83, p = 0.028).  However, given the small counts/proportions, this evidence is borderline.
 
 
 ## Issues
@@ -77,9 +141,8 @@ The main issue is the increasing popularity of iNaturalist over time.  The site 
 library(tidyverse)
 library(dplyr)
 library(lubridate)
-inat <- read_csv("data/observations-795614.csv")
-year_counts <- inat |> 
-    count(year = year(observed_on), name = "n_obs")
+year_counts <- gbif |> 
+    count(year = year(eventDate), name = "n_obs")
 ggplot(year_counts, aes(factor(year), n_obs)) +
   geom_col() +
   labs(x = "Year", y = "Number of observations", title = "Number of iNaturalist Observations by Year", caption = "Year-over-year total number of iNaturalist observations recorded on Sunset Dunes Park in San Francisco")
@@ -90,8 +153,8 @@ One solution is to simply compare the _proportions_ of those species that I thin
 
 ## Conclusions
 ```{r}
-ggplot(inat, aes(latitude, longitude)) +
-    geom_point(aes(color = factor(iconic_taxon_name))) +
+ggplot(gbif, aes(decimalLatitude, decimalLongitude)) +
+    geom_point(aes(color = factor(class))) +
     labs(x = "Latitude", y = "Longitude", title = "Spatial Distribution of iNaturalist Observations by Taxon", color = "Taxon")
 ```
 
