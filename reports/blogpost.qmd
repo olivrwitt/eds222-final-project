@@ -28,15 +28,17 @@ Nearly all iNaturalist data is exported to GBIF (Global Biodiversity Information
 I hypothesize that the frequency and volume of wildlife observations will increase post-closure, as the park now provides a corridor between other sites known to have large concentrations of wildlife.  I predict that this trend will be particularly pronounced for larger ground species (coyotes, skunks) but also for birds, insects,and small mammals.
 
 The below map displays the spatial distribution of observations in the GBIF dataset (for ease of interpretation, the data has been filtered to only the most common taxa):
-
 ```{r}
-library(leaflet)
+# load packages
 library(tidyverse)
 library(dplyr)
 library(lubridate)
 library(sf)
 library(ggplot2)
 library(ggspatial)
+library(leaflet)
+```
+```{r}
 gbif <- read_tsv("data/gbifpolygon.csv")
 pal <- colorFactor("Set2", domain = gbif$class)
 gbif$eventDate <- as.Date(gbif$eventDate)
@@ -56,38 +58,47 @@ leaflet(gbif_iconictaxa) |>
 ## Causal relationships
 ```{mermaid}
 flowchart LR
-  A[road closure] --> B[wildlife]
-  B[wildlife] --> C[observations]
-  A[road closure] --> D[pedestrians]
-  D[pedestrians] --> C[observations]
-  E[popularity] --> C[observations]
+  A[Road Closure] --> B[Wildlife]
+  B[Wildlife] --> C[Observations]
+  A[Road Closure] --> D[Pedestrians]
+  D[Pedestrians] --> C[Observations]
+  E[Time] --> F[iNaturalist Popularity]
+  E[Time] --> A[Road Closure]
+  F[iNaturalist Popularity] --> C[Observations]
 ```
 
 The above DAG (directed acyclic graph) shows the relationships between variables in this scenario.  Below are the expected relationships:
 
-##### Road closure -> more urban wildlife
+##### Time -> Road Closure
+Prior to 2020, the road was open to cars completely.  After November 2024, the road was completely closed to cars.
+
+##### Road Closure -> More Urban Wildlife
 
 The closure of the road to vehicle traffic makes it easier for wildlife to cross the road as well as use it as a corridor at night.
 
-
-##### More urban wildlife -> more wildlife observations
-
-If there is more density/volume of wildlife, it is more likely that people will be observing and recording wildlife.
-
-
-##### Road closure -> more pedestrians in the area
+##### Road closure -> More Pedestrians
 
 The road's new status as a path and park makes it popular with walkers/runners/cyclists.
 
 
-##### More pedestrians in the area -> more wildlife observations
+##### More Urban wildlife -> More Wildlife Observations
+
+If there is more density/volume of wildlife, it is more likely that people will be observing and recording wildlife.
+
+
+##### More Pedestrians -> More Wildlife Observations
 
 Walking, running, and cycling are activities that are far more conducive to recording wildlife with iNaturalist than driving is.
 
 
-##### iNaturalist increasing in popularity over time -> more wildlife observations
+##### Time -> iNaturalist Increasing in Popularity
 
-iNaturalist may have increased in popularity over time (there is probably a way to access public iNaturalist user data), which would mean that more observations will have been recorded in more recent years.
+Over the last few years, iNaturalist has increased enormously in popularity <<<FIND DATA ON THIS!!!>>>
+
+
+##### iNaturalist Increasing in Popularity -> More Wildlife Observations
+
+As iNaturalist has increased in popularity over time, more observations will have been recorded in more recent years.
 
 
 ## Statistical tests
@@ -102,12 +113,6 @@ Terrestrial mammals are expected to see the most benefit.  Unlike insects and pl
 Therefore, as an initial test, we want to see if the _proportion_ of observations that were terrestrial mammals changed after the road closure.
 
 ```{r}
-library(tidyverse)
-library(dplyr)
-library(lubridate)
-library(sf)
-library(ggplot2)
-library(ggspatial)
 # Load data
 gbif <- read_tsv("data/gbifpolygon.csv")
 
@@ -238,9 +243,6 @@ These results show a more substantial increase, as reptiles and amphibians made 
 The main issue is the increasing popularity of iNaturalist over time.  The site has gained hundreds of thousands of new users over the last half-decade.  How can we know that an increase in observations is due to increased wildlife presence rather than simply increased observer presence?
 
 ```{r}
-library(tidyverse)
-library(dplyr)
-library(lubridate)
 gbif$eventDate <- as.Date(gbif$eventDate)
 year_counts <- gbif |> 
     count(year = year(eventDate), name = "n_obs")
