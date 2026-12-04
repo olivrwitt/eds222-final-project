@@ -13,7 +13,7 @@ code-fold: True
 ---
 
 ## Background
-The Great Highway was a 3.8-mile section of beachside roadway in San Francisco, built in the 1920s. It led nowhere and was extraordinarily costly to maintain due to constant sand buildup, but was popular due to its scenic nature. It was closed to cars during the 2020 Covid-19 pandemic due to low traffic and costly maintenance. It became enormously popular during that time as a site for walking, running, and cycling. Based on this newfound popularity as a recreation site, the roadway was closed on weekends starting in December 2022.  Beginning in November 2024, the roadway was closed fully, and converted into a permanent park called Sunset Dunes, complete with benches, art displays, a skatepark, and a children's playground. This decision has been extremely divisive, with multiple government officials facing recall elections due to anger over their percieved role in the closure and stance in the debate. The question of keeping the road closed has been placed on the ballot to be decided by city voters three times since 2022, with the most recent time being the fall 2026 election.  
+The Great Highway was a 3.8-mile section of beachside roadway in San Francisco, built in the 1920s. It led nowhere and was extraordinarily costly to maintain due to constant sand buildup, but was popular due to its scenic nature. It was closed to cars during the 2020 Covid-19 pandemic due to low traffic and costly maintenance. It became enormously popular during that time as a site for walking, running, and cycling. Based on this newfound popularity as a recreation site, the roadway was closed on weekends starting in December 2022.  Beginning in November 2024, the roadway was closed fully, and converted into a permanent park called Sunset Dunes, complete with native plant beds, art displays, a skatepark, and a children's playground. This decision has been extremely divisive, with multiple government officials facing recall elections due to anger over their percieved role in the closure and stance in the debate. The question of keeping the road closed has been placed on the ballot to be decided by city voters three times since 2022, with the most recent time being the fall 2026 election.  
 
 The arguments in favor of the park have so far focused on its value as a recreation site. Little attention has been given to the closure's impact on the ecology and biodiversity of San Francisco's Sunset neighborhood, which has the potential to lend an important new angle to the argument for keeping and funding the park. A 2024 report by the San Francisco Estuary Institute argued that long-term closure of the roadway would _likely_ have a large positive impact on San Francisco's urban ecology, thanks to the Great Highway's location as a linkage between two larger parks (Golden Gate Park and Lake Merced).  Using iNaturalist data from before and after the road closure, I hope to demonstrate the positive results put forward by this report. 
 
@@ -204,6 +204,7 @@ prop.test(x, n)
 
 Based on this result, birds of special concern made up about 1.04% of records while the highway was open to cars, and about 1.10% after conversion to a park. This is roughly a 5% relative increase. With a p-value of 0.616, once again this is not a statistically significant result.
 
+### Comparing proportions - Reptiles and Amphibians
 Let's run one more `prop.test`, this time looking at reptiles and amphibians.
 ```{r}
 # Filter records
@@ -256,7 +257,11 @@ One solution is to ______ _*how do we solve temporal bias?*_
 
 
 ## Conclusions
+Based on these statistical results, it can be concluded that the closure of San Francisco's Great Highway and subsequent conversion into Sunset Dunes Park had no meaningful effect on native wildlife.  Proportion tests failed to show any statistically significant post road closure increase in the proportion of iNaturalist observations that were terrestrial taxa of interest.  Furthermore, <<<INSERT RESULTS OF OTHER STATISTICS HERE!!!>>>
 
+However, it is important to keep in mind the inherent limitations of citizen science data.  Firstly, many terrestrial mammals and amphibians found in San Francisco are nocturnal, meaning that they are best seen at night, when human activity is minimal and capturing photos is difficult.  This means that nocturnal taxa are chronically underrepresented on citizen science platforms like iNaturalist (CITE?).  Therefore, iNaturalist may not show anything close to the true distribution and frequency of these noctural mammals and 
+
+Furthermore, while evidence that the creation of Sunset Dunes park benefited local wildlife is lacking, evidence of its benefit to San Francisco's human population is abundant (CITE AND ELABORATE).  It also carries the environmental benefit of moving the noise and emissions of a major highway away from popular beach recreation sites and sensitive dune habitat.  This unique site should still be celebrated as a triumph of urban planning and environmentalism, even if not of conservation.
 
 ## Key takeaways
 
