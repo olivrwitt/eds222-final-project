@@ -13,7 +13,7 @@ code-fold: True
 ---
 
 ## Background
-The Great Highway was a 3.8-mile section of beachside roadway in San Francisco, built in the 1920s. It led nowhere and was extraordinarily costly to maintain due to constant sand buildup, but was popular due to its scenic nature. It was closed to cars during the 2020 Covid-19 pandemic due to low traffic and costly maintenance. It became enormously popular during that time as a site for walking, running, and cycling. Based on this newfound popularity as a recreation site, the roadway was closed again in December 2022 and eventually converted into a permanent park called Sunset Dunes, complete with benches, art displays, a skatepark, and a children's playground. This decision has been extremely divisive, with multiple government officials facing recall elections due to anger over their percieved role in the closure and stance in the debate. The question of keeping the road closed has been placed on the ballot to be decided by city voters three times since 2022, with the most recent time being the fall 2026 election.  
+The Great Highway was a 3.8-mile section of beachside roadway in San Francisco, built in the 1920s. It led nowhere and was extraordinarily costly to maintain due to constant sand buildup, but was popular due to its scenic nature. It was closed to cars during the 2020 Covid-19 pandemic due to low traffic and costly maintenance. It became enormously popular during that time as a site for walking, running, and cycling. Based on this newfound popularity as a recreation site, the roadway was closed on weekends starting in December 2022.  Beginning in November 2024, the roadway was closed fully, and converted into a permanent park called Sunset Dunes, complete with benches, art displays, a skatepark, and a children's playground. This decision has been extremely divisive, with multiple government officials facing recall elections due to anger over their percieved role in the closure and stance in the debate. The question of keeping the road closed has been placed on the ballot to be decided by city voters three times since 2022, with the most recent time being the fall 2026 election.  
 
 The arguments in favor of the park have so far focused on its value as a recreation site. Little attention has been given to the closure's impact on the ecology and biodiversity of San Francisco's Sunset neighborhood, which has the potential to lend an important new angle to the argument for keeping and funding the park. A 2024 report by the San Francisco Estuary Institute argued that long-term closure of the roadway would _likely_ have a large positive impact on San Francisco's urban ecology, thanks to the Great Highway's location as a linkage between two larger parks (Golden Gate Park and Lake Merced).  Using iNaturalist data from before and after the road closure, I hope to demonstrate the positive results put forward by this report. 
 
@@ -27,12 +27,38 @@ Nearly all iNaturalist data is exported to GBIF (Global Biodiversity Information
 
 I hypothesize that the frequency and volume of wildlife observations will increase post-closure, as the park now provides a corridor between other sites known to have large concentrations of wildlife.  I predict that this trend will be particularly pronounced for larger ground species (coyotes, skunks) but also for birds, insects,and small mammals.
 
+The below map displays the spatial distribution of observations in the GBIF dataset (for ease of interpretation, the data has been filtered to only the most common taxa):
+
+```{r}
+library(leaflet)
+library(tidyverse)
+library(dplyr)
+library(lubridate)
+library(sf)
+library(ggplot2)
+library(ggspatial)
+gbif <- read_tsv("data/gbifpolygon.csv")
+pal <- colorFactor("Set2", domain = gbif$class)
+gbif$eventDate <- as.Date(gbif$eventDate)
+gbif_iconictaxa <- gbif |> 
+  filter(class %in% c("Mammalia", "Aves", "Chelicerata", "Reptilia", "Amphibia", "Insecta", "Arachnida", "Gastropoda", "Diplopoda", "Chilopoda", "Magnoliopsida"))
+leaflet(gbif_iconictaxa) |>
+  addProviderTiles(providers$Esri.WorldGrayCanvas) |>
+  addCircleMarkers(
+    lng = ~decimalLongitude, lat = ~decimalLatitude,
+    color = ~pal(class), radius = 4,
+    stroke = FALSE, fillOpacity = 0.7,
+    popup = ~paste0(class, "<br>", eventDate)   # adjust column names
+  ) |>
+  addLegend("bottomright", pal = pal, values = ~class, title = "Taxon")
+```
+
 ## Causal relationships
 ```{mermaid}
 flowchart LR
   A[road closure] --> B[wildlife]
   B[wildlife] --> C[observations]
-  A[road_closure] --> D[pedestrians]
+  A[road closure] --> D[pedestrians]
   D[pedestrians] --> C[observations]
   E[popularity] --> C[observations]
 ```
@@ -69,7 +95,7 @@ The statistical approach needs to account for temporal changes in sampling effor
 
 The model will have road closure as the main predictor, since the main idea of the project is to look at the effects of this change.  Here, the number of pedestrians in the area is a mediator, and we likely can exclude it.  The increasing popularity of iNaturalist might be considered a confounder.  We may have to include this confounding variable.
 
-### Comparing proportions
+### Comparing proportions - Terrestrial Mammals
 The road closure is expected to impact different varieties of wildlife differently.  It is expected to have little to no impact on marine wildlife, nor is it expected to change the amount of people observing marine wildlife, since beach access did not change.  Therefore, we can ignore marine life.
 Terrestrial mammals are expected to see the most benefit.  Unlike insects and plants, their feeding and reproduction depends on relatively large territories; meaning that they are expected to benefit from the linkage that Sunset Dunes creates between neighboring parks.
 
@@ -88,7 +114,7 @@ gbif <- read_tsv("data/gbifpolygon.csv")
 # Sort into while closed and while open
 gbif$eventDate <- as.Date(gbif$eventDate)
 gbif_while_closed <- gbif |> 
-    filter((eventDate > "2024-11-30") | (eventDate < "2021-08-01" & eventDate > "2020-04-01"))
+    filter((eventDate > "2022-11-30") | (eventDate < "2021-08-01" & eventDate > "2020-04-01"))
 gbif_while_open <- gbif |> 
     filter((eventDate < "2024-11-30" & eventDate > "2021-08-01") | (eventDate < "2020-04-01"))
 
@@ -102,7 +128,7 @@ mammals_closed <- gbif_while_closed |>
 closed_mammal_counts <- mammals_closed |> 
   count(species, name = "n_obs", sort = TRUE)
 t_mammals_closed <- mammals_closed |> 
-    filter(species %in% c("Megascapheus bottae", "Procyon lotor", "Canis latrans", "Odocoileus hemionus", "Microtus californicus", "Neogale frenata", "Sciurus carolinensis", "Sus scrofa"))
+    filter(species %in% c("Megascapheus bottae", "Procyon lotor", "Canis latrans", "Odocoileus hemionus", "Microtus californicus", "Neogale frenata"))
 t_mammal_count_closed <- nrow(t_mammals_closed)
 
 mammals_open <- gbif_while_open |> 
@@ -110,7 +136,7 @@ mammals_open <- gbif_while_open |>
 open_mammal_counts <- mammals_open |> 
   count(species, name = "n_obs", sort = TRUE)
 t_mammals_open <- mammals_open |> 
-    filter(species %in% c("Megascapheus bottae", "Procyon lotor", "Canis latrans", "Odocoileus hemionus", "Microtus californicus", "Neogale frenata", "Sciurus carolinensis", "Sus scrofa"))
+    filter(species %in% c("Megascapheus bottae", "Procyon lotor", "Canis latrans", "Odocoileus hemionus", "Microtus californicus", "Neogale frenata"))
 t_mammal_count_open <- nrow(t_mammals_open)
 
 # Find proportions
@@ -118,8 +144,8 @@ prop_tm_closed <- t_mammal_count_closed / total_count_closed
 
 prop_tm_open <- t_mammal_count_open / total_count_open
 
-paste0("Proportion of total observations while the highway was closed\nthat were terrestrial mammals: ", prop_tm_closed)
-paste0("Proportion of total observations while the highway was open to cars\nthat were terrestrial mammals: ", prop_tm_open)
+paste0("Proportion of total observations while the highway was closed that were terrestrial mammals: ", prop_tm_closed)
+paste0("Proportion of total observations while the highway was open to cars that were terrestrial mammals: ", prop_tm_open)
 ```
 
 Is this a statistically significant difference?  We will test this using `prop.test`:
@@ -131,7 +157,81 @@ n <- c(open = total_count_open,  closed = total_count_closed)
 prop.test(x, n)
 ```
 
-This method returns a chi-squared test, the difference in proportions, and a 95% confidence interval for that difference.  Based on the `prop.test` results, we can see that the share of records that were terrestrial mammals increased from 0.036% while open to 0.104% while closed (about 2.9-fold; χ²(1) = 4.83, p = 0.028).  However, given the small counts/proportions, this evidence is borderline.
+This method returns a chi-squared test, the difference in proportions, and a 95% confidence interval for that difference.  Based on the `prop.test` results, we can see that the share of records that were terrestrial mammals increased from 0.036% while open to 0.071% while closed (roughly a 1.95-fold increase).  With a p-value of 0.1855, well above 0.05, this is not a statistically significant result.  Given the extremely small counts/proportions (`t_mammal_count_closed` = 12 and `t_mammal_count_open` = 9), a new approach is clearly needed.
+
+### Comparing proportions - Threatened Birds
+While terrestrial mammals were likely the largest beneficiaries of the creation of Sunset Dunes, native birds also likely benefited.  How many birds were observed while the highway was open to cars vs closed (i.e. after the creation of the park)?
+
+Lets look just at native birds that are threatened or endangered, to assess the road closure's impact on these vulnerable species.  The California Department of Fish & Wildlife provides a list of bird species considered "special concern" in California [here](https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=84247&inline).
+```{r}
+# filter for birds of special concern
+birds_closed <- gbif_while_closed |> 
+  filter(class == "Aves")
+closed_bird_counts <- birds_closed |> 
+  count(species, name = "n_obs", sort = TRUE)
+birds_open <- gbif_while_open |> 
+  filter(class == "Aves")
+open_bird_counts <- birds_open |> 
+  count(species, name = "n_obs", sort = TRUE)
+concern_birds_closed <- birds_closed |> 
+    filter(species %in% c("Bucephala islandica", "Tympanuchus phasianellus", "Gavia immer", "Thryomanes bewickii", "Melospiza melodia", "Phoebastria albatrus", "Charadrius alexandrinus", "Strix occidentalis", "Lanius ludovicianus", "Polioptila californica", "Amphispiza belli", "Dendrocygna bicolor", "Pelecanus erythrorhynchos", "Mycteria americana", "Fratercula cirrhata", "Campylorhynchus brunneicapillus", "Toxostoma lecontei", "Piranga rubra", "Pipilo maculatus", "Agelaius tricolor", "Branta bernicla", "Histrionicus histrionicus", "Centrocercus urophasianus", "Dendragapus fuliginosus", "Oceanodroma homochroa", "Ixobrychus exilis", "Coturnicops noveboracensis", "Charadrius montanus", "Chlidonias niger", "Athene cunicularia", "Chaetura vauxi", "Contopus cooperi", "Pyrocephalus rubinus", "Vireo vicinior", "Vireo huttoni", "Progne subis", "Cistothorus palustris", "Dendroica petechia", "Aimophila ruficeps", "Pooecetes gramineus", "Passerculus sandwichensis", "Ammodramus savannarum", "Agelaius phoeniceus", "Anser albifrons", "Aythya americana", "Callipepla californica", "Oceanodroma furcata", "Oceanodroma melania", "Circus cyaneus", "Accipiter gentilis", "Grus canadensis", "Gelochelidon nilotica", "Rynchops niger", "Ptychoramphus aleuticus", "Asio otus", "Asio flammeus", "Cypseloides niger", "Toxostoma bendirei", "Toxostoma crissale", "Vermivora luciae", "Geothlypis trichas", "Icteria virens", "Xanthocephalus xanthocephalus"))
+concern_bird_count_closed <- nrow(concern_birds_closed)
+concern_birds_open <- birds_open |> 
+    filter(species %in% c("Bucephala islandica", "Tympanuchus phasianellus", "Gavia immer", "Thryomanes bewickii", "Melospiza melodia", "Phoebastria albatrus", "Charadrius alexandrinus", "Strix occidentalis", "Lanius ludovicianus", "Polioptila californica", "Amphispiza belli", "Dendrocygna bicolor", "Pelecanus erythrorhynchos", "Mycteria americana", "Fratercula cirrhata", "Campylorhynchus brunneicapillus", "Toxostoma lecontei", "Piranga rubra", "Pipilo maculatus", "Agelaius tricolor", "Branta bernicla", "Histrionicus histrionicus", "Centrocercus urophasianus", "Dendragapus fuliginosus", "Oceanodroma homochroa", "Ixobrychus exilis", "Coturnicops noveboracensis", "Charadrius montanus", "Chlidonias niger", "Athene cunicularia", "Chaetura vauxi", "Contopus cooperi", "Pyrocephalus rubinus", "Vireo vicinior", "Vireo huttoni", "Progne subis", "Cistothorus palustris", "Dendroica petechia", "Aimophila ruficeps", "Pooecetes gramineus", "Passerculus sandwichensis", "Ammodramus savannarum", "Agelaius phoeniceus", "Anser albifrons", "Aythya americana", "Callipepla californica", "Oceanodroma furcata", "Oceanodroma melania", "Circus cyaneus", "Accipiter gentilis", "Grus canadensis", "Gelochelidon nilotica", "Rynchops niger", "Ptychoramphus aleuticus", "Asio otus", "Asio flammeus", "Cypseloides niger", "Toxostoma bendirei", "Toxostoma crissale", "Vermivora luciae", "Geothlypis trichas", "Icteria virens", "Xanthocephalus xanthocephalus"))
+concern_bird_count_open <- nrow(concern_birds_open)
+
+# Calculate proportions
+prop_concernbirds_closed <- concern_bird_count_closed / total_count_closed
+prop_concernbirds_open <- concern_bird_count_open / total_count_open
+# Print results
+paste0("Proportion of total observations while the highway was closed that were birds of special concern: ", prop_concernbirds_closed)
+paste0("Proportion of total observations while the highway was open to cars that were birds of special concern: ", prop_concernbirds_open)
+```
+
+Let's look at a `prop.test` for threatened birds:
+```{r}
+# counts of threatened bird records vs. all records, per period
+x <- c(open = concern_bird_count_open, closed = concern_bird_count_closed)
+n <- c(open = total_count_open,  closed = total_count_closed)
+
+prop.test(x, n)
+```
+
+Based on this result, birds of special concern made up about 1.04% of records while the highway was open to cars, and about 1.10% after conversion to a park. This is roughly a 5% relative increase. With a p-value of 0.616, once again this is not a statistically significant result.
+
+Let's run one more `prop.test`, this time looking at reptiles and amphibians.
+```{r}
+# Filter records
+herps_closed <- gbif_while_closed |> 
+  filter(class %in% c("Amphibia", "Reptilia"))
+closed_herp_counts <- herps_closed |> 
+  count(species, name = "n_obs", sort = TRUE)
+herps_open <- gbif_while_open |> 
+  filter(class %in% c("Amphibia", "Reptilia"))
+open_herp_counts <- herps_open |> 
+  count(species, name = "n_obs", sort = TRUE)
+paste0("Total reptiles and amphibians observed while a park (after closure): ", nrow(herps_closed))
+paste0("Total reptiles and amphibians observed while a highway (open to cars): ", nrow(herps_open))
+
+# Calculate proportions
+prop_herps_closed <- nrow(herps_closed) / total_count_closed
+prop_herps_open <- nrow(herps_open) / total_count_open
+# Print results
+paste0("Proportion of total observations while the highway was closed that were reptiles or amphibians: ", prop_herps_closed)
+paste0("Proportion of total observations while the highway was open to cars that were reptiles or amphibians: ", prop_herps_open)
+```
+```{r}
+# counts of threatened bird records vs. all records, per period
+x <- c(open = nrow(herps_open), closed = nrow(herps_closed))
+n <- c(open = total_count_open,  closed = total_count_closed)
+
+prop.test(x, n)
+```
+
+These results show a more substantial increase, as reptiles and amphibians made up about 0.016% of records before the closure and about 0.024% after; a relative increase of roughly 1.5-fold.  However, due to low numbers of samples/observations, this result is not significant (P-value = 0.855) - the same issue as the terrestrial mammals.
+
+
+<<<NOTE TO ME: ONLY KEEP/MOVE FORWARD WITH TAXA THAT SHOW BENEFIT - THOSE WE WILL FOCUS ON - NO POINT IN HAVING THIS MANY PROP TESTS IN THE CODE THAT ARE "DEAD ENDS">>>
 
 
 ## Issues
@@ -150,33 +250,11 @@ ggplot(year_counts, aes(year, n_obs)) +
   labs(x = "Year", y = "Number of observations", title = "Number of iNaturalist Observations by Year", caption = "Year-over-year total number of iNaturalist observations recorded on Sunset Dunes Park in San Francisco")
 ```
 
-One solution is to simply compare the _proportions_ of those species that I think will be most impacted by the road closure.  If the proportion of the total observations that skunks/coyotes/etc make up increases post-closure, we can hypothesize that the road closure had a positive impact on these species.
+One solution is to ______ _*how do we solve temporal bias?*_
 
 
 ## Conclusions
-```{r}
-library(leaflet)
-library(tidyverse)
-library(dplyr)
-library(lubridate)
-library(sf)
-library(ggplot2)
-library(ggspatial)
-gbif <- read_tsv("data/gbifpolygon.csv")
-pal <- colorFactor("Set2", domain = gbif$class)
-gbif$eventDate <- as.Date(gbif$eventDate)
-gbif_iconictaxa <- gbif |> 
-  filter(class %in% c("Mammalia", "Aves", "Chelicerata", "Reptilia", "Amphibia", "Insecta", "Arachnida", "Gastropoda", "Diplopoda", "Chilopoda", "Magnoliopsida"))
-leaflet(gbif_iconictaxa) |>
-  addProviderTiles(providers$Esri.WorldGrayCanvas) |>
-  addCircleMarkers(
-    lng = ~decimalLongitude, lat = ~decimalLatitude,
-    color = ~pal(class), radius = 4,
-    stroke = FALSE, fillOpacity = 0.7,
-    popup = ~paste0(class, "<br>", eventDate)   # adjust column names
-  ) |>
-  addLegend("bottomright", pal = pal, values = ~class, title = "Taxon")
-```
+
 
 ## Key takeaways
 
