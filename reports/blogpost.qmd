@@ -1,5 +1,5 @@
 ---
-title: "A boon for wildlife?  Using citizen science data to assess the ecological impacts of the creation of one of San Francisco's newest parks, Sunset Dunes"
+title: "A win for wildlife?  Using citizen science data to assess the ecological impacts of the creation of one of San Francisco's newest parks, Sunset Dunes"
 author: 
     - name: Oliver Witt
       url: olivrwitt.github.io
@@ -7,7 +7,7 @@ author:
 date: 11-29-2026
 toc: true
 execute:
-  warning: false    # hide warnings
+  warning: false
   message: false
 code-fold: True
 ---
@@ -67,7 +67,7 @@ flowchart LR
   F[iNaturalist Popularity] --> C[Observations]
 ```
 
-The above DAG (directed acyclic graph) shows the relationships between variables in this scenario.  Below are the expected relationships:
+The above DAG (directed acyclic graph) shows the expected relationships between variables in this scenario.
 
 ##### Time -> Road Closure
 Prior to 2020, the road was open to cars completely.  After November 2024, the road was completely closed to cars.
@@ -93,7 +93,7 @@ Walking, running, and cycling are activities that are far more conducive to reco
 
 ##### Time -> iNaturalist Increasing in Popularity
 
-Over the last few years, iNaturalist has increased enormously in popularity <<<FIND DATA ON THIS!!!>>>
+Over the last few years, iNaturalist has increased enormously in popularity (for example, iNaturalist reports xxx observations in 2015, xxx observations in 2020, and xxx  observations in 2025).
 
 
 ##### iNaturalist Increasing in Popularity -> More Wildlife Observations
@@ -255,13 +255,36 @@ ggplot(year_counts, aes(year, n_obs)) +
 
 One solution is to ______ _*how do we solve temporal bias?*_
 
+The inaturalist website (filtering the "explore" page to only observations from a given year) gives the following data:
+
+2009: 508,501
+2010: 600,743
+2011: 730,215
+2012: 925,786
+2013: 1,213,735
+2014: 1,561,075
+2015: 2,061,854
+2016: 3,097,062
+2017: 5,070,184
+2018: 8,878,687
+2019: 15,272,514
+2020: 24,432,996
+2021: 30,976,041
+2022: 35,711,896
+2023: 43,788,266
+2024: 53,310,933
+2025: 65,464,716
+2026: 72,237,759
+
+
 
 ## Conclusions
 Based on these statistical results, it can be concluded that the closure of San Francisco's Great Highway and subsequent conversion into Sunset Dunes Park had no meaningful effect on native wildlife.  Proportion tests failed to show any statistically significant post road closure increase in the proportion of iNaturalist observations that were terrestrial taxa of interest.  Furthermore, <<<INSERT RESULTS OF OTHER STATISTICS HERE!!!>>>
 
 However, it is important to keep in mind the inherent limitations of citizen science data.  Firstly, many terrestrial mammals and amphibians found in San Francisco are nocturnal, meaning that they are best seen at night, when human activity is minimal and capturing photos is difficult.  This means that nocturnal taxa are chronically underrepresented on citizen science platforms like iNaturalist (CITE?).  Therefore, iNaturalist may not show anything close to the true distribution and frequency of these noctural mammals and 
 
-Furthermore, while evidence that the creation of Sunset Dunes park benefited local wildlife is lacking, evidence of its benefit to San Francisco's human population is abundant (CITE AND ELABORATE).  It also carries the environmental benefit of moving the noise and emissions of a major highway away from popular beach recreation sites and sensitive dune habitat.  This unique site should still be celebrated as a triumph of urban planning and environmentalism, even if not of conservation.
+Furthermore, while evidence that the creation of Sunset Dunes park benefited local wildlife is lacking, evidence of its benefit to San Francisco's human population is abundant (CITE AND ELABORATE).  It also carries the environmental benefit of moving the noise and emissions of a major highway away from popular beach recreation sites and sensitive dune habitat.  
+This unique site should still be celebrated as a success of urban planning and environmentalism, even if not of conservation.
 
 ## Key takeaways
 
@@ -272,6 +295,10 @@ Furthermore, while evidence that the creation of Sunset Dunes park benefited loc
 “INaturalist.” iNaturalist, 2008. https://www.inaturalist.org/.
 
 GBIF.org (30 November 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.xsynkw
+
+iNaturalist. 2025. "Year in Review 2025." https://www.inaturalist.org/stats/2025.
+
+San Francisco Recreation and Park Department. 2026. "Sunset Dunes: One Year Report." ArcGIS StoryMaps, August 24, 2026. https://storymaps.arcgis.com/stories/4cee6ab520e2485fa9eb0390904274c9.
 
 ### Statistical models, bias, best approaches for citizen science data
 
